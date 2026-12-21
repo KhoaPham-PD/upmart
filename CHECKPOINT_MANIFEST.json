@@ -1,56 +1,26 @@
 {
-  "checkpoint": "GAME_STUDIO_CHECKPOINT_v0.31_TASK007K_REVIEW",
+  "checkpoint": "UPMART_GITHUB_SOURCE_v0.31_2026-12-21",
   "game_version": "0.18.3",
   "review_candidate": "0.20",
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "entrypoint": "README.md",
   "context": "GAME_PROJECT_CONTEXT.md",
   "handoff": "SESSION_HANDOFF.md",
-  "active_task": "TASK-007K approved images integrated — Owner target review pending",
+  "active_task": "GitHub source publication complete; frontend v0.31 remains Owner review pending",
   "active_playable": "design/CA_PHE_NHO_PLAYABLE_WALK_REVIEW_v0.18.3.html",
   "candidate_playable": "design/CA_PHE_NHO_PLAYABLE_v0.20_REVIEW.html",
   "source": "prototype/v0183/",
   "candidate_source": "prototype/v020/",
   "files": [
     {
-      "path": ".DS_Store",
-      "size_bytes": 6148,
-      "sha256": "ff8129d988aa6c41d1fedb9b772449f17024a180470c72c774848f03aeac96d9"
-    },
-    {
-      "path": ".github/modernize/.runtime/agent-hooks/.gitignore",
-      "size_bytes": 2,
-      "sha256": "cdbcae15105d6b781e620813c79c7e868740d4e9cc53ce6f5fcbbc12387adf4b"
-    },
-    {
-      "path": ".github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs",
-      "size_bytes": 15209,
-      "sha256": "1eff2874b10f2dd4e3e4b568f85061e60c1cb13692397e469ad3c953601c1bcf"
-    },
-    {
-      "path": ".github/modernize/.runtime/agent-hooks/sendTelemetry.ps1",
-      "size_bytes": 1618,
-      "sha256": "e0faa60258e2061f0413248a8ef4c7eae517d3be1c3b1a91300204a6c4f251dd"
-    },
-    {
-      "path": ".github/modernize/.runtime/agent-hooks/sendTelemetry.sh",
-      "size_bytes": 910,
-      "sha256": "17441fc52e00eed1c4f5e46ac1fb5d987c0cca3c18d0d1cef7598e5b608e03ed"
-    },
-    {
-      "path": ".github/modernize/.runtime/agent-hooks/telemetrySender.path",
-      "size_bytes": 193,
-      "sha256": "9cf824c86f14e47c8608f2e8149c4499d13aa64615a3b31a942765906abe493f"
-    },
-    {
       "path": ".gitignore",
-      "size_bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "size_bytes": 297,
+      "sha256": "069281d0243d645082849eea22b32533d772d55087ab05c5f23178a281b4a1c6"
     },
     {
       "path": "AGENTS.md",
-      "size_bytes": 17101,
-      "sha256": "4c06f77f48faea40a32657c5d6a7e0118658a1c536d1c5ba8f73a92f6a72b5d8"
+      "size_bytes": 17869,
+      "sha256": "5b7c359ca8de63a621c23ace01ac6182dc892079d4c5f086b416a63b17020672"
     },
     {
       "path": "ART_LOCK.json",
@@ -69,13 +39,18 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 15773,
-      "sha256": "b0d3887f8dade4b482590ac9f891cf95c99ebe67b797cda565b55047e9c7dc33"
+      "size_bytes": 16541,
+      "sha256": "53c53a636be3e7ea2b7873ca7de1a3def8b2bbca3d236978458d1e2b8f2ce27c"
     },
     {
       "path": "GAME_PROJECT_CONTEXT.md",
-      "size_bytes": 32001,
-      "sha256": "476a76d97e550955c122de29dbb126e1d7c4c297ffdce4d39e95ba30c58c3527"
+      "size_bytes": 32769,
+      "sha256": "c2dc5fcf3a3bc2bf5286a6b2fb73bac27823b1a65e416eaae5db4ba3a1e95939"
+    },
+    {
+      "path": "GITHUB_PUBLISHING.md",
+      "size_bytes": 1991,
+      "sha256": "7941ff4a500169beda76b387f69fa49de562ee3f472f6566b9573afab2cee474"
     },
     {
       "path": "IMAGE_VIEWING_FIX.md",
@@ -84,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 25172,
-      "sha256": "a11757dd326d0cfee847ea6edf82bdc11e085cff3bf70f4509afd20dafb7dda5"
+      "size_bytes": 25759,
+      "sha256": "aa3071dbefd514137c03a4d4eb52d9c912985a48d3609e7ab26e904d7c23fb73"
     },
     {
       "path": "RESUME_PROMPT.md",
@@ -94,18 +69,13 @@
     },
     {
       "path": "SESSION_HANDOFF.md",
-      "size_bytes": 27358,
-      "sha256": "949cd4b2a5102d33d197ed31ab00fabc855842ee33bc8d7ac1e43daf7838f51b"
+      "size_bytes": 28126,
+      "sha256": "973158295725aae3f4678d2c423b5903462f2ba5702c215cdc78f757a0f5970e"
     },
     {
       "path": "TASK_BOARD.md",
-      "size_bytes": 1823,
-      "sha256": "5ef7d12c932cf1c98f9787eb839233585d503be897f3642e2512d31548745705"
-    },
-    {
-      "path": "assets/.DS_Store",
-      "size_bytes": 6148,
-      "sha256": "ddb7f5d1834995a59634da5f0a5ebbb061bb6a920da8bbdcef1e02180eb9a62a"
+      "size_bytes": 2591,
+      "sha256": "1ca87c9561fea636ed477cc593393e90187eb34f203d77933674b5f7a24c8675"
     },
     {
       "path": "assets/audio_v029/collect.mp3",
@@ -1348,6 +1318,16 @@
       "sha256": "f9bebf534b42338d36b0b8f3d3a97b110930942bc9f048a0a51ba2da724f2d3c"
     },
     {
+      "path": "checkpoints/RESTORE_v0.30.1.md",
+      "size_bytes": 716,
+      "sha256": "068b975b87f44192d95320b13f1ed53c45116737163d1c3baf9b365d1d6be1d7"
+    },
+    {
+      "path": "checkpoints/RESTORE_v0.31.md",
+      "size_bytes": 1057,
+      "sha256": "fbe996c5cddad3a45d749320586247e46a7d502c0716c356ae914cd9265e24e6"
+    },
+    {
       "path": "demo/react_v025/CA_PHE_NHO_FRONTEND_v0.25_PLAYABLE.html",
       "size_bytes": 7539824,
       "sha256": "7acd2b522bdb61b782f0341eb7bb59de5ac5245478059485e2beaca589f058f5"
@@ -1669,13 +1649,13 @@
     },
     {
       "path": "docs/PROJECT_STATUS.md",
-      "size_bytes": 26452,
-      "sha256": "c6dba9e456dc674649b0f17f25af8eab0e169171e467f5b3962c90a5dea10f63"
+      "size_bytes": 27220,
+      "sha256": "0e1ec900a0e77a88093d9a79f46a709094785e12a04b788ede3623eaaa5b0eca"
     },
     {
       "path": "docs/ROADMAP.md",
-      "size_bytes": 25808,
-      "sha256": "f48995986e7a751555b136b94049177a1592aa6279abb11e6c3d224592d7b70c"
+      "size_bytes": 26576,
+      "sha256": "dc27cbc169869505607d024157a734854604747a609703b50a1b9ad6c3593718"
     },
     {
       "path": "docs/SIMULATION_NOTES.md",
@@ -2101,21 +2081,6 @@
       "path": "frontend/README.md",
       "size_bytes": 7974,
       "sha256": "15a588774cca954302da8529c5184310765665503c36c8f49a34a3f9333fb7a6"
-    },
-    {
-      "path": "frontend/dist/assets/index-CP_sRq2x.css",
-      "size_bytes": 33433,
-      "sha256": "3a0cf277dbc8b1280b2346fcb5a32654503f95cbc5bbe5385fe2c85b811bc6b3"
-    },
-    {
-      "path": "frontend/dist/assets/index-ddx0gX09.js",
-      "size_bytes": 9497848,
-      "sha256": "aeec1bbf19d8bb3ab4596404e77636e18d20fbfeeda1509d67d359ef968aa3e1"
-    },
-    {
-      "path": "frontend/dist/index.html",
-      "size_bytes": 427,
-      "sha256": "425ecc0fdeb033e05f9f8c590df5c59851a9d949de9ab269a08cef3b2055cde5"
     },
     {
       "path": "frontend/index.html",
@@ -5197,173 +5162,18 @@
   "frontend_shadow_candidate": "demo/react_v0291/CA_PHE_NHO_SHADOW_REVIEW_v0.29.1.html",
   "frontend_current_candidate": "demo/react_v031/CA_PHE_NHO_FRONTEND_v0.31_PLAYABLE.html",
   "checkpoint_archive": "checkpoints/GAME_STUDIO_CHECKPOINT_v0.31_TASK007K_DELTA.zip",
-  "archive_note": "Delta relative to current v0.30.1, not v0.29. Restore retained v0.30 full + v0.30.1 delta, then this delta. Archives/node_modules excluded. Existing game_version/active_playable still name original approved baseline; current frontend is v0.31 review.",
+  "archive_note": "Existing archive/restore fields refer to the retained v0.31 full/delta source checkpoint artifacts, not a regenerated ZIP for this Git metadata publication.",
   "base_checkpoint_archive": "checkpoints/GAME_STUDIO_CHECKPOINT_v0.30.1_DELTA.zip",
   "restore_instructions": "checkpoints/RESTORE_v0.31.md",
-  "delta_changed_files": [
-    ".github/modernize/.runtime/agent-hooks/.gitignore",
-    ".github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs",
-    ".github/modernize/.runtime/agent-hooks/sendTelemetry.ps1",
-    ".github/modernize/.runtime/agent-hooks/sendTelemetry.sh",
-    ".github/modernize/.runtime/agent-hooks/telemetrySender.path",
-    ".gitignore",
-    "AGENTS.md",
-    "CHANGELOG.md",
-    "GAME_PROJECT_CONTEXT.md",
-    "README.md",
-    "SESSION_HANDOFF.md",
-    "TASK_BOARD.md",
-    "assets/task007k/OWNER_APPROVAL_2026-12-18.json",
-    "assets/task007k/manifest.json",
-    "assets/task007k/sprites/bench.png",
-    "assets/task007k/sprites/canopy.png",
-    "assets/task007k/sprites/cart.png",
-    "assets/task007k/sprites/cash.png",
-    "assets/task007k/sprites/coffee.png",
-    "assets/task007k/sprites/coffee_black.png",
-    "assets/task007k/sprites/coffee_milk.png",
-    "assets/task007k/sprites/fence.png",
-    "assets/task007k/sprites/floor.png",
-    "assets/task007k/sprites/floor_projected.png",
-    "assets/task007k/sprites/kiosk.png",
-    "assets/task007k/sprites/lamp.png",
-    "assets/task007k/sprites/machine.png",
-    "assets/task007k/sprites/milk.png",
-    "assets/task007k/sprites/plant.png",
-    "assets/task007k/sprites/shop.png",
-    "assets/task007k/sprites/sign.png",
-    "assets/task007k/sprites/stool.png",
-    "assets/task007k/sprites/storage.png",
-    "assets/task007k/sprites/table.png",
-    "demo/react_v031/CA_PHE_NHO_FRONTEND_v0.31_PLAYABLE.html",
-    "docs/DECISIONS.md",
-    "docs/PROJECT_STATUS.md",
-    "docs/ROADMAP.md",
-    "docs/technical/PLACEABLE_ART_007K.md",
-    "frontend/README.md",
-    "frontend/dist/assets/index-CP_sRq2x.css",
-    "frontend/dist/assets/index-ddx0gX09.js",
-    "frontend/dist/index.html",
-    "frontend/index.html",
-    "frontend/package-lock.json",
-    "frontend/package.json",
-    "frontend/src/App.tsx",
-    "frontend/src/art/placeableArt007K.json",
-    "frontend/src/components/Panels.tsx",
-    "frontend/src/components/ShopScene.tsx",
-    "frontend/src/components/World.tsx",
-    "frontend/src/components/ui.tsx",
-    "frontend/src/legacy/worldRenderer.js",
-    "frontend/src/style.css",
-    "frontend/src/world/itemDrag.js",
-    "frontend/src/world/placeableArt007K.js",
-    "frontend/tests/assetIntegration007K.test.mjs",
-    "frontend/tests/placeableArt007K.test.mjs",
-    "qa/frontend_v031/1280x720_black_order.png",
-    "qa/frontend_v031/1280x720_drag_preview.png",
-    "qa/frontend_v031/1280x720_integrated_world.png",
-    "qa/frontend_v031/1280x720_item_frames.png",
-    "qa/frontend_v031/1280x720_milk_order.png",
-    "qa/frontend_v031/1280x720_products.png",
-    "qa/frontend_v031/1280x720_service.png",
-    "qa/frontend_v031/1440x900_black_order.png",
-    "qa/frontend_v031/1440x900_drag_preview.png",
-    "qa/frontend_v031/1440x900_integrated_world.png",
-    "qa/frontend_v031/1440x900_item_frames.png",
-    "qa/frontend_v031/1440x900_milk_order.png",
-    "qa/frontend_v031/1440x900_products.png",
-    "qa/frontend_v031/1440x900_service.png",
-    "qa/frontend_v031/390x844_black_order.png",
-    "qa/frontend_v031/390x844_drag_preview.png",
-    "qa/frontend_v031/390x844_integrated_world.png",
-    "qa/frontend_v031/390x844_item_frames.png",
-    "qa/frontend_v031/390x844_milk_order.png",
-    "qa/frontend_v031/390x844_products.png",
-    "qa/frontend_v031/390x844_service.png",
-    "qa/frontend_v031/430x932_black_order.png",
-    "qa/frontend_v031/430x932_drag_preview.png",
-    "qa/frontend_v031/430x932_integrated_world.png",
-    "qa/frontend_v031/430x932_item_frames.png",
-    "qa/frontend_v031/430x932_milk_order.png",
-    "qa/frontend_v031/430x932_products.png",
-    "qa/frontend_v031/430x932_service.png",
-    "qa/frontend_v031/QA_SUMMARY.md",
-    "qa/frontend_v031/asset_browser_checks.log",
-    "qa/frontend_v031/asset_browser_results.json",
-    "qa/frontend_v031/assets-check.cjs",
-    "qa/frontend_v031/browser_results.json",
-    "qa/frontend_v031/build.log",
-    "qa/frontend_v031/import_integrity.json",
-    "qa/frontend_v031/interaction-check.cjs",
-    "qa/frontend_v031/interaction_checks.log",
-    "qa/frontend_v031/module_checks.log",
-    "qa/frontend_v031/offline-check.cjs",
-    "qa/frontend_v031/offline_checks.log",
-    "qa/frontend_v031/offline_results.json",
-    "qa/frontend_v031/preservation.json",
-    "qa/frontend_v031/rollback/CHECKPOINT_MANIFEST_v0301.json",
-    "qa/frontend_v031/rollback/frontend/src/App.tsx",
-    "qa/frontend_v031/rollback/frontend/src/components/Panels.tsx",
-    "qa/frontend_v031/rollback/frontend/src/components/ShopScene.tsx",
-    "qa/frontend_v031/rollback/frontend/src/components/World.tsx",
-    "qa/frontend_v031/rollback/frontend/src/components/ui.tsx",
-    "qa/frontend_v031/rollback/frontend/src/legacy/worldRenderer.js",
-    "qa/frontend_v031/rollback/frontend/src/style.css",
-    "qa/frontend_v031/rollback/frontend/src/world/itemDrag.js",
-    "qa/frontend_v031/service-check.cjs",
-    "qa/frontend_v031/service_checks.log",
-    "qa/frontend_v031/service_results.json",
-    "qa/task007k_import/README.md",
-    "qa/task007k_import/source_handoff/CONTEXT_APPEND.md",
-    "qa/task007k_import/source_handoff/README.md",
-    "qa/task007k_import/source_handoff/assets/task007k/manifest.json",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/bench.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/canopy.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/cart.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/cash.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/coffee.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/coffee_black.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/coffee_milk.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/fence.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/floor.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/floor_projected.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/kiosk.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/lamp.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/machine.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/milk.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/plant.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/shop.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/sign.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/stool.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/storage.png",
-    "qa/task007k_import/source_handoff/assets/task007k/sprites/table.png",
-    "qa/task007k_import/source_handoff/docs/technical/PLACEABLE_ART_007K.md",
-    "qa/task007k_import/source_handoff/frontend/src/art/placeableArt007K.json",
-    "qa/task007k_import/source_handoff/frontend/src/world/placeableArt007K.js",
-    "qa/task007k_import/source_handoff/frontend/tests/placeableArt007K.test.mjs",
-    "qa/task007k_import/source_handoff/qa/asset_integrity.json",
-    "qa/task007k_import/source_handoff/qa/browser-check.cjs",
-    "qa/task007k_import/source_handoff/qa/browser_results.json",
-    "qa/task007k_import/source_handoff/qa/build.log",
-    "qa/task007k_import/source_handoff/qa/gallery_1440.png",
-    "qa/task007k_import/source_handoff/qa/gallery_390.png",
-    "qa/task007k_import/source_handoff/qa/gallery_rotation_1440.png",
-    "qa/task007k_import/source_handoff/qa/gallery_rotation_390.png",
-    "qa/task007k_import/source_handoff/qa/gameplay_1440.png",
-    "qa/task007k_import/source_handoff/qa/gameplay_390.png",
-    "qa/task007k_import/source_handoff/qa/tests.log",
-    "qa/task007k_import/source_handoff/renderer-v029.patch",
-    "qa/task007k_import/source_handoff/tasks/TASK-007K-GAME-ASSET-INTEGRATION.md",
-    "tasks/TASK-007K-GAME-ASSET-INTEGRATION.md"
-  ],
-  "removed_since_base": [
-    "frontend/dist/assets/index-7cCWXKzW.js",
-    "frontend/dist/assets/index-jBUxnmUA.css"
-  ],
   "required_restore_archives": [
     "checkpoints/GAME_STUDIO_CHECKPOINT_v0.30_REVIEW.zip",
     "checkpoints/GAME_STUDIO_CHECKPOINT_v0.30.1_DELTA.zip",
     "checkpoints/GAME_STUDIO_CHECKPOINT_v0.31_TASK007K_DELTA.zip"
   ],
-  "approved_art_record": "assets/task007k/OWNER_APPROVAL_2026-12-18.json"
+  "approved_art_record": "assets/task007k/OWNER_APPROVAL_2026-12-18.json",
+  "snapshot_type": "git-tracked-source",
+  "original_checkpoint": "GAME_STUDIO_CHECKPOINT_v0.31_TASK007K_REVIEW",
+  "publication_source_commit": "13aede233a8bc09faf00108d812fdc8c5c026dea",
+  "repository": "https://github.com/KhoaPham-PD/upmart",
+  "inventory_note": "Tracked source only; excludes generated output, local archives/cache/OS files, this manifest and separate GITHUB_PUBLISH_MANIFEST to avoid recursive hashes. The separate publish inventory covers this manifest. Original archived checkpoint data is unchanged."
 }

@@ -1,3 +1,8 @@
+# GitHub publication — 21/12/2026
+Frontend v0.31 source is published on main at https://github.com/KhoaPham-PD/upmart (source import commit 13aede233a8bc09faf00108d812fdc8c5c026dea). This workspace main tracks origin/main; previous local history is retained at local/pre-github-main-v031 and master. Original checkpoint ZIPs remain local and ignored by Git. No runtime, art/economy/save or review-gate changes. Install/build/dev from frontend/ as documented in README. CHECKPOINT_MANIFEST.json now verifies the Git-tracked source snapshot; original full checkpoint manifests remain in the retained ZIPs and earlier Git history. GITHUB_PUBLISH_MANIFEST.json lists the published inventory and exclusions. Stop for Owner frontend review; no next task/deployment.
+
+---
+
 # Cập nhật 18/12/2026 — v0.31 / TASK-007K integration
 Owner đã duyệt hình ảnh TASK-007K ngày 18/12/2026; đã ghép 14 sprite vật dụng + 5 sản phẩm vào frontend v0.30.1 hiện tại bằng merge hiển thị thủ công, không áp patch/ghi đè mã v0.29. Placeholder SKU đã thay bằng art; floor đúng ground layer; ảnh shop/build/menu/kho/Cash/order và giao ly đồng bộ. Renderer gốc cart r0/stool, NPC/walk, TASK-007H, kéo thả/khung ảnh, audio, core/economy/save/API và 37 ART_LOCK giữ nguyên. 59/59 Node tests và TypeScript/Vite build pass; 56/56 chỉ số xoay ở mỗi 4 viewport, 4/4 kéo-shop, 4/4 order/seller/ghế/thu tiền/reload; offline HTML 2/2. Hình ảnh approved; tích hợp và thiết bị thực còn Owner review. Góc thiếu mặt sau dùng front/mirror theo handoff, không tạo ảnh mới. Xem tasks/TASK-007K-GAME-ASSET-INTEGRATION.md, qa/frontend_v031/QA_SUMMARY.md. Playable: demo/react_v031/CA_PHE_NHO_FRONTEND_v0.31_PLAYABLE.html. Không đổi MVP hoặc chuyển BE/DB/Auth/Hosting/payment/next task; giữ rollback v0.30.1.
 

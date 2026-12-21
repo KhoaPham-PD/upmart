@@ -15,7 +15,7 @@
     "checkpoints/GAME_STUDIO_CHECKPOINT_v0.30_REVIEW.zip",
     "checkpoints/GAME_STUDIO_CHECKPOINT_v0.31_TASK007K_DELTA.zip"
   ],
-  "note": "Publication manifest excludes itself; local full checkpoint manifest remains unchanged. No app code/economy/art changes.",
+  "note": "Publication inventory excludes itself; current checkpoint manifest verifies Git-tracked source. Original local full ZIP checkpoints and prior history are retained. No app/economy/art changes.",
   "files": [
     {
       "path": ".gitignore",
@@ -24,8 +24,8 @@
     },
     {
       "path": "AGENTS.md",
-      "size_bytes": 17101,
-      "sha256": "4c06f77f48faea40a32657c5d6a7e0118658a1c536d1c5ba8f73a92f6a72b5d8"
+      "size_bytes": 17869,
+      "sha256": "5b7c359ca8de63a621c23ace01ac6182dc892079d4c5f086b416a63b17020672"
     },
     {
       "path": "ART_LOCK.json",
@@ -44,23 +44,23 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 15773,
-      "sha256": "b0d3887f8dade4b482590ac9f891cf95c99ebe67b797cda565b55047e9c7dc33"
+      "size_bytes": 16541,
+      "sha256": "53c53a636be3e7ea2b7873ca7de1a3def8b2bbca3d236978458d1e2b8f2ce27c"
     },
     {
       "path": "CHECKPOINT_MANIFEST.json",
-      "size_bytes": 193670,
-      "sha256": "7436339c0b9e9c6e42a47cf8382b1805f94c18335a72e8ee39a083d1868b15c8"
+      "size_bytes": 184702,
+      "sha256": "a06113c0971ce4d38878521e848712f604fd9d1b824d91233372e01a5b3b69db"
     },
     {
       "path": "GAME_PROJECT_CONTEXT.md",
-      "size_bytes": 32001,
-      "sha256": "476a76d97e550955c122de29dbb126e1d7c4c297ffdce4d39e95ba30c58c3527"
+      "size_bytes": 32769,
+      "sha256": "c2dc5fcf3a3bc2bf5286a6b2fb73bac27823b1a65e416eaae5db4ba3a1e95939"
     },
     {
       "path": "GITHUB_PUBLISHING.md",
-      "size_bytes": 1826,
-      "sha256": "4a5c8af0b35db1937e07716ed70f5b60faaaeb8e880c993d1717426947946ba7"
+      "size_bytes": 1991,
+      "sha256": "7941ff4a500169beda76b387f69fa49de562ee3f472f6566b9573afab2cee474"
     },
     {
       "path": "IMAGE_VIEWING_FIX.md",
@@ -79,13 +79,13 @@
     },
     {
       "path": "SESSION_HANDOFF.md",
-      "size_bytes": 27358,
-      "sha256": "949cd4b2a5102d33d197ed31ab00fabc855842ee33bc8d7ac1e43daf7838f51b"
+      "size_bytes": 28126,
+      "sha256": "973158295725aae3f4678d2c423b5903462f2ba5702c215cdc78f757a0f5970e"
     },
     {
       "path": "TASK_BOARD.md",
-      "size_bytes": 1823,
-      "sha256": "5ef7d12c932cf1c98f9787eb839233585d503be897f3642e2512d31548745705"
+      "size_bytes": 2591,
+      "sha256": "1ca87c9561fea636ed477cc593393e90187eb34f203d77933674b5f7a24c8675"
     },
     {
       "path": "assets/audio_v029/collect.mp3",
@@ -1659,13 +1659,13 @@
     },
     {
       "path": "docs/PROJECT_STATUS.md",
-      "size_bytes": 26452,
-      "sha256": "c6dba9e456dc674649b0f17f25af8eab0e169171e467f5b3962c90a5dea10f63"
+      "size_bytes": 27220,
+      "sha256": "0e1ec900a0e77a88093d9a79f46a709094785e12a04b788ede3623eaaa5b0eca"
     },
     {
       "path": "docs/ROADMAP.md",
-      "size_bytes": 25808,
-      "sha256": "f48995986e7a751555b136b94049177a1592aa6279abb11e6c3d224592d7b70c"
+      "size_bytes": 26576,
+      "sha256": "dc27cbc169869505607d024157a734854604747a609703b50a1b9ad6c3593718"
     },
     {
       "path": "docs/SIMULATION_NOTES.md",
@@ -5157,5 +5157,7 @@
       "size_bytes": 3568,
       "sha256": "2b0b8d1a49cdcb6e07732843134d1dd2d7ad93479c0a4bc070ae89ba694d4fff"
     }
-  ]
+  ],
+  "publicationSourceCommit": "13aede233a8bc09faf00108d812fdc8c5c026dea",
+  "snapshotVerification": "python3 qa/verify_checkpoint.py"
 }
