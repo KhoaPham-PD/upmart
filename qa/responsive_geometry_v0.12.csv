@@ -1,0 +1,29 @@
+﻿viewport,case,screen,layout,safe_width,safe_height,hud_h,toolbar_h,scene_w,scene_h,panel_w,panel_h,toolbar_cell_w,flat_plot_scale,flat_tile_w_px,flat_tile_h_px,status
+320x568,mobile nhỏ,S01,none,288,536,96,72,288,352,0,0,54.4,0.281,36.0,18.0,geometry only; device/engine pending
+320x568,mobile nhỏ,S03,sheet,288,536,96,72,288,226,288,198,54.4,0.281,36.0,18.0,geometry only; device/engine pending
+320x568,mobile nhỏ,S04/S06,sheet,288,536,96,72,288,96,288,328,54.4,0.188,24.0,12.0,geometry only; device/engine pending
+320x568,mobile nhỏ,S02/S07 dài,overlay,288,536,96,72,288,352,288,511,54.4,0.281,36.0,18.0,geometry only; device/engine pending
+390x844,mobile chuẩn,S01,none,358,812,96,72,358,628,0,0,68.4,0.35,44.8,22.4,geometry only; device/engine pending
+390x844,mobile chuẩn,S03,sheet,358,812,96,72,358,405,358,295,68.4,0.35,44.8,22.4,geometry only; device/engine pending
+390x844,mobile chuẩn,S04/S06,sheet,358,812,96,72,358,152,358,548,68.4,0.297,38.0,19.0,geometry only; device/engine pending
+390x844,mobile chuẩn,S02/S07 dài,overlay,358,812,96,72,358,628,358,759,68.4,0.35,44.8,22.4,geometry only; device/engine pending
+844x390,landscape,S01,none,812,358,56,72,812,214,0,0,159.2,0.418,53.5,26.8,geometry only; device/engine pending
+844x390,landscape,S03,side,812,358,56,72,463,214,337,214,159.2,0.418,53.5,26.8,geometry only; device/engine pending
+844x390,landscape,S04/S06,side,812,358,56,72,463,214,337,214,159.2,0.418,53.5,26.8,geometry only; device/engine pending
+844x390,landscape,S02/S07 dài,side,812,358,56,72,463,214,337,214,159.2,0.418,53.5,26.8,geometry only; device/engine pending
+768x1024,tablet dọc,S01,none,736,992,96,72,736,808,0,0,144.0,0.719,92.0,46.0,geometry only; device/engine pending
+768x1024,tablet dọc,S03,sheet,736,992,96,72,736,522,736,358,144.0,0.719,92.0,46.0,geometry only; device/engine pending
+768x1024,tablet dọc,S04/S06,sheet,736,992,96,72,736,215,736,665,144.0,0.42,53.8,26.9,geometry only; device/engine pending
+768x1024,tablet dọc,S02/S07 dài,overlay,736,992,96,72,736,808,736,921,144.0,0.719,92.0,46.0,geometry only; device/engine pending
+1280x720,desktop,S01,none,1248,688,56,72,1248,544,0,0,246.4,1.062,136.0,68.0,geometry only; device/engine pending
+1280x720,desktop,S03,side,1248,688,56,72,876,544,360,544,246.4,0.855,109.5,54.8,geometry only; device/engine pending
+1280x720,desktop,S04/S06,side,1248,688,56,72,876,544,360,544,246.4,0.855,109.5,54.8,geometry only; device/engine pending
+1280x720,desktop,S02/S07 dài,side,1248,688,56,72,876,544,360,544,246.4,0.855,109.5,54.8,geometry only; device/engine pending
+1440x900,desktop lớn,S01,none,1408,868,56,72,1408,724,0,0,278.4,1.375,176.0,88.0,geometry only; device/engine pending
+1440x900,desktop lớn,S03,side,1408,868,56,72,1036,724,360,724,278.4,1.012,129.5,64.8,geometry only; device/engine pending
+1440x900,desktop lớn,S04/S06,side,1408,868,56,72,1036,724,360,724,278.4,1.012,129.5,64.8,geometry only; device/engine pending
+1440x900,desktop lớn,S02/S07 dài,side,1408,868,56,72,1036,724,360,724,278.4,1.012,129.5,64.8,geometry only; device/engine pending
+640x360,1280×720 @ 200% CSS viewport giả định,S01,none,608,328,56,72,608,184,0,0,118.4,0.359,46.0,23.0,geometry only; device/engine pending
+640x360,1280×720 @ 200% CSS viewport giả định,S03,side,608,328,56,72,340,184,256,184,118.4,0.332,42.5,21.2,geometry only; device/engine pending
+640x360,1280×720 @ 200% CSS viewport giả định,S04/S06,side,608,328,56,72,340,184,256,184,118.4,0.332,42.5,21.2,geometry only; device/engine pending
+640x360,1280×720 @ 200% CSS viewport giả định,S02/S07 dài,side,608,328,56,72,340,184,256,184,118.4,0.332,42.5,21.2,geometry only; device/engine pending

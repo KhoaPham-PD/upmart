@@ -1,0 +1,159 @@
+{
+  "artLock": [
+    {
+      "path": "assets/calibration/actions_source_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/calibration/cart_directions_source_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/calibration/environment_source_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/calibration/icons_source_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/calibration/lamp_vietnamese_led_candidate_v002.png",
+      "pass": true
+    },
+    {
+      "path": "assets/calibration/npc_directions_source_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/calibration/walk_source_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/motion_v018/park_decor.json",
+      "pass": true
+    },
+    {
+      "path": "assets/motion_v018/park_floor_candidate.jpg",
+      "pass": true
+    },
+    {
+      "path": "assets/pilot/cart_viewA_pilot_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/pilot/cash_icon_pilot_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/pilot/ground_tile_pilot_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/pilot/manifest.v0.13.json",
+      "pass": true
+    },
+    {
+      "path": "assets/pilot/npc_idle_viewA_pilot_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/pilot/stool_viewA_pilot_v001.png",
+      "pass": true
+    },
+    {
+      "path": "assets/technical_v015/atlas_hud.png",
+      "pass": true
+    },
+    {
+      "path": "assets/technical_v015/atlas_world.png",
+      "pass": true
+    },
+    {
+      "path": "assets/technical_v015/manifest.v0.15.1.json",
+      "pass": true
+    },
+    {
+      "path": "assets/technical_v015/plot_ground_8x8.png",
+      "pass": true
+    },
+    {
+      "path": "design/CA_PHE_NHO_PLAYABLE_v0.18.1.html",
+      "pass": true
+    },
+    {
+      "path": "design/design-tokens.css",
+      "pass": true
+    },
+    {
+      "path": "design/design-tokens.json",
+      "pass": true
+    },
+    {
+      "path": "design/game-ui-kit.visual-tokens.json",
+      "pass": true
+    },
+    {
+      "path": "prototype/v0181/index.html",
+      "pass": true
+    },
+    {
+      "path": "prototype/v0181/index.template.html",
+      "pass": true
+    },
+    {
+      "path": "prototype/v0181/ui.js",
+      "pass": true
+    },
+    {
+      "path": "references/FUNCTION_AUXILIARY_CONCEPT.png",
+      "pass": true
+    },
+    {
+      "path": "references/FUNCTION_BUILD_CONCEPT.png",
+      "pass": true
+    },
+    {
+      "path": "references/FUNCTION_INVENTORY_CONCEPT.png",
+      "pass": true
+    },
+    {
+      "path": "references/FUNCTION_MENU_CONCEPT.png",
+      "pass": true
+    },
+    {
+      "path": "references/FUNCTION_REPORT_CONCEPT.png",
+      "pass": true
+    },
+    {
+      "path": "references/FUNCTION_SHOP_CONCEPT.png",
+      "pass": true
+    },
+    {
+      "path": "references/GAME_UI_KIT_CASH_CONCEPT.png",
+      "pass": true
+    },
+    {
+      "path": "references/GAME_UI_KIT_CONCEPT.png",
+      "pass": true
+    },
+    {
+      "path": "references/MAIN_GAMEPLAY_DESKTOP_CONCEPT.png",
+      "pass": true
+    },
+    {
+      "path": "references/MAIN_GAMEPLAY_MOBILE_CONCEPT.png",
+      "pass": true
+    },
+    {
+      "path": "references/VISUAL_MASTER_REFERENCE.png",
+      "pass": true
+    }
+  ],
+  "lockedOriginalModules": [
+    "core.js",
+    "motion.js",
+    "npc_gait.js",
+    "articulated_walk.js"
+  ],
+  "allPass": true
+}

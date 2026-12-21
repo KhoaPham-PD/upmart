@@ -1,0 +1,23 @@
+{
+  "width": 430,
+  "height": 932,
+  "starter": 100,
+  "automaticSale": true,
+  "products": [
+    "black",
+    "milk"
+  ],
+  "seller": [
+    "handoff",
+    "thanks",
+    "idle",
+    "greet",
+    "accept",
+    "preparing"
+  ],
+  "maxSeated": 2,
+  "maxQueue": 4,
+  "harvestOnce": true,
+  "reloadNoReplay": true,
+  "resourceCheck": "Initial full run ended with 9 global generic 404 console messages; see browser_checks.log. Per-viewport error attribution was not recorded. Final resource check is recorded separately in final_smoke_results.json."
+}

@@ -1,0 +1,117 @@
+{
+  "baseline": "v0.30.1",
+  "checks": [
+    {
+      "path": "frontend/src/world/playerTraffic.js",
+      "unchanged": true,
+      "sha256": "08652d083914cf71b91c54c87b20e26399956db083a42d588b8170ff2b52add9"
+    },
+    {
+      "path": "frontend/src/world/salesOrders.js",
+      "unchanged": true,
+      "sha256": "49ccc5208562210d2a245eccafff1202bae420e08ef2472eb0a95a82adca400f"
+    },
+    {
+      "path": "frontend/src/world/actorArt.js",
+      "unchanged": true,
+      "sha256": "0fb1028c952d5c5b283cef47b9c18ff8ff03f5ae9a5c57359d1b95c7e20b56be"
+    },
+    {
+      "path": "frontend/src/world/ambient.js",
+      "unchanged": true,
+      "sha256": "a333bf6c1fdc39f51f14f245633ee198fa1702aba53621615449e00660a540da"
+    },
+    {
+      "path": "frontend/src/world/orderVisual.js",
+      "unchanged": true,
+      "sha256": "505c6ccd9fb14ecdf2ae67cd95426b6f9e0c5f21513744aa85eeed7ba3bbd237"
+    },
+    {
+      "path": "frontend/src/world/camera.js",
+      "unchanged": true,
+      "sha256": "b11c8c2d95aa988b1a058dbae6b9f92a4bf0422b7f3fdd6695af2089789e6a33"
+    },
+    {
+      "path": "frontend/src/game/contracts.ts",
+      "unchanged": true,
+      "sha256": "b1c714d5e7ade9a9f6d99ce7d5ef0d4bcf021d7dd2fea6d6a2116019d54d1f4f"
+    },
+    {
+      "path": "frontend/src/game/sessionStore.js",
+      "unchanged": true,
+      "sha256": "755d62dd6051fb83a2491fd95c0cf0772e4ea4e616528843cc4acebb136fb383"
+    },
+    {
+      "path": "frontend/src/game/localGateway.js",
+      "unchanged": true,
+      "sha256": "53af243e141ef7116fe6f8ec18c131eef35c6544e82805272b8f72729927658b"
+    },
+    {
+      "path": "frontend/src/game/harvestGateway.js",
+      "unchanged": true,
+      "sha256": "8d0f603458b60e9d0d6f11a2692d59e4d117a2deefcb87f02b1ee21e0f9ee8a0"
+    },
+    {
+      "path": "frontend/src/game/itemPurchase.js",
+      "unchanged": true,
+      "sha256": "dcaf0ed3f154e1cb9adf27ba1d7647bd83dc0c46fa170a32a0743e10944ba028"
+    },
+    {
+      "path": "frontend/src/game/audioEngine.js",
+      "unchanged": true,
+      "sha256": "4d0c4b49e06125c48811df0de14a7e43acd8c0b4df0f04154caa9808b07d6778"
+    },
+    {
+      "path": "frontend/src/art/audioV029.json",
+      "unchanged": true,
+      "sha256": "a3191a2492e523d1b1a9ecb510a3a5b55ceac7174d6eaf8bcf57eb332f44cb3b"
+    },
+    {
+      "path": "frontend/src/components/Shopkeeper.tsx",
+      "unchanged": true,
+      "sha256": "e89a948c6ae5b7f2a9bc173cefb97cd96f0c983aa5355643cd53d2f67917be2f"
+    },
+    {
+      "path": "frontend/src/components/SoundButton.tsx",
+      "unchanged": true,
+      "sha256": "a48209560412cf4c8385dc78240919caeafc6f9cedbdad5f151cdd699fb58499"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "unchanged": true,
+      "sha256": "09e82533f63eba763aacb4957a9ca68300f19da660778fea950bf97e881a09f0"
+    },
+    {
+      "path": "frontend/src/legacy/core.js",
+      "unchanged": true,
+      "sha256": "6ed0196755e1b21ab1aaaa4e5d77439341d2edf992ffa6fdc3c4ca2a1626b557"
+    },
+    {
+      "path": "frontend/src/legacy/motion.js",
+      "unchanged": true,
+      "sha256": "43350e0459d8f3cea621e4f4622babcaa1cfaee929376b6d7cbe116ca61f3ebb"
+    },
+    {
+      "path": "frontend/src/legacy/npc_gait.js",
+      "unchanged": true,
+      "sha256": "55489174bafed1e56b644dcba15d4c14030d09d824b6529a6a9504e9ab85aa89"
+    },
+    {
+      "path": "frontend/src/legacy/articulated_walk.js",
+      "unchanged": true,
+      "sha256": "bbc769b603434c3da6c1197a342c6674ba2f3a59de182be1648f0d5a2669dc46"
+    },
+    {
+      "path": "ART_LOCK.md",
+      "unchanged": true,
+      "sha256": "ffa2d09f92346c1e6622f8ba6aa8b6c6acfd80c1de5be6762f6db6bee2d73bb0"
+    },
+    {
+      "path": "ART_LOCK.json",
+      "unchanged": true,
+      "sha256": "e5b2eaf53e67eee44cd59b2aa4191433508840c289fb453b855bc0f76c012c44"
+    }
+  ],
+  "AppOnlyFooterVersionChanged": true,
+  "ART_LOCK_matches": 37
+}

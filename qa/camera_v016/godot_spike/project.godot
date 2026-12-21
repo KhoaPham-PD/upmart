@@ -1,0 +1,7 @@
+; Isolated headless technical validation project; not an engine selection.
+config_version=5
+[application]
+config/name="Ca Phe Nho / Atlas Import Spike"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

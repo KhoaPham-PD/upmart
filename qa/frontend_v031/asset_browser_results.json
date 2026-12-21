@@ -1,0 +1,1442 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "passed": 56,
+      "cases": [
+        {
+          "sku": "cart",
+          "rotation": 0,
+          "pass": true,
+          "draws": 197
+        },
+        {
+          "sku": "cart",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "cart",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "cart",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "stool",
+          "rotation": 0,
+          "pass": true,
+          "draws": 152
+        },
+        {
+          "sku": "stool",
+          "rotation": 1,
+          "pass": true,
+          "draws": 152
+        },
+        {
+          "sku": "stool",
+          "rotation": 2,
+          "pass": true,
+          "draws": 152
+        },
+        {
+          "sku": "stool",
+          "rotation": 3,
+          "pass": true,
+          "draws": 180
+        },
+        {
+          "sku": "machine",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        }
+      ],
+      "failures": [],
+      "sourceStateUnchanged": true,
+      "placeholders": 0,
+      "renderedSkus": [
+        "floor",
+        "machine",
+        "cart",
+        "plant",
+        "sign",
+        "stool",
+        "shop",
+        "bench",
+        "table",
+        "canopy"
+      ],
+      "storageEntries": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "passed": 56,
+      "cases": [
+        {
+          "sku": "cart",
+          "rotation": 0,
+          "pass": true,
+          "draws": 203
+        },
+        {
+          "sku": "cart",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "cart",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "cart",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "stool",
+          "rotation": 0,
+          "pass": true,
+          "draws": 158
+        },
+        {
+          "sku": "stool",
+          "rotation": 1,
+          "pass": true,
+          "draws": 158
+        },
+        {
+          "sku": "stool",
+          "rotation": 2,
+          "pass": true,
+          "draws": 158
+        },
+        {
+          "sku": "stool",
+          "rotation": 3,
+          "pass": true,
+          "draws": 186
+        },
+        {
+          "sku": "machine",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        }
+      ],
+      "failures": [],
+      "sourceStateUnchanged": true,
+      "placeholders": 0,
+      "renderedSkus": [
+        "floor",
+        "machine",
+        "cart",
+        "plant",
+        "sign",
+        "stool",
+        "shop",
+        "bench",
+        "table",
+        "canopy"
+      ],
+      "storageEntries": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "passed": 56,
+      "cases": [
+        {
+          "sku": "cart",
+          "rotation": 0,
+          "pass": true,
+          "draws": 172
+        },
+        {
+          "sku": "cart",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "cart",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "cart",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "stool",
+          "rotation": 0,
+          "pass": true,
+          "draws": 142
+        },
+        {
+          "sku": "stool",
+          "rotation": 1,
+          "pass": true,
+          "draws": 142
+        },
+        {
+          "sku": "stool",
+          "rotation": 2,
+          "pass": true,
+          "draws": 142
+        },
+        {
+          "sku": "stool",
+          "rotation": 3,
+          "pass": true,
+          "draws": 142
+        },
+        {
+          "sku": "machine",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        }
+      ],
+      "failures": [],
+      "sourceStateUnchanged": true,
+      "placeholders": 0,
+      "renderedSkus": [
+        "floor",
+        "machine",
+        "cart",
+        "plant",
+        "sign",
+        "stool",
+        "shop",
+        "bench",
+        "table",
+        "canopy"
+      ],
+      "storageEntries": 0
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "passed": 56,
+      "cases": [
+        {
+          "sku": "cart",
+          "rotation": 0,
+          "pass": true,
+          "draws": 172
+        },
+        {
+          "sku": "cart",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "cart",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "cart",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "stool",
+          "rotation": 0,
+          "pass": true,
+          "draws": 142
+        },
+        {
+          "sku": "stool",
+          "rotation": 1,
+          "pass": true,
+          "draws": 142
+        },
+        {
+          "sku": "stool",
+          "rotation": 2,
+          "pass": true,
+          "draws": 142
+        },
+        {
+          "sku": "stool",
+          "rotation": 3,
+          "pass": true,
+          "draws": 142
+        },
+        {
+          "sku": "machine",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "machine",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "storage",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "kiosk",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "shop",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "table",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "plant",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "lamp",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "sign",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "floor",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "fence",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "bench",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 0,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 1,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 2,
+          "pass": true,
+          "draws": 4
+        },
+        {
+          "sku": "canopy",
+          "rotation": 3,
+          "pass": true,
+          "draws": 4
+        }
+      ],
+      "failures": [],
+      "sourceStateUnchanged": true,
+      "placeholders": 0,
+      "renderedSkus": [
+        "floor",
+        "machine",
+        "cart",
+        "plant",
+        "sign",
+        "stool",
+        "shop",
+        "bench",
+        "table",
+        "canopy"
+      ],
+      "storageEntries": 0
+    }
+  ],
+  "errors": [],
+  "environment": "Current v0.31 renderer in isolated legal geometry; Chrome headless emulated viewports; no user save fixture"
+}

@@ -1,0 +1,455 @@
+{
+  "scope": "Canvas CPU raster on exact atlas; 64 phase comparisons, not browser or human review",
+  "checked": 64,
+  "changedLower": 64,
+  "details": [
+    {
+      "id": "world.npc.idle.dr",
+      "d": "dr",
+      "phase": 0,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1938
+    },
+    {
+      "id": "world.npc.idle.dr",
+      "d": "dr",
+      "phase": 1,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1864
+    },
+    {
+      "id": "world.npc.idle.dr",
+      "d": "dr",
+      "phase": 2,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 969
+    },
+    {
+      "id": "world.npc.idle.dr",
+      "d": "dr",
+      "phase": 3,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2038
+    },
+    {
+      "id": "world.npc.idle.dr",
+      "d": "dr",
+      "phase": 4,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2274
+    },
+    {
+      "id": "world.npc.idle.dr",
+      "d": "dr",
+      "phase": 5,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2047
+    },
+    {
+      "id": "world.npc.idle.dr",
+      "d": "dr",
+      "phase": 6,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 972
+    },
+    {
+      "id": "world.npc.idle.dr",
+      "d": "dr",
+      "phase": 7,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1816
+    },
+    {
+      "id": "world.npc.idle.dl",
+      "d": "dl",
+      "phase": 0,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2341
+    },
+    {
+      "id": "world.npc.idle.dl",
+      "d": "dl",
+      "phase": 1,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2088
+    },
+    {
+      "id": "world.npc.idle.dl",
+      "d": "dl",
+      "phase": 2,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1044
+    },
+    {
+      "id": "world.npc.idle.dl",
+      "d": "dl",
+      "phase": 3,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1918
+    },
+    {
+      "id": "world.npc.idle.dl",
+      "d": "dl",
+      "phase": 4,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2049
+    },
+    {
+      "id": "world.npc.idle.dl",
+      "d": "dl",
+      "phase": 5,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1942
+    },
+    {
+      "id": "world.npc.idle.dl",
+      "d": "dl",
+      "phase": 6,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 907
+    },
+    {
+      "id": "world.npc.idle.dl",
+      "d": "dl",
+      "phase": 7,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2069
+    },
+    {
+      "id": "world.npc.idle.ur",
+      "d": "ur",
+      "phase": 0,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2019
+    },
+    {
+      "id": "world.npc.idle.ur",
+      "d": "ur",
+      "phase": 1,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1889
+    },
+    {
+      "id": "world.npc.idle.ur",
+      "d": "ur",
+      "phase": 2,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1104
+    },
+    {
+      "id": "world.npc.idle.ur",
+      "d": "ur",
+      "phase": 3,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2157
+    },
+    {
+      "id": "world.npc.idle.ur",
+      "d": "ur",
+      "phase": 4,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2365
+    },
+    {
+      "id": "world.npc.idle.ur",
+      "d": "ur",
+      "phase": 5,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2106
+    },
+    {
+      "id": "world.npc.idle.ur",
+      "d": "ur",
+      "phase": 6,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 881
+    },
+    {
+      "id": "world.npc.idle.ur",
+      "d": "ur",
+      "phase": 7,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1941
+    },
+    {
+      "id": "world.npc.idle.ul",
+      "d": "ul",
+      "phase": 0,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2386
+    },
+    {
+      "id": "world.npc.idle.ul",
+      "d": "ul",
+      "phase": 1,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2099
+    },
+    {
+      "id": "world.npc.idle.ul",
+      "d": "ul",
+      "phase": 2,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 867
+    },
+    {
+      "id": "world.npc.idle.ul",
+      "d": "ul",
+      "phase": 3,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1932
+    },
+    {
+      "id": "world.npc.idle.ul",
+      "d": "ul",
+      "phase": 4,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2035
+    },
+    {
+      "id": "world.npc.idle.ul",
+      "d": "ul",
+      "phase": 5,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1893
+    },
+    {
+      "id": "world.npc.idle.ul",
+      "d": "ul",
+      "phase": 6,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1144
+    },
+    {
+      "id": "world.npc.idle.ul",
+      "d": "ul",
+      "phase": 7,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2152
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dr",
+      "phase": 0,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1993
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dr",
+      "phase": 1,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1934
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dr",
+      "phase": 2,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 977
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dr",
+      "phase": 3,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2075
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dr",
+      "phase": 4,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2329
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dr",
+      "phase": 5,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2083
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dr",
+      "phase": 6,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 992
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dr",
+      "phase": 7,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1864
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dl",
+      "phase": 0,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2424
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dl",
+      "phase": 1,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2156
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dl",
+      "phase": 2,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 977
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dl",
+      "phase": 3,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1859
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dl",
+      "phase": 4,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1933
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dl",
+      "phase": 5,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1898
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dl",
+      "phase": 6,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 992
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "dl",
+      "phase": 7,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2081
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ur",
+      "phase": 0,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1933
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ur",
+      "phase": 1,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1859
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ur",
+      "phase": 2,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 977
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ur",
+      "phase": 3,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2156
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ur",
+      "phase": 4,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2424
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ur",
+      "phase": 5,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2081
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ur",
+      "phase": 6,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 992
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ur",
+      "phase": 7,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1898
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ul",
+      "phase": 0,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2329
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ul",
+      "phase": 1,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2075
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ul",
+      "phase": 2,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 977
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ul",
+      "phase": 3,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1934
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ul",
+      "phase": 4,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1993
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ul",
+      "phase": 5,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 1864
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ul",
+      "phase": 6,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 992
+    },
+    {
+      "id": "world.npc.action.carry",
+      "d": "ul",
+      "phase": 7,
+      "upperPixelsChanged": 0,
+      "lowerPixelsChanged": 2083
+    }
+  ]
+}

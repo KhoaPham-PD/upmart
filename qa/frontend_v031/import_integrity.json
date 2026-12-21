@@ -1,0 +1,122 @@
+{
+  "sourceZip": "/Users/macbook/Desktop/UPMART_TASK007K_ASSET_HANDOFF.zip",
+  "sourceZipSha256": "254e943a9cddf080ebcdd0758e735ae9aa875a6e3a51eda2a80675f1ffe74a5c",
+  "checks": [
+    {
+      "group": "placeables",
+      "sku": "cart",
+      "sha256": "f5d3cdfe86a07e9c7ab15815bbd241199b8a6b488b2453d1bc47a12a5dd39c32",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "stool",
+      "sha256": "32a490a4724a30742424197bffa008a22b8d3479e88acdb369bd65d55d3632eb",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "machine",
+      "sha256": "2e6a8197d1c9595a93d843ade913d4dc05e73aa6d45b65599589bb1004bdb4c4",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "storage",
+      "sha256": "dce184f77515aa8dbffc3debcf135cf023ace42ce35c3c5607a3c8fdb8a159d9",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "kiosk",
+      "sha256": "212d442fee9679cf895b475ade73ef5eca9ba9246c85420d7efd489b0f8cd174",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "shop",
+      "sha256": "70c0b52f4011e39009428ed0823a418a04b7e430272bbdf12fcee1d8f99a24ec",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "table",
+      "sha256": "cf0f74307f2067b000c5a3ec72d79e8027ad773baef10847d9b187716b2307fc",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "plant",
+      "sha256": "668c137f2475d069a1e886aa7408bce6920ef1320ea49f71c2c50bbaf44a4c76",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "lamp",
+      "sha256": "1075c1b9110b537327f9ce2125797bc8f8f0a733753128cc6a812eb80020a260",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "sign",
+      "sha256": "4964a3492df93b4acbdf9305942617db2b946032e064aa42a0261721d1dfed4e",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "floor",
+      "sha256": "89cb76f65523f5b0b1eb3e08776b6d353eb514506b52bc191d758b9709e10b1c",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "fence",
+      "sha256": "0d7a2ab75c238b1fb54e0eb2605ad7b23bf3091986433c581f512af4ed688f68",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "bench",
+      "sha256": "e9c0d4a85d0ddd2ab0e8fb69c6c72f985364a0588e9c9aa06cd1b4a62e5a55bd",
+      "pass": true
+    },
+    {
+      "group": "placeables",
+      "sku": "canopy",
+      "sha256": "0bd4bcd080d28a672b4673f203c35f7b5a890717d171b0e761f9ba614bb266a7",
+      "pass": true
+    },
+    {
+      "group": "products",
+      "sku": "coffee",
+      "sha256": "4b2712ed21255819ac272435863e5a4bbbb667f38bcd8e89fec4b37c77524bfb",
+      "pass": true
+    },
+    {
+      "group": "products",
+      "sku": "milk",
+      "sha256": "e46e161600d3c535f61422c9507c24763df3da64666e5de2642d5fdd8ab984d1",
+      "pass": true
+    },
+    {
+      "group": "products",
+      "sku": "coffee_black",
+      "sha256": "f3f1e0635b57b974963632044395df4af8f16dacbc6a78a92c868e2d557149db",
+      "pass": true
+    },
+    {
+      "group": "products",
+      "sku": "coffee_milk",
+      "sha256": "8e86ef46e4afce1490e321323156b0adc021399a113bdf15991fdcc82b9d44ac",
+      "pass": true
+    },
+    {
+      "group": "products",
+      "sku": "cash",
+      "sha256": "f9315bbe7d1b71418fb8fdf32e4258c7b5cdf4c5def3eb6505f98e54a5262c6c",
+      "pass": true
+    }
+  ],
+  "patchApplied": false,
+  "baseline": "v0.30.1 manual visual merge"
+}

@@ -1,0 +1,158 @@
+{
+  "build": "0.20-device-qa",
+  "scope": "User observation and browser callback intervals; no GPU or physical-device certification",
+  "createdAt": "2026-12-17T06:55:25.554Z",
+  "geometry": {
+    "viewport": {
+      "width": 1680,
+      "height": 938,
+      "dpr": 2
+    },
+    "app": {
+      "width": 1600,
+      "height": 1006.7,
+      "left": 32.5,
+      "right": 1632.5
+    },
+    "canvas": {
+      "width": 1200,
+      "height": 722,
+      "left": 51.5,
+      "right": 1251.5
+    },
+    "panel": {
+      "width": 350,
+      "height": 724,
+      "left": 1264.5,
+      "right": 1614.5,
+      "scrollHeight": 722,
+      "clientHeight": 722
+    },
+    "appHorizontalOverflow": false,
+    "documentHorizontalOverflow": false,
+    "toolTargets": [
+      {
+        "name": "0/120\nKho",
+        "width": 175.04,
+        "height": 51,
+        "left": 1439.46,
+        "right": 1614.5
+      },
+      {
+        "name": "Đóng",
+        "width": 65.09,
+        "height": 44,
+        "left": 1533.41,
+        "right": 1598.5
+      },
+      {
+        "name": "Xây dựng",
+        "width": 120,
+        "height": 88.75,
+        "left": 514.5,
+        "right": 634.5
+      },
+      {
+        "name": "Mua sắm",
+        "width": 120,
+        "height": 88.75,
+        "left": 643.5,
+        "right": 763.5
+      },
+      {
+        "name": "Kho",
+        "width": 120,
+        "height": 88.75,
+        "left": 772.5,
+        "right": 892.5
+      },
+      {
+        "name": "Menu",
+        "width": 120,
+        "height": 88.75,
+        "left": 901.5,
+        "right": 1021.5
+      },
+      {
+        "name": "Báo cáo",
+        "width": 120,
+        "height": 88.75,
+        "left": 1030.5,
+        "right": 1150.5
+      }
+    ],
+    "toolsBelow44": [],
+    "reducedMotion": false
+  },
+  "frameMeasurement": {
+    "status": "completed",
+    "frames": 900,
+    "elapsedMs": 15000,
+    "approxFps": 60,
+    "p95Ms": 17.6,
+    "over33ms": 0
+  },
+  "manual": [
+    {
+      "id": "C01",
+      "name": "Khởi động",
+      "status": "pass"
+    },
+    {
+      "id": "C02",
+      "name": "Nhập hàng",
+      "status": "pass"
+    },
+    {
+      "id": "C03",
+      "name": "Bán hàng",
+      "status": "pass"
+    },
+    {
+      "id": "C04",
+      "name": "NPC & tiếp xúc",
+      "status": "pass"
+    },
+    {
+      "id": "C05",
+      "name": "Đổi giá",
+      "status": "pass"
+    },
+    {
+      "id": "C06",
+      "name": "Xây dựng",
+      "status": "pass"
+    },
+    {
+      "id": "C07",
+      "name": "Lưu lại",
+      "status": "pass"
+    },
+    {
+      "id": "C08",
+      "name": "Responsive & touch",
+      "status": "pass"
+    },
+    {
+      "id": "C09",
+      "name": "Accessibility",
+      "status": "pass"
+    },
+    {
+      "id": "C10",
+      "name": "Server local",
+      "status": "pass"
+    },
+    {
+      "id": "C11",
+      "name": "Hiệu năng",
+      "status": "pass"
+    },
+    {
+      "id": "C12",
+      "name": "Người chơi mới",
+      "status": "pass"
+    }
+  ],
+  "notes": ""
+}

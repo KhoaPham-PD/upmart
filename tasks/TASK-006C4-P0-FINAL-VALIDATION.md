@@ -1,0 +1,5 @@
+# TASK-006C.4 — P0 final technical validation & online backend foundation
+Status: **technical deliverables complete / release acceptance pending**. Owner approved general mobile review and asked proactively complete 006C. Inputs checkpoint v0.21, D/E/U/V, v0.20 runtime and ART_LOCK.
+Scope: record Owner mobile acceptance and desktop evidence, repeat 178 local tests, 13 new live HTTP/SQLite tests concurrency/atomic/backup/restore/replay/offline, recommend provider/estimate/prepare TASK-007A brief. Non-goals: P1 implementation, production auth purchase or accounts, public hosting, art or gameplay changes.
+Outputs: P0_FINAL_VALIDATION_v0.22.md, STACK_AND_COST_v0.22.md, qa/final_v022 scripts/logs/results, task 007A draft and updated context/checkpoint. 191 automation groups pass, source unchanged. Browser executable missing and physical owner mobile self-report positive (no independent metrics). Remaining gates detailed in validation report.
+Roles: Director, Backend, QA within one session. No independent agent run claimed. No new D/E/U/V or stack decision.

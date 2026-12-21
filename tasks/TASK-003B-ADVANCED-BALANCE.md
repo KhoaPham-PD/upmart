@@ -1,0 +1,5 @@
+# TASK-003B — In Review
+Owner đã duyệt E01–08 thử nghiệm. Analyst chạy economy_v03.py và ghi kết quả vào docs/ECONOMY_BALANCE_V03.md. Director gate chưa đạt: sink tự nguyện, recovery edge case, giá theo tồn kho. Không mở TASK-004. Không code game, không chọn stack, không sửa D/E. Tái chạy: python simulation/economy_v03.py. Agent thực hiện theo vai trò trong chat, chưa độc lập.
+
+## Cập nhật v0.5 — trạng thái hiện hành (ưu tiên hơn lịch sử)
+D-001–018 và E01–08 giữ nguyên. TASK-003C hoàn thành ở mức đặc tả thiết kế, không phải cân bằng phát hành. ITEM_CATALOG, BUILDING_SYSTEM, ECONOMY_SPECIFICATION, UX_HANDOFF, PLAYTEST_BACKLOG là nguồn hiện hành. Recovery bỏ sữa có xác nhận, 4383 nhóm assert tham chiếu pass; dynamic price thử 3 nhóm. Sink hữu hạn 9360 Coin không giải quyết tích lũy dài hạn; chuyển playtest, không phí bắt buộc. Gate thiết kế đủ để mở TASK-004 low-fi; gate release và server chưa đạt. TASK-004 In progress, IA/flow sơ bộ đã có, chưa Figma, chưa code game, chưa GitHub, chưa Agent độc lập. Tiếp theo wireframe responsive và state matrix, Owner review. Các giá trị mới là ứng viên thử nghiệm, không sửa quyết định Owner.

@@ -1,0 +1,29 @@
+{
+  "assetId": "environment.lamp",
+  "source": "assets/calibration/lamp_vietnamese_led_candidate_v002.png",
+  "width": 887,
+  "height": 1774,
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "alphaBBox128": [
+    210,
+    123,
+    811,
+    1693
+  ],
+  "sha256": "00167e439463aab53fb7b4ff6d1ea2de535e9d726a5f9f4c3a65c2d0e6cecd70",
+  "status": "owner-approved-visual-integrated-technical-pending",
+  "supersedesCandidate": "environment_source_v001.png cell 2",
+  "sourceNote": "Built-in AI image generation, PNG original preserved, reference environment_source_v001.png and MAIN_GAMEPLAY_DESKTOP_CONCEPT.png; licensing and pivot calibration pending.",
+  "prompt": "Use case: stylized-concept. Generate ONE replacement street light environment sprite for the original Vietnamese Street Life isometric café management game, to replace only the old ornate European lantern in reference 1. Reference 1 is art style guidance only: keep the same warm, friendly stylized 3D cartoon material rendering, subtle bevels and upper-left diffuse sunlight. Reference 2 is the game's approved park atmosphere/camera. Subject: a very familiar modest contemporary Vietnamese urban public park streetlight, single slender tapered light grey galvanized steel tubular pole, small plain rectangular access cover near the ground, gentle single outward bent or curved arm near the top, compact flattened oval LED cobra-head streetlight housing pointing down, soft grey metal housing with pale diffuser, unlit daytime. A discreet small neutral square concrete footing, NO ornate pedestal. Slightly simplified chunky readable silhouette, proportions plausible for a small public park pathway. Full-height isolated object with entire base and light head visible, 2:1 isometric dimetric orthographic view with camera pitched down ~30 degrees; aim arm diagonally screen-right. Transparent background, no cast ground shadow, no scenery/person/text, no logo, no fancy antique lantern, no gold or bronze, no multi-headed decorative post, no European vintage style. This is a separate environment sprite; only lamp is generated, do not redraw any other assets.",
+  "approval": {
+    "date": "2026-12-16",
+    "scope": "lamp visual only",
+    "ownerQuote": "ok duyệt nhé",
+    "activeManifest": "manifest.v0.14.1.json",
+    "activeSlot": "environment:2 → lamp_vn:0"
+  }
+}

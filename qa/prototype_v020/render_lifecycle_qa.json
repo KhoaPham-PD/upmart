@@ -1,0 +1,68 @@
+{
+  "scope": "Actual CPU Canvas raster, same bundled UI scripts, deterministic simulated scheduler and geometry; no browser layout, touch, compositor or physical FPS",
+  "checks": [
+    {
+      "name": "Same immutable domain/server/motion/ART payload",
+      "status": "PASS"
+    },
+    {
+      "name": "Exact scene pixels at 12 matched walking/build samples",
+      "status": "PASS"
+    },
+    {
+      "name": "Unchanged ghost validates once instead of each render; raster workload sampled",
+      "status": "PASS"
+    },
+    {
+      "name": "Cache invalidates for coordinate, rotation, state and item changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Visible normal animation schedules exactly one frame",
+      "status": "PASS"
+    },
+    {
+      "name": "Hidden tab cancels frame and never schedules on invalidation; resume no large delta",
+      "status": "PASS"
+    },
+    {
+      "name": "Reduced-motion change stops continuous RAF; redraw on meaningful updates",
+      "status": "PASS"
+    },
+    {
+      "name": "Start hidden + reduced motion: 0 scheduled frames and no permanent timer; visible redraw once",
+      "status": "PASS"
+    },
+    {
+      "name": "Letterbox geometry across 6 viewport rectangles, all 64 grid centers each",
+      "status": "PASS"
+    },
+    {
+      "name": "Canvas click updates tile on synthetic scaled bounding box; letterbox click ignored",
+      "status": "PASS"
+    },
+    {
+      "name": "Dialog has name/description and cancel autofocus; Escape clears pending and returns panel trigger",
+      "status": "PASS"
+    },
+    {
+      "name": "First-session saved progress restored after remount; confirmed inventory only",
+      "status": "PASS"
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "frames": 120,
+      "previewCalls": 120,
+      "p50ms": 1.108,
+      "p95ms": 2.177
+    },
+    "candidate": {
+      "frames": 120,
+      "previewCalls": 0,
+      "p50ms": 0.78,
+      "p95ms": 1.034
+    },
+    "pointerCases": 384
+  }
+}

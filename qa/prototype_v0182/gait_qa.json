@@ -1,0 +1,46 @@
+{
+  "scope": "Source/asset hashes, pure controller math & mapping, not physical foot contact or browser.",
+  "max_steady_stance_marker_drift": 5.9580819677934555e-15,
+  "checks": [
+    {
+      "name": "No art changes: exact entire embedded ART payload, original packed atlas and park",
+      "status": "PASS"
+    },
+    {
+      "name": "Economy domain and server byte-identical",
+      "status": "PASS"
+    },
+    {
+      "name": "Only UI change outside renderer is isolated save key; no layout/visual control change",
+      "status": "PASS"
+    },
+    {
+      "name": "All four heading routes use continuous root, frame remains discrete",
+      "status": "PASS"
+    },
+    {
+      "name": "Mathematical steady stance marker displacement < 1e-9 logical px; excludes endpoint blend/DR baked",
+      "status": "PASS"
+    },
+    {
+      "name": "Moving DL/UR/UL plus carrying all headings use two leg patches, DR original frames",
+      "status": "PASS"
+    },
+    {
+      "name": "Idle/turn/receive/hold/sit remain exact source frame and no deformation",
+      "status": "PASS"
+    },
+    {
+      "name": "Leg seam coords within source rectangles; source sole markers below hip",
+      "status": "PASS"
+    },
+    {
+      "name": "Journey progresses as prior state machine including confirmed receive seat leave",
+      "status": "PASS"
+    },
+    {
+      "name": "Reduced motion and stop remain original still sprite",
+      "status": "PASS"
+    }
+  ]
+}

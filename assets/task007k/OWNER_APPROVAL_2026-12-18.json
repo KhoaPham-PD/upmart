@@ -1,0 +1,36 @@
+{
+  "project": "UpMart",
+  "task": "TASK-007K",
+  "decisionDate": "2026-12-18",
+  "approvedBy": "Owner",
+  "status": "visual-assets-approved",
+  "evidence": "Direct Owner instruction in this conversation",
+  "statement": "Owner đã phê duyệt bộ hình ảnh TASK-007K của dự án UpMart.",
+  "approvedPlaceableIds": [
+    "cart",
+    "stool",
+    "machine",
+    "storage",
+    "kiosk",
+    "shop",
+    "table",
+    "plant",
+    "lamp",
+    "sign",
+    "floor",
+    "fence",
+    "bench",
+    "canopy"
+  ],
+  "approvedProductIds": [
+    "coffee",
+    "milk",
+    "coffee_black",
+    "coffee_milk",
+    "cash"
+  ],
+  "sourceArchiveSha256": "254e943a9cddf080ebcdd0758e735ae9aa875a6e3a51eda2a80675f1ffe74a5c",
+  "scope": "14 placeable sprites and 5 product/ingredient/Cash sprites. Integrate into current frontend without replacing approved original ART_LOCK files or current gameplay.",
+  "integrationStatus": "v0.31 candidate; Owner target visual and physical-device review pending",
+  "rotationNote": "56 renderable indices using supplied front/mirror approximation where true rear art is absent; not 56 unique approved views."
+}

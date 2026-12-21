@@ -1,0 +1,272 @@
+{
+  "scope": "Source/kinematics/actual CPU Canvas raster; not human/browser/device review",
+  "checks": [
+    {
+      "name": "Core, server, controller and carry renderer byte identical to v0.18.2",
+      "status": "PASS"
+    },
+    {
+      "name": "Exact ART payload identical to active/previous candidate",
+      "status": "PASS"
+    },
+    {
+      "name": "All walk directions use original directional idle atlas",
+      "status": "PASS"
+    },
+    {
+      "name": "Nonwalk states delegate exact previous selector",
+      "status": "PASS"
+    },
+    {
+      "name": "Alternating legs and reciprocal arm arc, 4 headings x 80 phases",
+      "status": "PASS"
+    },
+    {
+      "name": "Stance trajectory cancels root motion while shoe is planted",
+      "status": "PASS"
+    },
+    {
+      "name": "Knee bends independently at swing midpoint and shoe stays rigid",
+      "status": "PASS"
+    },
+    {
+      "name": "Start/stop envelope zeros limbs at segment endpoints; phase samples finite",
+      "status": "PASS"
+    },
+    {
+      "name": "Comparison HTML scripts parse; no external module required",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual 32 raster poses: unchanged head pixels and animated arms/legs",
+      "status": "PASS"
+    }
+  ],
+  "rasterCases": 32,
+  "details": [
+    {
+      "direction": "dr",
+      "phase": 0,
+      "headChanged": 0,
+      "armBandChanged": 1098,
+      "legBandChanged": 1959
+    },
+    {
+      "direction": "dr",
+      "phase": 1,
+      "headChanged": 0,
+      "armBandChanged": 1005,
+      "legBandChanged": 1923
+    },
+    {
+      "direction": "dr",
+      "phase": 2,
+      "headChanged": 0,
+      "armBandChanged": 817,
+      "legBandChanged": 1581
+    },
+    {
+      "direction": "dr",
+      "phase": 3,
+      "headChanged": 0,
+      "armBandChanged": 967,
+      "legBandChanged": 2138
+    },
+    {
+      "direction": "dr",
+      "phase": 4,
+      "headChanged": 0,
+      "armBandChanged": 1033,
+      "legBandChanged": 2375
+    },
+    {
+      "direction": "dr",
+      "phase": 5,
+      "headChanged": 0,
+      "armBandChanged": 967,
+      "legBandChanged": 2074
+    },
+    {
+      "direction": "dr",
+      "phase": 6,
+      "headChanged": 0,
+      "armBandChanged": 817,
+      "legBandChanged": 1452
+    },
+    {
+      "direction": "dr",
+      "phase": 7,
+      "headChanged": 0,
+      "armBandChanged": 1005,
+      "legBandChanged": 1853
+    },
+    {
+      "direction": "dl",
+      "phase": 0,
+      "headChanged": 0,
+      "armBandChanged": 1105,
+      "legBandChanged": 2416
+    },
+    {
+      "direction": "dl",
+      "phase": 1,
+      "headChanged": 0,
+      "armBandChanged": 1050,
+      "legBandChanged": 2121
+    },
+    {
+      "direction": "dl",
+      "phase": 2,
+      "headChanged": 0,
+      "armBandChanged": 873,
+      "legBandChanged": 1536
+    },
+    {
+      "direction": "dl",
+      "phase": 3,
+      "headChanged": 0,
+      "armBandChanged": 1070,
+      "legBandChanged": 1950
+    },
+    {
+      "direction": "dl",
+      "phase": 4,
+      "headChanged": 0,
+      "armBandChanged": 1153,
+      "legBandChanged": 2074
+    },
+    {
+      "direction": "dl",
+      "phase": 5,
+      "headChanged": 0,
+      "armBandChanged": 1070,
+      "legBandChanged": 1994
+    },
+    {
+      "direction": "dl",
+      "phase": 6,
+      "headChanged": 0,
+      "armBandChanged": 873,
+      "legBandChanged": 1619
+    },
+    {
+      "direction": "dl",
+      "phase": 7,
+      "headChanged": 0,
+      "armBandChanged": 1050,
+      "legBandChanged": 2190
+    },
+    {
+      "direction": "ur",
+      "phase": 0,
+      "headChanged": 0,
+      "armBandChanged": 1144,
+      "legBandChanged": 2027
+    },
+    {
+      "direction": "ur",
+      "phase": 1,
+      "headChanged": 0,
+      "armBandChanged": 1059,
+      "legBandChanged": 1908
+    },
+    {
+      "direction": "ur",
+      "phase": 2,
+      "headChanged": 0,
+      "armBandChanged": 844,
+      "legBandChanged": 1766
+    },
+    {
+      "direction": "ur",
+      "phase": 3,
+      "headChanged": 0,
+      "armBandChanged": 997,
+      "legBandChanged": 2241
+    },
+    {
+      "direction": "ur",
+      "phase": 4,
+      "headChanged": 0,
+      "armBandChanged": 1057,
+      "legBandChanged": 2448
+    },
+    {
+      "direction": "ur",
+      "phase": 5,
+      "headChanged": 0,
+      "armBandChanged": 997,
+      "legBandChanged": 2119
+    },
+    {
+      "direction": "ur",
+      "phase": 6,
+      "headChanged": 0,
+      "armBandChanged": 844,
+      "legBandChanged": 1535
+    },
+    {
+      "direction": "ur",
+      "phase": 7,
+      "headChanged": 0,
+      "armBandChanged": 1059,
+      "legBandChanged": 1953
+    },
+    {
+      "direction": "ul",
+      "phase": 0,
+      "headChanged": 0,
+      "armBandChanged": 909,
+      "legBandChanged": 2466
+    },
+    {
+      "direction": "ul",
+      "phase": 1,
+      "headChanged": 0,
+      "armBandChanged": 852,
+      "legBandChanged": 2129
+    },
+    {
+      "direction": "ul",
+      "phase": 2,
+      "headChanged": 0,
+      "armBandChanged": 706,
+      "legBandChanged": 1534
+    },
+    {
+      "direction": "ul",
+      "phase": 3,
+      "headChanged": 0,
+      "armBandChanged": 893,
+      "legBandChanged": 1944
+    },
+    {
+      "direction": "ul",
+      "phase": 4,
+      "headChanged": 0,
+      "armBandChanged": 973,
+      "legBandChanged": 2039
+    },
+    {
+      "direction": "ul",
+      "phase": 5,
+      "headChanged": 0,
+      "armBandChanged": 893,
+      "legBandChanged": 1929
+    },
+    {
+      "direction": "ul",
+      "phase": 6,
+      "headChanged": 0,
+      "armBandChanged": 706,
+      "legBandChanged": 1809
+    },
+    {
+      "direction": "ul",
+      "phase": 7,
+      "headChanged": 0,
+      "armBandChanged": 852,
+      "legBandChanged": 2257
+    }
+  ]
+}

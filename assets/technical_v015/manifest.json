@@ -1,0 +1,1152 @@
+{
+  "version": "0.15",
+  "status": "technical-spike-not-production",
+  "projection": {
+    "grid": [
+      8,
+      8
+    ],
+    "tileLogical": [
+      128,
+      64
+    ],
+    "density": 2,
+    "camera": "2:1 dimetric display target; source camera unknown",
+    "origin": "entry cell center"
+  },
+  "pages": {
+    "world": {
+      "path": "atlas_world.png",
+      "size": [
+        2048,
+        1024
+      ],
+      "sha256": "bb93eca55f974946122552637aa92098caa489b5882806573b0fe34b73648ef8",
+      "decodedRGBABytes": 8388608,
+      "fileBytes": 1534138,
+      "guardPx": 4
+    },
+    "hud": {
+      "path": "atlas_hud.png",
+      "size": [
+        1024,
+        512
+      ],
+      "sha256": "228aeb50507a9b4b929e61256610d51c889e7db8a194469ca4649c4491d1fa0d",
+      "decodedRGBABytes": 2097152,
+      "fileBytes": 222419,
+      "guardPx": 4
+    },
+    "candidate": {
+      "path": "atlas_candidate.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "5b0d44d4e6f4d13cf83e238e934fe5a5fc4be862ba9ec6e8ae1ae416dcb6fbb4",
+      "decodedRGBABytes": 4194304,
+      "fileBytes": 701280,
+      "guardPx": 4
+    },
+    "ground": {
+      "path": "plot_ground_8x8.png",
+      "size": [
+        2048,
+        1024
+      ],
+      "sha256": "7e7bdc032fb9d1b7f43edfaad85503f349d67671a5ab8795d2c395ac9ef8580d",
+      "decodedRGBABytes": 8388608,
+      "fileBytes": 1478482,
+      "sourceSha256": "3701122ca3b294906af23bd8d6067b8493f6b3158f62da43ba34a1e61a033990",
+      "surface": "continuous 8x8; individual tile repeat not proven"
+    }
+  },
+  "frames": {
+    "world.park.tree": {
+      "id": "world.park.tree",
+      "sourceKey": "environment",
+      "sourceCell": 0,
+      "sourceRect": [
+        236,
+        5,
+        481,
+        427
+      ],
+      "sourceSha256": "da7e038c2a1890aea7a53a5c8b5fcb3885dfe9aa4005d9203128ada411eacd17",
+      "sourceScale": 1.13253,
+      "size": [
+        545,
+        484
+      ],
+      "anchorPx": [
+        272.5,
+        457.38
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        4,
+        4,
+        545,
+        484
+      ]
+    },
+    "world.cart.a": {
+      "id": "world.cart.a",
+      "sourceKey": "cart",
+      "sourceCell": 0,
+      "sourceRect": [
+        363,
+        30,
+        774,
+        963
+      ],
+      "sourceSha256": "ea20eb25cd13be636225d440b49b79c8d773fb3faaf9ac1683c32b9186d7dbec",
+      "sourceScale": 0.473186,
+      "size": [
+        366,
+        456
+      ],
+      "anchorPx": [
+        183.0,
+        424.08
+      ],
+      "status": "pilot",
+      "marksPx": {
+        "serviceFacing": [
+          76.86,
+          401.28
+        ]
+      },
+      "page": "world",
+      "rect": [
+        557,
+        4,
+        366,
+        456
+      ]
+    },
+    "world.park.lamp": {
+      "id": "world.park.lamp",
+      "sourceKey": "lamp_vn",
+      "sourceCell": 0,
+      "sourceRect": [
+        204,
+        117,
+        613,
+        1582
+      ],
+      "sourceSha256": "00167e439463aab53fb7b4ff6d1ea2de535e9d726a5f9f4c3a65c2d0e6cecd70",
+      "sourceScale": 0.280255,
+      "size": [
+        172,
+        443
+      ],
+      "anchorPx": [
+        32.548,
+        441.04
+      ],
+      "status": "owner-visual-approved-technical-pilot",
+      "page": "world",
+      "rect": [
+        931,
+        4,
+        172,
+        443
+      ]
+    },
+    "world.npc.walk.dr.1": {
+      "id": "world.npc.walk.dr.1",
+      "sourceKey": "walk",
+      "sourceCell": 1,
+      "sourceRect": [
+        1244,
+        8,
+        181,
+        431
+      ],
+      "sourceSha256": "fe60d803f3b4e7235e01b077368f9ba64721e1d7ab63c69e0e6f3460095214de",
+      "sourceScale": 0.776699,
+      "size": [
+        141,
+        335
+      ],
+      "anchorPx": [
+        70.5,
+        326.625
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        1111,
+        4,
+        141,
+        335
+      ]
+    },
+    "world.npc.action.carry": {
+      "id": "world.npc.action.carry",
+      "sourceKey": "actions",
+      "sourceCell": 2,
+      "sourceRect": [
+        385,
+        450,
+        152,
+        423
+      ],
+      "sourceSha256": "56b767f072b00fb6aaebcc7c7d14fde170244e77371aa72c32935563b2512207",
+      "sourceScale": 0.784314,
+      "size": [
+        119,
+        332
+      ],
+      "anchorPx": [
+        59.5,
+        323.036
+      ],
+      "status": "baked-cup-pose",
+      "page": "world",
+      "rect": [
+        1260,
+        4,
+        119,
+        332
+      ]
+    },
+    "world.npc.action.receive": {
+      "id": "world.npc.action.receive",
+      "sourceKey": "actions",
+      "sourceCell": 1,
+      "sourceRect": [
+        1175,
+        5,
+        228,
+        421
+      ],
+      "sourceSha256": "56b767f072b00fb6aaebcc7c7d14fde170244e77371aa72c32935563b2512207",
+      "sourceScale": 0.784314,
+      "size": [
+        179,
+        330
+      ],
+      "anchorPx": [
+        59.07,
+        321.09
+      ],
+      "status": "pilot",
+      "marksPx": {
+        "handEstimate": [
+          162.89,
+          132.0
+        ]
+      },
+      "page": "world",
+      "rect": [
+        1387,
+        4,
+        179,
+        330
+      ]
+    },
+    "world.npc.idle.dl": {
+      "id": "world.npc.idle.dl",
+      "sourceKey": "npc_directions",
+      "sourceCell": 1,
+      "sourceRect": [
+        1226,
+        7,
+        159,
+        429
+      ],
+      "sourceSha256": "777eeb769442c4ed98a08bbfa34e770f1a2f418d293d4c99b5179625e3e61d20",
+      "sourceScale": 0.768307,
+      "size": [
+        122,
+        330
+      ],
+      "anchorPx": [
+        61.0,
+        320.76
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        1574,
+        4,
+        122,
+        330
+      ]
+    },
+    "world.npc.idle.dr": {
+      "id": "world.npc.idle.dr",
+      "sourceKey": "npc_directions",
+      "sourceCell": 0,
+      "sourceRect": [
+        388,
+        6,
+        160,
+        430
+      ],
+      "sourceSha256": "777eeb769442c4ed98a08bbfa34e770f1a2f418d293d4c99b5179625e3e61d20",
+      "sourceScale": 0.768307,
+      "size": [
+        123,
+        330
+      ],
+      "anchorPx": [
+        61.5,
+        320.76
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        1704,
+        4,
+        123,
+        330
+      ]
+    },
+    "world.npc.action.idle": {
+      "id": "world.npc.action.idle",
+      "sourceKey": "actions",
+      "sourceCell": 0,
+      "sourceRect": [
+        384,
+        6,
+        147,
+        420
+      ],
+      "sourceSha256": "56b767f072b00fb6aaebcc7c7d14fde170244e77371aa72c32935563b2512207",
+      "sourceScale": 0.784314,
+      "size": [
+        115,
+        329
+      ],
+      "anchorPx": [
+        58.65,
+        320.117
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        1835,
+        4,
+        115,
+        329
+      ]
+    },
+    "world.npc.idle.ul": {
+      "id": "world.npc.idle.ul",
+      "sourceKey": "npc_directions",
+      "sourceCell": 2,
+      "sourceRect": [
+        388,
+        452,
+        158,
+        428
+      ],
+      "sourceSha256": "777eeb769442c4ed98a08bbfa34e770f1a2f418d293d4c99b5179625e3e61d20",
+      "sourceScale": 0.768307,
+      "size": [
+        121,
+        329
+      ],
+      "anchorPx": [
+        60.5,
+        319.788
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        4,
+        496,
+        121,
+        329
+      ]
+    },
+    "world.npc.idle.ur": {
+      "id": "world.npc.idle.ur",
+      "sourceKey": "npc_directions",
+      "sourceCell": 3,
+      "sourceRect": [
+        1229,
+        452,
+        158,
+        428
+      ],
+      "sourceSha256": "777eeb769442c4ed98a08bbfa34e770f1a2f418d293d4c99b5179625e3e61d20",
+      "sourceScale": 0.768307,
+      "size": [
+        121,
+        329
+      ],
+      "anchorPx": [
+        60.5,
+        319.788
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        133,
+        496,
+        121,
+        329
+      ]
+    },
+    "world.npc.walk.dr.0": {
+      "id": "world.npc.walk.dr.0",
+      "sourceKey": "walk",
+      "sourceCell": 0,
+      "sourceRect": [
+        338,
+        8,
+        216,
+        424
+      ],
+      "sourceSha256": "fe60d803f3b4e7235e01b077368f9ba64721e1d7ab63c69e0e6f3460095214de",
+      "sourceScale": 0.776699,
+      "size": [
+        168,
+        329
+      ],
+      "anchorPx": [
+        80.64,
+        320.775
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        262,
+        496,
+        168,
+        329
+      ]
+    },
+    "world.npc.walk.dr.3": {
+      "id": "world.npc.walk.dr.3",
+      "sourceKey": "walk",
+      "sourceCell": 3,
+      "sourceRect": [
+        1245,
+        457,
+        174,
+        424
+      ],
+      "sourceSha256": "fe60d803f3b4e7235e01b077368f9ba64721e1d7ab63c69e0e6f3460095214de",
+      "sourceScale": 0.776699,
+      "size": [
+        135,
+        329
+      ],
+      "anchorPx": [
+        66.15,
+        320.775
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        438,
+        496,
+        135,
+        329
+      ]
+    },
+    "world.npc.walk.dr.2": {
+      "id": "world.npc.walk.dr.2",
+      "sourceKey": "walk",
+      "sourceCell": 2,
+      "sourceRect": [
+        341,
+        457,
+        224,
+        417
+      ],
+      "sourceSha256": "fe60d803f3b4e7235e01b077368f9ba64721e1d7ab63c69e0e6f3460095214de",
+      "sourceScale": 0.776699,
+      "size": [
+        174,
+        324
+      ],
+      "anchorPx": [
+        87.0,
+        315.9
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        581,
+        496,
+        174,
+        324
+      ]
+    },
+    "world.npc.base": {
+      "id": "world.npc.base",
+      "sourceKey": "npc",
+      "sourceCell": 0,
+      "sourceRect": [
+        350,
+        34,
+        440,
+        1318
+      ],
+      "sourceSha256": "c556dc4de21074c6e52839512f015808708bbd9701455bbc0529df24191bc886",
+      "sourceScale": 0.245023,
+      "size": [
+        108,
+        323
+      ],
+      "anchorPx": [
+        55.08,
+        313.633
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        763,
+        496,
+        108,
+        323
+      ]
+    },
+    "world.npc.action.seated": {
+      "id": "world.npc.action.seated",
+      "sourceKey": "actions",
+      "sourceCell": 3,
+      "sourceRect": [
+        1168,
+        475,
+        219,
+        409
+      ],
+      "sourceSha256": "56b767f072b00fb6aaebcc7c7d14fde170244e77371aa72c32935563b2512207",
+      "sourceScale": 0.588235,
+      "size": [
+        129,
+        241
+      ],
+      "anchorPx": [
+        70.95,
+        233.77
+      ],
+      "status": "baked-cup-pose",
+      "marksPx": {
+        "hipSeat": [
+          49.02,
+          159.06
+        ]
+      },
+      "page": "world",
+      "rect": [
+        879,
+        496,
+        129,
+        241
+      ]
+    },
+    "world.park.planter": {
+      "id": "world.park.planter",
+      "sourceKey": "environment",
+      "sourceCell": 1,
+      "sourceRect": [
+        1099,
+        92,
+        376,
+        269
+      ],
+      "sourceSha256": "da7e038c2a1890aea7a53a5c8b5fcb3885dfe9aa4005d9203128ada411eacd17",
+      "sourceScale": 0.622568,
+      "size": [
+        234,
+        167
+      ],
+      "anchorPx": [
+        117.0,
+        143.62
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        1016,
+        496,
+        234,
+        167
+      ]
+    },
+    "world.park.bench": {
+      "id": "world.park.bench",
+      "sourceKey": "environment",
+      "sourceCell": 3,
+      "sourceRect": [
+        1088,
+        491,
+        438,
+        369
+      ],
+      "sourceSha256": "da7e038c2a1890aea7a53a5c8b5fcb3885dfe9aa4005d9203128ada411eacd17",
+      "sourceScale": 0.436975,
+      "size": [
+        191,
+        161
+      ],
+      "anchorPx": [
+        95.5,
+        138.46
+      ],
+      "status": "pilot",
+      "page": "world",
+      "rect": [
+        1258,
+        496,
+        191,
+        161
+      ]
+    },
+    "world.stool.a": {
+      "id": "world.stool.a",
+      "sourceKey": "stool",
+      "sourceCell": 0,
+      "sourceRect": [
+        355,
+        171,
+        800,
+        715
+      ],
+      "sourceSha256": "c2673481abeb61dc7f15ff54d459eb26538688f67f4a229261d692be2294f59f",
+      "sourceScale": 0.170697,
+      "size": [
+        137,
+        122
+      ],
+      "anchorPx": [
+        68.5,
+        103.7
+      ],
+      "status": "pilot",
+      "marksPx": {
+        "seat": [
+          68.5,
+          21.96
+        ]
+      },
+      "page": "world",
+      "rect": [
+        1457,
+        496,
+        137,
+        122
+      ]
+    },
+    "hud.build": {
+      "id": "hud.build",
+      "sourceKey": "icons",
+      "sourceCell": 0,
+      "sourceRect": [
+        105,
+        77,
+        297,
+        306
+      ],
+      "sourceSha256": "147a046dcd57bea2509595887635d0495538a8c429f531fd3075d13fabc5709c",
+      "sourceScale": 0.408163,
+      "size": [
+        121,
+        125
+      ],
+      "anchorPx": [
+        60.5,
+        62.5
+      ],
+      "status": "pilot",
+      "page": "hud",
+      "rect": [
+        4,
+        4,
+        121,
+        125
+      ]
+    },
+    "hud.coffee": {
+      "id": "hud.coffee",
+      "sourceKey": "icons",
+      "sourceCell": 5,
+      "sourceRect": [
+        853,
+        473,
+        344,
+        292
+      ],
+      "sourceSha256": "147a046dcd57bea2509595887635d0495538a8c429f531fd3075d13fabc5709c",
+      "sourceScale": 0.428571,
+      "size": [
+        147,
+        125
+      ],
+      "anchorPx": [
+        73.5,
+        62.5
+      ],
+      "status": "pilot",
+      "page": "hud",
+      "rect": [
+        133,
+        4,
+        147,
+        125
+      ]
+    },
+    "hud.inventory": {
+      "id": "hud.inventory",
+      "sourceKey": "icons",
+      "sourceCell": 2,
+      "sourceRect": [
+        864,
+        89,
+        308,
+        297
+      ],
+      "sourceSha256": "147a046dcd57bea2509595887635d0495538a8c429f531fd3075d13fabc5709c",
+      "sourceScale": 0.421053,
+      "size": [
+        130,
+        125
+      ],
+      "anchorPx": [
+        65.0,
+        62.5
+      ],
+      "status": "pilot",
+      "page": "hud",
+      "rect": [
+        288,
+        4,
+        130,
+        125
+      ]
+    },
+    "hud.menu": {
+      "id": "hud.menu",
+      "sourceKey": "icons",
+      "sourceCell": 3,
+      "sourceRect": [
+        95,
+        454,
+        273,
+        317
+      ],
+      "sourceSha256": "147a046dcd57bea2509595887635d0495538a8c429f531fd3075d13fabc5709c",
+      "sourceScale": 0.393443,
+      "size": [
+        107,
+        125
+      ],
+      "anchorPx": [
+        53.5,
+        62.5
+      ],
+      "status": "pilot",
+      "page": "hud",
+      "rect": [
+        426,
+        4,
+        107,
+        125
+      ]
+    },
+    "hud.shop": {
+      "id": "hud.shop",
+      "sourceKey": "icons",
+      "sourceCell": 1,
+      "sourceRect": [
+        481,
+        63,
+        292,
+        324
+      ],
+      "sourceSha256": "147a046dcd57bea2509595887635d0495538a8c429f531fd3075d13fabc5709c",
+      "sourceScale": 0.384615,
+      "size": [
+        112,
+        125
+      ],
+      "anchorPx": [
+        56.0,
+        62.5
+      ],
+      "status": "pilot",
+      "page": "hud",
+      "rect": [
+        541,
+        4,
+        112,
+        125
+      ]
+    },
+    "hud.coffee_black": {
+      "id": "hud.coffee_black",
+      "sourceKey": "icons",
+      "sourceCell": 7,
+      "sourceRect": [
+        491,
+        819,
+        275,
+        374
+      ],
+      "sourceSha256": "147a046dcd57bea2509595887635d0495538a8c429f531fd3075d13fabc5709c",
+      "sourceScale": 0.331492,
+      "size": [
+        91,
+        124
+      ],
+      "anchorPx": [
+        45.5,
+        62.0
+      ],
+      "status": "pilot",
+      "page": "hud",
+      "rect": [
+        661,
+        4,
+        91,
+        124
+      ]
+    },
+    "hud.coffee_milk": {
+      "id": "hud.coffee_milk",
+      "sourceKey": "icons",
+      "sourceCell": 8,
+      "sourceRect": [
+        886,
+        821,
+        274,
+        372
+      ],
+      "sourceSha256": "147a046dcd57bea2509595887635d0495538a8c429f531fd3075d13fabc5709c",
+      "sourceScale": 0.333333,
+      "size": [
+        91,
+        124
+      ],
+      "anchorPx": [
+        45.5,
+        62.0
+      ],
+      "status": "pilot",
+      "page": "hud",
+      "rect": [
+        760,
+        4,
+        91,
+        124
+      ]
+    },
+    "hud.milk": {
+      "id": "hud.milk",
+      "sourceKey": "icons",
+      "sourceCell": 6,
+      "sourceRect": [
+        99,
+        841,
+        273,
+        352
+      ],
+      "sourceSha256": "147a046dcd57bea2509595887635d0495538a8c429f531fd3075d13fabc5709c",
+      "sourceScale": 0.352941,
+      "size": [
+        96,
+        124
+      ],
+      "anchorPx": [
+        48.0,
+        62.0
+      ],
+      "status": "pilot",
+      "page": "hud",
+      "rect": [
+        859,
+        4,
+        96,
+        124
+      ]
+    },
+    "hud.report": {
+      "id": "hud.report",
+      "sourceKey": "icons",
+      "sourceCell": 4,
+      "sourceRect": [
+        493,
+        431,
+        269,
+        347
+      ],
+      "sourceSha256": "147a046dcd57bea2509595887635d0495538a8c429f531fd3075d13fabc5709c",
+      "sourceScale": 0.358209,
+      "size": [
+        96,
+        124
+      ],
+      "anchorPx": [
+        48.0,
+        62.0
+      ],
+      "status": "pilot",
+      "page": "hud",
+      "rect": [
+        4,
+        137,
+        96,
+        124
+      ]
+    },
+    "hud.cash": {
+      "id": "hud.cash",
+      "sourceKey": "cash",
+      "sourceCell": 0,
+      "sourceRect": [
+        316,
+        184,
+        887,
+        647
+      ],
+      "sourceSha256": "86149206e3785fac1c777cc6869f0c1b115b0a7182c1c56e286f3bb0087dd6f3",
+      "sourceScale": 0.188976,
+      "size": [
+        168,
+        122
+      ],
+      "anchorPx": [
+        84.0,
+        61.0
+      ],
+      "status": "pilot",
+      "page": "hud",
+      "rect": [
+        108,
+        137,
+        168,
+        122
+      ]
+    },
+    "candidate.cart.a": {
+      "id": "candidate.cart.a",
+      "sourceKey": "cart_directions",
+      "sourceCell": 0,
+      "sourceRect": [
+        320,
+        3,
+        363,
+        440
+      ],
+      "sourceSha256": "ea63fe143ec23be8e34e320c149621e74a3965fff21ae77b5c005c57e9a8ff96",
+      "sourceScale": 1.051402,
+      "size": [
+        382,
+        463
+      ],
+      "anchorPx": [
+        191.0,
+        430.59
+      ],
+      "status": "rotation-blocked",
+      "page": "candidate",
+      "rect": [
+        4,
+        4,
+        382,
+        463
+      ]
+    },
+    "candidate.cart.b": {
+      "id": "candidate.cart.b",
+      "sourceKey": "cart_directions",
+      "sourceCell": 1,
+      "sourceRect": [
+        1186,
+        3,
+        203,
+        432
+      ],
+      "sourceSha256": "ea63fe143ec23be8e34e320c149621e74a3965fff21ae77b5c005c57e9a8ff96",
+      "sourceScale": 1.071429,
+      "size": [
+        218,
+        463
+      ],
+      "anchorPx": [
+        109.0,
+        430.59
+      ],
+      "status": "rotation-blocked",
+      "page": "candidate",
+      "rect": [
+        394,
+        4,
+        218,
+        463
+      ]
+    },
+    "candidate.cart.c": {
+      "id": "candidate.cart.c",
+      "sourceKey": "cart_directions",
+      "sourceCell": 2,
+      "sourceRect": [
+        341,
+        455,
+        342,
+        419
+      ],
+      "sourceSha256": "ea63fe143ec23be8e34e320c149621e74a3965fff21ae77b5c005c57e9a8ff96",
+      "sourceScale": 1.105651,
+      "size": [
+        378,
+        463
+      ],
+      "anchorPx": [
+        189.0,
+        430.59
+      ],
+      "status": "rotation-blocked",
+      "page": "candidate",
+      "rect": [
+        620,
+        4,
+        378,
+        463
+      ]
+    },
+    "candidate.cart.d": {
+      "id": "candidate.cart.d",
+      "sourceKey": "cart_directions",
+      "sourceCell": 3,
+      "sourceRect": [
+        1189,
+        446,
+        196,
+        428
+      ],
+      "sourceSha256": "ea63fe143ec23be8e34e320c149621e74a3965fff21ae77b5c005c57e9a8ff96",
+      "sourceScale": 1.081731,
+      "size": [
+        212,
+        463
+      ],
+      "anchorPx": [
+        106.0,
+        430.59
+      ],
+      "status": "rotation-blocked",
+      "page": "candidate",
+      "rect": [
+        4,
+        475,
+        212,
+        463
+      ]
+    }
+  },
+  "scene": {
+    "cart": {
+      "frame": "world.cart.a",
+      "cells": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "at": [
+        2.5,
+        3
+      ],
+      "depth": 6.05
+    },
+    "stools": [
+      {
+        "frame": "world.stool.a",
+        "cells": [
+          [
+            2,
+            5
+          ]
+        ],
+        "at": [
+          2,
+          5
+        ],
+        "depth": 7
+      },
+      {
+        "frame": "world.stool.a",
+        "cells": [
+          [
+            4,
+            5
+          ]
+        ],
+        "at": [
+          4,
+          5
+        ],
+        "depth": 9
+      }
+    ],
+    "props": [
+      {
+        "frame": "world.park.tree",
+        "at": [
+          -1,
+          3.4
+        ],
+        "depth": 2.4
+      },
+      {
+        "frame": "world.park.bench",
+        "at": [
+          3.6,
+          -1.2
+        ],
+        "depth": 2.4
+      },
+      {
+        "frame": "world.park.planter",
+        "at": [
+          2,
+          7.7
+        ],
+        "depth": 9.7
+      },
+      {
+        "frame": "world.park.lamp",
+        "at": [
+          7.9,
+          0.0
+        ],
+        "depth": 7.9
+      }
+    ]
+  },
+  "motion": {
+    "fps": 6,
+    "walkDR": [
+      "world.npc.walk.dr.0",
+      "world.npc.walk.dr.1",
+      "world.npc.walk.dr.2",
+      "world.npc.walk.dr.3"
+    ],
+    "walkOther": "direction-specific idle pose with visual translation; no mirrored gait",
+    "receive": "empty-hand pose, confirmed only",
+    "carry": "baked cup pose, confirmed only",
+    "seated": "align hipSeat to stool seat mark; one seated pose, confirmed only",
+    "status": "pilot; no independent cup prop, no animation production gate"
+  },
+  "excluded": [
+    "environment:2 historical old lamp",
+    "candidate cart a-d in runtime scene",
+    "gold",
+    "new SKU"
+  ],
+  "license": "source provenance recorded; commercial use verification pending"
+}

@@ -1,0 +1,66 @@
+{
+  "scope": "Node VM mocked DOM, Image, RAF and Canvas; actual browser visual layout NOT RUN",
+  "browser": "Chromium executable wrapper points to missing /usr/lib/chromium/chromium",
+  "checks": [
+    {
+      "check": "Offline images initialize",
+      "status": "PASS"
+    },
+    {
+      "check": "Galleries and HUD counts",
+      "status": "PASS"
+    },
+    {
+      "check": "Seated preview uses seated frame",
+      "status": "PASS"
+    },
+    {
+      "check": "Unconfirmed scrub suppresses cup",
+      "status": "PASS"
+    },
+    {
+      "check": "Play cycles gait",
+      "status": "PASS"
+    },
+    {
+      "check": "Pause stable",
+      "status": "PASS"
+    },
+    {
+      "check": "Scrub keeps requested time",
+      "status": "PASS"
+    },
+    {
+      "check": "Reduced motion uses idle frame",
+      "status": "PASS"
+    },
+    {
+      "check": "Hide stops playback",
+      "status": "PASS"
+    },
+    {
+      "check": "Pointer pick entry",
+      "status": "PASS"
+    },
+    {
+      "check": "Keyboard pick",
+      "status": "PASS"
+    },
+    {
+      "check": "Zoom control toggles",
+      "status": "PASS"
+    },
+    {
+      "check": "HUD selected sample",
+      "status": "PASS"
+    },
+    {
+      "check": "HUD disabled toggles",
+      "status": "PASS"
+    },
+    {
+      "check": "Canvas calls have valid finite parameters",
+      "status": "PASS"
+    }
+  ]
+}

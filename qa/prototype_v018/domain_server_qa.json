@@ -1,0 +1,113 @@
+{
+  "scope": "Reference domain, SQLite transactions, local HTTP; no device, multi-user auth or deployed server",
+  "checks": [
+    {
+      "name": "100 cash, no stock, one cart/two stools, valid path",
+      "status": "PASS"
+    },
+    {
+      "name": "Buy 30 coffee + 10 milk, exact cost and stock",
+      "status": "PASS"
+    },
+    {
+      "name": "Hourly default demand 7 black / 4 milk, COGS and ledger",
+      "status": "PASS"
+    },
+    {
+      "name": "Milk depleted, black still sells",
+      "status": "PASS"
+    },
+    {
+      "name": "Over-capacity and insufficient cash reject atomically",
+      "status": "PASS"
+    },
+    {
+      "name": "Negative, decimal and zero purchase rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline 90 days = hourly settle in same inputs (except version)",
+      "status": "PASS"
+    },
+    {
+      "name": "No cash generated after stockout, no catch-up demand",
+      "status": "PASS"
+    },
+    {
+      "name": "Fractional carry stays below 1 for 42 valid prices",
+      "status": "PASS"
+    },
+    {
+      "name": "Prices pending until next completed hour",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid price endpoints",
+      "status": "PASS"
+    },
+    {
+      "name": "Buy stool deducts 40, preview/cancel leaves confirmed state unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Rotate cart uses 1x2 footprint, move no cost",
+      "status": "PASS"
+    },
+    {
+      "name": "Overlap, edge and entry blockage rejected with no debit",
+      "status": "PASS"
+    },
+    {
+      "name": "Stash/re-place owned stool free; cannot stash cart or last seat",
+      "status": "PASS"
+    },
+    {
+      "name": "Floor independent layer, upgrades locked until threshold",
+      "status": "PASS"
+    },
+    {
+      "name": "Machine and storage effect persists when stashed",
+      "status": "PASS"
+    },
+    {
+      "name": "Recovery consumes full-stock milk only with exact confirmation; no cash or COGS for grant",
+      "status": "PASS"
+    },
+    {
+      "name": "Recovery cooldown 24h and no grant if can buy coffee",
+      "status": "PASS"
+    },
+    {
+      "name": "Discard explicit, no refund, tracks separate cost",
+      "status": "PASS"
+    },
+    {
+      "name": "90-day repeated buy/settle ledger and inventory invariants",
+      "status": "PASS"
+    },
+    {
+      "name": "SQLite persistent idempotent command, exact replay no duplicate spend",
+      "status": "PASS"
+    },
+    {
+      "name": "Competing commands at same version only one succeeds",
+      "status": "PASS"
+    },
+    {
+      "name": "Server clock settles before mutation; client-supplied time ignored",
+      "status": "PASS"
+    },
+    {
+      "name": "Restart retains plot, ledger, idempotency results",
+      "status": "PASS"
+    },
+    {
+      "name": "48h elapsed with no running service: settles on reload without cap",
+      "status": "PASS"
+    },
+    {
+      "name": "HTTP real GET, POST and simultaneous stale rejection",
+      "status": "PASS"
+    }
+  ]
+}

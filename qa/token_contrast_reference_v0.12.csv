@@ -1,0 +1,10 @@
+﻿foreground,background,ratio,review_target,result,scope
+ink,surface,11.2,4.5,meets reference,solid token colors only; not actual UI or asset
+muted,surface,5.83,4.5,meets reference,solid token colors only; not actual UI or asset
+onPrimary,primary,6.19,4.5,meets reference,solid token colors only; not actual UI or asset
+success,successBg,5.83,4.5,meets reference,solid token colors only; not actual UI or asset
+warning,warningBg,5.34,4.5,meets reference,solid token colors only; not actual UI or asset
+error,errorBg,5.66,4.5,meets reference,solid token colors only; not actual UI or asset
+info,infoBg,5.39,4.5,meets reference,solid token colors only; not actual UI or asset
+disabledInk,disabledBg,5.02,4.5,meets reference,solid token colors only; not actual UI or asset
+focus,surface,6.05,3,meets reference,solid token colors only; not actual UI or asset

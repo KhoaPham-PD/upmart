@@ -1,0 +1,13 @@
+{
+  "status": "review_candidate",
+  "source_sha256": "256d57bf30468457b792583cb9c1179cd44ebd1091786c6680dc57d226f653c5",
+  "store_source_sha256": "0a3e513c48686e15618b3aac5daece88e275aee1ada9b83da5b44c96a6250ab8",
+  "sprites": {
+    "pho.png": "8a4ad223caa3e6ebdd61b0195cdb470cbe7e75a0baea54196b014c5dfab854eb",
+    "rolls.png": "c3f40e90e195fe8e2c3e7c1e20c7cb250a9a4b8befad94ca9e4c90d56df36ca1",
+    "supplies.png": "f9bebf534b42338d36b0b8f3d3a97b110930942bc9f048a0a51ba2da724f2d3c",
+    "corn.png": "1be1b87727c34df7b8ed472361df06a0739b244f3c5d3e39712c05515963ed2d",
+    "che.png": "dd9f58465dc0b0f610d0e4397a3f6929fcc6b5be8b385cf9fc2456b3f8307ca5",
+    "coconut.png": "525967e4a6a95eccf58b67da5db8dd3f831feb2ea265d74733d312cdc50ff64a"
+  }
+}

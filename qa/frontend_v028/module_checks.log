@@ -1,0 +1,50 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ca-phe-nho-frontend@0.28.0 test
+> node --test tests/*.test.mjs
+
+✔ expanded scene population and public stalls remain distinct and outside private plot (71.107721ms)
+✔ service cycle orders, waits, receives, carries and returns; public activity cannot mutate economy (58.494376ms)
+✔ exploration camera has bounded panning and preserves the exact grid inverse (0.501865ms)
+✔ starter parity, snapshot clone and separate demo key (4.582798ms)
+✔ buy, demand, 1h and 24h match approved core (13.753241ms)
+✔ local reload retains state, clock and paid receipt (7.980061ms)
+✔ changed request ID payload is rejected and no second debit (0.685602ms)
+✔ stale/insufficient cash rejected without economy mutation (0.688356ms)
+✔ price pending applies at next hour; exact reference parity (0.516438ms)
+✔ placement quote is pure and confirmation enforces existing rules (0.873555ms)
+✔ storage blocked visibly marks memory only (0.456878ms)
+✔ demo time controls are separate from gateway and reset only current slot (0.884051ms)
+✔ session receives confirmed response, no optimistic debit, locks concurrent request (1.326857ms)
+✔ unknown command result retries identical ID without double debit (0.732102ms)
+✔ future gateway substitution has no demo actions and never uses local storage (0.749198ms)
+✔ old response cannot overwrite newer confirmed version (0.389586ms)
+✔ online pending journal is persisted before send, restored on reload and retried with same command (0.780675ms)
+✔ online gateway cannot send without a durable journal or on journal-write failure (1.473178ms)
+✔ sales only accumulate uncollected, collect transfers exactly, duplicate/stale cannot credit again (24.053746ms)
+✔ uncollected cannot fund a purchase or recovery, persists across reload; no double debit (7.501602ms)
+✔ legacy save migrates once, previously credited money remains collected, old save untouched (6.993376ms)
+✔ hour and offline catch-up conserve approved core totals, harvesting never increments revenue (1.889995ms)
+✔ renderer mounts, draws, uses one RAF and cleans up on hide/dispose (21.33248ms)
+✔ quantity purchase atomic, ownership limit and exact spendable debit; placement is free thereafter (32.58109ms)
+✔ quantity purchase rejects invalid, locked, unaffordable and no partial batch (4.486323ms)
+✔ busy cafe has staggered queue, one counter, continuous visitors, only confirmed tokens can create receive and carry (69.289539ms)
+✔ no stock creates pass-through visits without false sale; valid exit route avoids placed objects (5.816725ms)
+✔ terrain strictly preserves the 64 private tiles, public pads separate (6.662729ms)
+✔ screen corners backed by tile terrain at all camera extremes (2.696839ms)
+✔ confirmed receipt sequence stages and end (0.927447ms)
+✔ full screen camera preserves projection and accurate input at 4 desktop/mobile viewport sizes, panels and grid cells (9.297905ms)
+✔ normal world crowd matches 19 desktop / 15 mobile, unique ids, 5 keepers and 1 original customer supplied separately (21.37934ms)
+✔ crowd roots remain inside normal viewport with safe horizontal margin over 120s (49.937025ms)
+✔ ambient routes do not enter plot, walk poses move only along continuous segments (11.555903ms)
+✔ visual crowd isolated from approved domain and gateway; no money, inventory, plot mutation (25.221113ms)
+✔ visual confirmed sale only when new single-hour confirmed state has sales; no replay on stale, same, initial, reset or catch-up (0.351069ms)
+✔ stalls on public land; no ambient root enters a stall or decorative prop footprint (3.630765ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 341.310511

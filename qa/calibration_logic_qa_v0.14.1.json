@@ -1,0 +1,126 @@
+{
+  "scope": "Node VM mocked DOM/canvas; no real browser rendering, no real device, no engine or backend performance",
+  "browserAttempt": "Playwright could not start: /usr/lib/chromium/chromium missing; real browser QA NOT RUN",
+  "checks": [
+    {
+      "name": "All 12 embedded PNG sources and init",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Six galleries: 29 isolated frames",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Cash four size samples",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Canvas draw parameters finite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Confirmed phase t=1.1",
+      "status": "PASS",
+      "detail": "{\"state\":\"walk\",\"sprite\":\"walk:2\",\"confirmed\":\"true\",\"npcX\":\"1\",\"npcY\":\"0.2941176470588236\"}"
+    },
+    {
+      "name": "Confirmed phase t=3.8",
+      "status": "PASS",
+      "detail": "{\"state\":\"idle\",\"sprite\":\"actions:0\",\"confirmed\":\"true\",\"npcX\":\"1\",\"npcY\":\"3\"}"
+    },
+    {
+      "name": "Confirmed phase t=4.8",
+      "status": "PASS",
+      "detail": "{\"state\":\"receive\",\"sprite\":\"actions:1\",\"confirmed\":\"true\",\"npcX\":\"1\",\"npcY\":\"3\"}"
+    },
+    {
+      "name": "Confirmed phase t=6.1",
+      "status": "PASS",
+      "detail": "{\"state\":\"carry\",\"sprite\":\"actions:2\",\"confirmed\":\"true\",\"npcX\":\"1\",\"npcY\":\"3.874999999999999\"}"
+    },
+    {
+      "name": "Confirmed phase t=8.5",
+      "status": "PASS",
+      "detail": "{\"state\":\"sit\",\"sprite\":\"actions:3\",\"confirmed\":\"true\",\"npcX\":\"2\",\"npcY\":\"5\"}"
+    },
+    {
+      "name": "Confirmed phase t=11.4",
+      "status": "PASS",
+      "detail": "{\"state\":\"carry\",\"sprite\":\"actions:2\",\"confirmed\":\"true\",\"npcX\":\"1\",\"npcY\":\"4.409090909090909\"}"
+    },
+    {
+      "name": "Unconfirmed no cup t=4.8",
+      "status": "PASS",
+      "detail": "{\"state\":\"idle\",\"sprite\":\"actions:0\",\"confirmed\":\"false\",\"npcX\":\"1\",\"npcY\":\"3\"}"
+    },
+    {
+      "name": "Unconfirmed no cup t=6.2",
+      "status": "PASS",
+      "detail": "{\"state\":\"walk\",\"sprite\":\"npc_directions:3\",\"confirmed\":\"false\",\"npcX\":\"1\",\"npcY\":\"2.6595744680851063\"}"
+    },
+    {
+      "name": "Unconfirmed no cup t=8.5",
+      "status": "PASS",
+      "detail": "{\"state\":\"walk\",\"sprite\":\"npc_directions:3\",\"confirmed\":\"false\",\"npcX\":\"1\",\"npcY\":\"1.6808510638297873\"}"
+    },
+    {
+      "name": "Unconfirmed no cup t=11.4",
+      "status": "PASS",
+      "detail": "{\"state\":\"walk\",\"sprite\":\"npc_directions:3\",\"confirmed\":\"false\",\"npcX\":\"1\",\"npcY\":\"0.4468085106382982\"}"
+    },
+    {
+      "name": "Play advances positions",
+      "status": "PASS",
+      "detail": "[{\"state\":\"walk\",\"sprite\":\"walk:1\",\"confirmed\":\"true\",\"npcX\":\"0.23529411764705885\",\"npcY\":\"0\"},{\"state\":\"walk\",\"sprite\":\"walk:3\",\"confirmed\":\"true\",\"npcX\":\"0.5882352941176471\",\"npcY\":\"0\"}]"
+    },
+    {
+      "name": "Walk frame changes",
+      "status": "PASS",
+      "detail": "[\"walk:1\",\"walk:3\"]"
+    },
+    {
+      "name": "Pause holds frame",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reset returns entry",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reduced motion walk holds static view",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Demo path in bounds and avoids cart/second stool",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "name": "All rendered region dimensions valid",
+      "status": "PASS",
+      "detail": "46257 mock draw calls"
+    },
+    {
+      "name": "Approved LED rendered in stage and gallery",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Superseded lantern source region not drawn",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Manifest retains active replacement mapping",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Context merge note — 18/12/2026
+- Project name UpMart (formerly Cà Phê Nhỏ). Stage 5A Frontend. TASK-007H handled by Codex; its latest local implementation is not verified from this environment.
+- TASK-007K Additive art candidate built and tested against v0.29: 14/14 placeables mapped to transparent sprite, 56 visible rotation indices (mirrored/front approximation; real rear art pending), five product/ingredient/Cash assets and floor layer. No 007H regression by source replacement: manually merge renderer patch, preserve order/seat/seller and gateway. 45/45 Node + build; Chromium desktop/mobile 56/56 per viewport; 37 ART_LOCK unchanged.
+- Keep decisions D/E/U/V unchanged. No new gameplay, BE/DB/Auth/Hosting or Gold/payment. Owner art/scale/contact review and current Codex merge pending. New asset names under assets/task007k/.
+- TASK-007K status: **Review candidate / pending target merge**. TASK-007H remains independent priority P0. Do not move to 007I/007J or release without Owner approval.

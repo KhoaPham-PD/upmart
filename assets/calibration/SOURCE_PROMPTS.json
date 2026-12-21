@@ -1,0 +1,56 @@
+{
+  "method": "built-in image generation",
+  "assetSources": [
+    {
+      "key": "walk",
+      "prompt": "Use case: stylized-concept. Sprite source for original Vietnamese Street Life café game. Reference 1 is approved NPC identity, hairstyle, cream shirt, crossbody bag, dark trousers, brown shoes and stylized 3D proportions. Generate a clean four-frame walk cycle source sheet, exactly 2×2 isolated whole-body characters, equal cells, all four facing lower-right at the SAME orthographic 2:1 dimetric camera pitched down ~30 degrees, consistent head size/body scale, lighting and character identity. Top left left foot forward/right arm forward; top right passing pose right foot passing left; bottom left right foot forward/left arm forward; bottom right opposite passing pose. Full silhouette, both feet visible, no crop, plenty of gap between cells, no overlap. No grid, no labels, no ground/shadow, no extra people, no arrows, transparent background. Same framing/head and body scale and rhythm; the source will be sliced by metadata for frame-by-frame preview.",
+      "refs": [
+        "assets/pilot/npc_idle_viewA_pilot_v001.png"
+      ],
+      "sourceFilename": "exec-bd193cf1-2fd1-43ed-ab62-952788eee605.png"
+    },
+    {
+      "key": "actions",
+      "prompt": "Use case: stylized-concept. Source sprite pose sheet, exactly four isolated full-body renders in strict 2×2 grid with ample transparent space and no overlapping objects. Same adult NPC identity as reference 1 (cream shirt, bag, dark trousers, brown shoes, tidy hair), stylized 3D cartoon, warmer Vietnamese park aesthetic; same orthographic camera 2:1 dimetric ~30 degrees elevated, facing lower-right, same scale/light. Top left: idle neutral smiling hands relaxed, empty hands. Top right: one hand extended receiving a small takeaway paper cup with blank lid, friendly smile. Bottom left: standing, holding same cup close to chest, friendly smile. Bottom right: seated pose holding cup near mouth, knees bent at right angle, feet flat, BUT NO STOOL in image; reference 2 used solely to understand seat height. Render entire body with hands and shoes, no ground shadows or support geometry. No lettering, no border, no grid, no extra props. Transparent alpha, clean cutouts.",
+      "refs": [
+        "assets/pilot/npc_idle_viewA_pilot_v001.png",
+        "assets/pilot/stool_viewA_pilot_v001.png"
+      ],
+      "sourceFilename": "exec-6176b98c-30f8-4578-943e-d88f869132d5.png"
+    },
+    {
+      "key": "npc_directions",
+      "prompt": "Use case: stylized-concept. Original game NPC reference turnaround sprite source sheet. Render exactly four isolated complete NPCs in a regular 2×2 grid, ample separation, no cropping, consistent scale and same orthographic 2:1 dimetric fixed camera elevated 30 degrees. Reference 1 governs exact adult character identity, cream shirt, dark trousers, brown shoes, backpack-style crossbody bag, stylized 3D cartoon. Upper left facing screen bottom-right; upper right facing screen bottom-left; lower left facing screen upper-left (back visible); lower right facing screen upper-right (back visible). All idle with relaxed arms, feet visible; same proportions, warm diffuse upper-left light. No words, labels, borders, ground shadows, background, accessories, cups or extra characters. Transparent alpha.",
+      "refs": [
+        "assets/pilot/npc_idle_viewA_pilot_v001.png"
+      ],
+      "sourceFilename": "exec-52aa4908-d20a-4d8e-aab2-f66b5768b32d.png"
+    },
+    {
+      "key": "cart_directions",
+      "prompt": "Use case: stylized-concept. Turnaround sprite source for approved Vietnamese coffee cart. Reference 1 locks the exact same wood panel cart design, four posts, red-brown scalloped canopy, large wheel, metal coffee preparation details on countertop. Render four isolated whole carts in regular 2×2 grid, equal scale, ample margins and separation. Fixed orthographic dimetric 2:1 camera ~30 degrees above ground, same scale and consistent top-left warm diffuse lighting. Rotate the same physical cart about its vertical axis, top left front-oriented view as reference; top right 90 degrees clockwise; bottom left 180 degrees (back visible); bottom right 270 degrees. Keep two-by-one logical proportions and consistent same wheel/counter position in world, no redesign. No floor, ground shadow, text, logos, borders, labels, or extra objects. Transparent alpha.",
+      "refs": [
+        "assets/pilot/cart_viewA_pilot_v001.png"
+      ],
+      "sourceFilename": "exec-3cb0340b-ac73-4f2f-abc6-b9b18c85d387.png"
+    },
+    {
+      "key": "environment",
+      "prompt": "Use case: stylized-concept. Original Cà Phê Nhỏ Vietnamese park environment pilot, same warm matte stylized 3D Vietnamese Street Life and fixed orthographic dimetric 2:1 game camera pitched down 30 degrees. A transparent sprite source sheet with exactly four isolated environment props arranged in spacious even 2×2 grid: top-left leafy tropical park tree with trunk, top-right low round planter with leafy flowers, bottom-left traditional simple dark metal park lamppost, bottom-right wood and dark metal public park bench. Each self-contained cutout, no ground patch, no cast shadow, texture not oversaturated, soft upper-left sunlight, clean entire silhouettes. This is outside plot scenery, not purchasable player items. No text, labels, grid, logos, or background. Transparent.",
+      "refs": [
+        "references/MAIN_GAMEPLAY_DESKTOP_CONCEPT.png",
+        "assets/pilot/cart_viewA_pilot_v001.png"
+      ],
+      "sourceFilename": "exec-ae791533-efb7-498f-88e9-b8af94fb5d8e.png"
+    },
+    {
+      "key": "icons",
+      "prompt": "Use case: stylized-concept. Source sheet for small UI inventory/toolbar icons of original Cà Phê Nhỏ game. Precisely 3×3 evenly spaced matrix of nine isolated icons with consistent muted warm cream, green and earthy matte stylized 3D cartoon materials, match reference Cash UI kit; good recognizable silhouette at 32 px, no icon containers, no labels, no gradients behind, no words or text. Row 1 left to right: small hammer (Xây dựng), canvas shopping bag (Mua sắm), wooden inventory crate (Kho). Row 2: menu booklet with simple blank cup illustration (Menu), report clipboard with three bars (Báo cáo), coffee beans (ingredient). Row 3: white cream milk carton with no text, clear small Vietnamese iced black coffee takeaway cup, clear iced milk coffee cup with milk brown color. Keep all cutouts centered in their own cell, do not overlap or crop, no numbers/background/shadows. Transparent alpha. No extra icons or currency.",
+      "refs": [
+        "references/GAME_UI_KIT_CASH_CONCEPT.png"
+      ],
+      "sourceFilename": "exec-af000300-e879-4cbb-bef2-7e384c6e2471.png"
+    }
+  ],
+  "commercialRightsReview": "pending"
+}

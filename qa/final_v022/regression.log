@@ -1,0 +1,14 @@
+== node qa/prototype_v020/check.js ==
+27/27
+== python qa/prototype_v020/check_economy_parity.py ==
+Parity 92 / 92
+== node qa/prototype_v020/check_ui.js ==
+16/16
+== node qa/prototype_v020/check_walk.js ==
+10/10 raster poses 32
+== node qa/prototype_v020/check_local_reliability.js ==
+15/15
+== node qa/prototype_v020/check_render_lifecycle.js ==
+12/12 {"baseline":{"frames":120,"previewCalls":120,"p50ms":1.173,"p95ms":1.98},"candidate":{"frames":120,"previewCalls":0,"p50ms":0.729,"p95ms":1.154},"pointerCases":384}
+== node qa/prototype_v020/check_device_harness.js ==
+6/6

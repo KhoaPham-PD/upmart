@@ -1,0 +1,10 @@
+# v0.18.1 — Khôi phục hình ảnh NPC
+16/12/2026 · TASK-006B hotfix · theo yêu cầu Owner
+
+- Quyết định hiện hành: trả lại chính xác bộ nhân vật v0.17 (Vietnamese Street Life + Stylized 3D Cartoon Character); không thay đổi ngoại hình, trang phục, tỷ lệ, màu sắc của hình NPC đã duyệt nếu Owner chưa duyệt rõ ràng. Bộ 80 ảnh proxy Blender v0.18 chỉ lưu lịch sử kỹ thuật, không dùng trong playable hiện hành.
+- Atlas world và toàn bộ metadata frame byte/nội dung đồng nhất với v0.17; loại nguồn motion atlas khỏi bản bundle. Controller v0.18 giữ nguyên; ánh xạ pose sang sprite gốc, dùng 4 khung đi DR; các hướng còn lại dùng idle tương ứng; nhận, cầm ly, ngồi dùng sprite gốc; hipSeat/seat theo dấu ghế v0.17. Không tạo ảnh nhân vật mới.
+- Giữ nguyên cảnh quan v0.18, UI kit Cash/Gold, toàn bộ core, server, game rules, giá trị kinh tế, phạm vi MVP, D-001–018, E01–08, U01–08, V10. Local demo giữ khóa lưu v0.18 (tùy origin trình duyệt).
+- Hạn chế: sprite gốc chưa đủ chu kỳ đi bộ cả bốn hướng/đi cầm ly; lướt chân có thể còn ở 3 hướng và khi cầm ly; tiếp xúc bước chân và chuyển ngồi vẫn cần test. Không được coi kết quả kiểm định rig cũ là kết quả của bộ art đã khôi phục. Không tự thay mẫu để sửa animation; mọi bổ sung art giữ đúng mẫu và cần Owner review.
+- QA: 15/15 DOM/Canvas mock (gồm sprite gốc thực sự được draw và tất cả hướng/action ánh xạ), 27/27 domain/server, 92/92 fixture parity. So sánh nguồn world, frame metadata với v0.17; các nguồn park/HUD, scene, core, server và motion controller với v0.18 — pass. Chưa kiểm thử trực tiếp trên browser/device; ảnh xem trước là cảnh raster ghép từ asset thật, không phải screenshot.
+- TASK-006B In Review; chưa duyệt M01–M04, chưa mở TASK-006C hay TASK-005C. Không phải release cuối.
+- Bản HTML offline: design/CA_PHE_NHO_PLAYABLE_v0.18.1.html. Mở file bằng Chrome/Edge/Safari. Source: prototype/v0181/; chạy node prototype/v0181/server.js cho lab local hoặc python prototype/v0181/bundle.py để build. Gói source chứa asset cần thiết và QA. Không ghi đè bản v0.18.

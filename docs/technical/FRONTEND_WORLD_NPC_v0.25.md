@@ -1,0 +1,25 @@
+# TASK-007F.2 — Frontend toàn màn hình & NPC công viên · v0.25
+17/12/2026 | Agent 01 Director, 03 UX/UI, 04 Art, 05 Frontend (vai trò trong phiên này; không khẳng định agent độc lập). Owner yêu cầu làm trọn phần được giao trong ChatGPT, không cần Codex.
+## Các yêu cầu đã xác nhận
+- Full viewport gameplay, không khung cố định; HUD nổi, desktop side overlay, mobile bottom sheet.
+- Công viên nhộn nhịp có nhiều hàng quán NPC; nhận diện chủ quán, NPC ghé mua và người qua đường; đa dạng tuổi, giới, trang phục, tóc và da cùng style.
+- Desktop 18–20 NPC và mobile 14–16 NPC hiển thị trong normal gameplay. Không âm thầm hạ mục tiêu.
+## Implementation
+- React 19 + TS + Vite; dependency lock có; build production, HTML offline self-contained không CDN và static dist dùng phục vụ HTTP.
+- Camera dùng projection 64×32 cũ, 8×8 plot khóa; full canvas theo CSS viewport, backing DPR cap 2, overlay cam recenter, pointer inverse chính xác, không resize stretch. Ground cache invalidate khi resize/panel. Map public paths và road geometry mới, dùng texture/props approved; vị trí cảnh quan được chỉnh theo feedback. Existing art source and original plot size unchanged.
+- 4 quầy NPC trang trí: bánh mì, nước mía, trái cây, hoa. 13 identity candidates = 8 người qua đường + 5 chủ quán (quầy cà phê + 4 hàng quán). 8 rear sprites; front/rear quarter, trái/phải mirror đối với mẫu mới; 25 PNG sprite crops (13 front + 8 rear + 4 stalls); original NPC untouched. New motion cutouts with calibrated leg/arm bands, phase by distance, bounded raster cache, simple vendor/customer gesture. No new staff management.
+- 19 = 1 original customer + 5 shop keepers + 13 visitors and pedestrians on desktop; 15 = 1 + 5 + 9 mobile. Paths separate, mixed phases/speeds, pauses at stalls, public routes outside plot; root visibility counted, natural occlusion may temporarily hide part of a sprite. No permanent NPC labels. Camera shifts for panel and count requirement only applies normal gameplay. 
+- Original customer's journey, movement and receive/carry/seat maintain byte-identical approved motion modules. At most one representative receive per newly confirmed single-hour sale update; do not queue large elapsed offline sales. Source core, GameGateway, LocalGateway, save key and session store remain same. All other crowd positions and animations are private renderer state, never touch schema or ledger. 
+- Fixed latent v0.24 production UMD bundle issue in Vite pre-transform: browser branch forced for four legacy modules, disk bytes unchanged. Existing P0 panels, UI Kit Cash, icons and approved art lock unchanged except overlay positioning. Demo controls collapsed so no gameplay real-money or debug controls as dominant UI.
+- Cached ground, culling, DPR cap, bounded phase cache, one RAF, hidden-tab/reduced-motion handling. No server, auth, DB, hosting, deployment, paid infra, Gold, new player business or multiplayer.
+## Review status
+- See qa/frontend_v025/module_checks.log, build.log, browser_checks.log, browser_results.json, desktop and mobile screenshots. Actual engine is headless Chromium, desktop/mobile viewport/touch emulation not physical-device performance. Review new art and gait on Owner devices; new asset production rights/technical art lock not promoted.
+- New ambient walk uses two captured views + mirrored headings and approximate calibrated cutout rig; detail such as exact foot contact, limb seams, visitors naturally navigating around props and high density on low-end phones still requires review. No guarantee of zero visual intersections.
+- Existing catalog art (v0.23) for additional purchasable props/alternate cart rotation still thumbnails and existing world placeholders: not part of this focused task. Next FE work after review is those calibrated assets and integration, then static demo hosting if Owner authorizes. Do not move to backend/production QA yet.
+
+
+## Kết quả kiểm chứng thực thi ngày 17/12/2026
+- Build TypeScript + Vite: PASS. 23/23 Node tests, 37/37 art hashes exact. Core/motion/gait/art payload và contracts/localGateway/sessionStore byte-identical v0.24. Browser production UMD fix only config.
+- Chromium actual engine: 4 file:// responsive viewport tests and 1 HTTP production dist/reduced-motion smoke, no page errors. 4 viewports each: canvas full viewport/no overflow, crowd counts consistent across 2.2s RAF sampling, ambient no storage changes, 5 panels, 10 cà phê + 10 sữa cost 30, +1h sells 10 cups with 126 Cash, correct pointer/touch placement of stool at (6,6) without debit, reload retains state.
+- Desktop 1440×900 and 1280×720: 19/19; mobile emulation 390×844 and 430×932: 15/15. Headless RAF callback p95 ~16.7–16.8 ms, not physical device FPS or GPU benchmark. Browser test and screenshots in qa/frontend_v025.
+- UI/scene and new variants still require Owner visual acceptance on device; frame-accurate contact, accessibility/full playtest, actual phone performance and art rights not final QA. Existing world SKU placeholders untouched by this task.

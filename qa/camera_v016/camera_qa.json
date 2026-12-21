@@ -1,0 +1,96 @@
+{
+  "scope": "Blender camera matrix + source PNG/atlas checks; no production art acceptance, foot lock, rendering device or performance",
+  "checks": [
+    {
+      "check": "Actual camera +X at physical (128,64)",
+      "status": "PASS",
+      "detail": [
+        128.0,
+        64.0
+      ]
+    },
+    {
+      "check": "Actual camera +Y at physical (-128,64)",
+      "status": "PASS",
+      "detail": [
+        -128.0,
+        64.0
+      ]
+    },
+    {
+      "check": "Orthographic 2:1 projection scale",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "25 distinct bake IDs",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Shared projected ground anchor",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "20 actual NPC camera directions align with grid",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "4 unique 90-degree cart rotations",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Cart A/C long axis game X; B/D long axis game Y",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "NPC sole lower bounding mark at z=0 (not foot-lock)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "25 original transparent RGBA renders",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Silhouettes not clipped at render boundary",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Distinct rendered images (no duplicated file bytes)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Atlas rects within texture and anchor within rect",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rect guards do not overlap",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Atlas preserves original pixel crops exactly",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Walk clips each four sequential source frames",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Cup independent sprite",
+      "status": "PASS",
+      "detail": null
+    }
+  ]
+}

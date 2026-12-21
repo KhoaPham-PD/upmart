@@ -1,0 +1,213 @@
+{
+  "version": "0.13",
+  "status": "pilot-review-only",
+  "note": "No runtime calibration; logical footprints from ITEM_CATALOG, alpha bounding boxes are measured and not collision or pivot. Sources preserved.",
+  "assets": [
+    {
+      "assetId": "cart",
+      "catalogSku": "cart",
+      "environmentOnly": false,
+      "file": "assets/pilot/cart_viewA_pilot_v001.png",
+      "sourceVersion": "pilot_v001",
+      "sourceAndRights": {
+        "method": "AI image generation using approved design reference",
+        "sourceFile": "exec-3ff5b0c8-2338-4279-971b-bada7985812d.png",
+        "reference": "references/MAIN_GAMEPLAY_DESKTOP_CONCEPT.png",
+        "briefSummary": "Xe cà phê Việt Nam gỗ, mái che, dụng cụ; 1 góc nhìn tham chiếu, không người/chữ.",
+        "commercialRightsReview": "pending"
+      },
+      "dimensionsPx": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "alphaBBox128": [
+        369,
+        36,
+        1131,
+        987
+      ],
+      "alphaBBox128Aspect": 0.8013,
+      "alphaZeroFraction": 0.6968,
+      "footprintCells": [
+        2,
+        1
+      ],
+      "rotationDegrees": null,
+      "groundAnchorPx": null,
+      "trimOffsetPx": null,
+      "layer": "world",
+      "depthAnchorCells": null,
+      "animation": null,
+      "sha256": "ea20eb25cd13be636225d440b49b79c8d773fb3faaf9ac1683c32b9186d7dbec",
+      "reviewStatus": "pilot-awaiting-visual-review"
+    },
+    {
+      "assetId": "stool",
+      "catalogSku": "stool",
+      "environmentOnly": false,
+      "file": "assets/pilot/stool_viewA_pilot_v001.png",
+      "sourceVersion": "pilot_v001",
+      "sourceAndRights": {
+        "method": "AI image generation using approved design reference",
+        "sourceFile": "exec-a3ff5f06-605f-47d4-865b-a6dfd094b768.png",
+        "reference": "references/MAIN_GAMEPLAY_DESKTOP_CONCEPT.png",
+        "briefSummary": "Ghế nhựa thấp đỏ, 1 góc nhìn, riêng vật thể.",
+        "commercialRightsReview": "pending"
+      },
+      "dimensionsPx": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "alphaBBox128": [
+        361,
+        177,
+        1149,
+        880
+      ],
+      "alphaBBox128Aspect": 1.1209,
+      "alphaZeroFraction": 0.7826,
+      "footprintCells": [
+        1,
+        1
+      ],
+      "rotationDegrees": null,
+      "groundAnchorPx": null,
+      "trimOffsetPx": null,
+      "layer": "world",
+      "depthAnchorCells": null,
+      "animation": null,
+      "sha256": "c2673481abeb61dc7f15ff54d459eb26538688f67f4a229261d692be2294f59f",
+      "reviewStatus": "pilot-awaiting-visual-review"
+    },
+    {
+      "assetId": "tile",
+      "catalogSku": null,
+      "environmentOnly": true,
+      "file": "assets/pilot/ground_tile_pilot_v001.png",
+      "sourceVersion": "pilot_v001",
+      "sourceAndRights": {
+        "method": "AI image generation using approved design reference",
+        "sourceFile": "exec-a456c842-e736-46ff-889c-25907817168c.png",
+        "reference": "references/MAIN_GAMEPLAY_DESKTOP_CONCEPT.png",
+        "briefSummary": "Mẫu nền lát đất nung hình thoi 2:1; mặt phẳng không đường viền, riêng nền.",
+        "commercialRightsReview": "pending"
+      },
+      "dimensionsPx": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBBox128": [
+        120,
+        59,
+        1652,
+        826
+      ],
+      "alphaBBox128Aspect": 1.9974,
+      "alphaZeroFraction": 0.6201,
+      "footprintCells": null,
+      "rotationDegrees": null,
+      "groundAnchorPx": null,
+      "trimOffsetPx": null,
+      "layer": "ground",
+      "depthAnchorCells": null,
+      "animation": null,
+      "sha256": "3701122ca3b294906af23bd8d6067b8493f6b3158f62da43ba34a1e61a033990",
+      "reviewStatus": "pilot-awaiting-visual-review"
+    },
+    {
+      "assetId": "npc",
+      "catalogSku": null,
+      "environmentOnly": false,
+      "file": "assets/pilot/npc_idle_viewA_pilot_v001.png",
+      "sourceVersion": "pilot_v001",
+      "sourceAndRights": {
+        "method": "AI image generation using approved design reference",
+        "sourceFile": "exec-4e7722c0-4a91-43ce-8772-eed20eef1a03.png",
+        "reference": "references/MAIN_GAMEPLAY_DESKTOP_CONCEPT.png",
+        "briefSummary": "NPC trưởng thành cartoon, áo sáng/quần tối, dáng idle, biểu cảm thân thiện, không cầm ly.",
+        "commercialRightsReview": "pending"
+      },
+      "dimensionsPx": [
+        1144,
+        1375
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBBox128": [
+        356,
+        40,
+        784,
+        1346
+      ],
+      "alphaBBox128Aspect": 0.3277,
+      "alphaZeroFraction": 0.7538,
+      "footprintCells": null,
+      "rotationDegrees": null,
+      "groundAnchorPx": null,
+      "trimOffsetPx": null,
+      "layer": "npc",
+      "depthAnchorCells": null,
+      "animation": null,
+      "sha256": "c556dc4de21074c6e52839512f015808708bbd9701455bbc0529df24191bc886",
+      "reviewStatus": "pilot-awaiting-visual-review"
+    },
+    {
+      "assetId": "cash",
+      "catalogSku": null,
+      "environmentOnly": false,
+      "file": "assets/pilot/cash_icon_pilot_v001.png",
+      "sourceVersion": "pilot_v001",
+      "sourceAndRights": {
+        "method": "AI image generation using approved design reference",
+        "sourceFile": "exec-99bb24e2-6451-4408-be93-ec12ba73d80e.png",
+        "reference": "references/GAME_UI_KIT_CASH_CONCEPT.png",
+        "briefSummary": "Tiền giấy xanh hư cấu, không mệnh giá/chữ; không phải Gold.",
+        "commercialRightsReview": "pending"
+      },
+      "dimensionsPx": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "alphaBBox128": [
+        322,
+        190,
+        1197,
+        825
+      ],
+      "alphaBBox128Aspect": 1.378,
+      "alphaZeroFraction": 0.7456,
+      "footprintCells": null,
+      "rotationDegrees": null,
+      "groundAnchorPx": null,
+      "trimOffsetPx": null,
+      "layer": "hud",
+      "depthAnchorCells": null,
+      "animation": null,
+      "sha256": "86149206e3785fac1c777cc6869f0c1b115b0a7182c1c56e286f3bb0087dd6f3",
+      "reviewStatus": "pilot-awaiting-visual-review"
+    }
+  ]
+}

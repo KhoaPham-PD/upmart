@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-17",
+  "owner_review": "Giai đoạn 4: tôi duyệt nhé",
+  "scope": "v0.23 visual direction and proposed reuse; not production calibration, rights or final runtime acceptance",
+  "baseline_lock": "ART_LOCK.json unchanged",
+  "sourceSheet": {
+    "path": "assets/stage4_v023/source/catalog_sheet.png",
+    "sha256": "c4d71263fccf782c2f4f51f7ceca774bfd91139f457408074f5c1c2b58ad08c5",
+    "provenance": "AI generated 2026-12-17 using existing project art as reference; original output preserved",
+    "rights": "commercial release review outstanding"
+  },
+  "entries": [
+    {
+      "sku": "machine",
+      "path": "assets/stage4_v023/sprites/machine.png",
+      "sha256": "2e6a8197d1c9595a93d843ade913d4dc05e73aa6d45b65599589bb1004bdb4c4",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "storage",
+      "path": "assets/stage4_v023/sprites/storage.png",
+      "sha256": "dce184f77515aa8dbffc3debcf135cf023ace42ce35c3c5607a3c8fdb8a159d9",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "kiosk",
+      "path": "assets/stage4_v023/sprites/kiosk.png",
+      "sha256": "212d442fee9679cf895b475ade73ef5eca9ba9246c85420d7efd489b0f8cd174",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "shop",
+      "path": "assets/stage4_v023/sprites/shop.png",
+      "sha256": "70c0b52f4011e39009428ed0823a418a04b7e430272bbdf12fcee1d8f99a24ec",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "table",
+      "path": "assets/stage4_v023/sprites/table.png",
+      "sha256": "cf0f74307f2067b000c5a3ec72d79e8027ad773baef10847d9b187716b2307fc",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "sign",
+      "path": "assets/stage4_v023/sprites/sign.png",
+      "sha256": "4964a3492df93b4acbdf9305942617db2b946032e064aa42a0261721d1dfed4e",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "fence",
+      "path": "assets/stage4_v023/sprites/fence.png",
+      "sha256": "0d7a2ab75c238b1fb54e0eb2605ad7b23bf3091986433c581f512af4ed688f68",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "floor",
+      "path": "assets/stage4_v023/sprites/floor.png",
+      "sha256": "c6b208ff72311a49bf8cce144c8b2802fbb6a5a1f7e70b414f1412e943b6bd77",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "canopy",
+      "path": "assets/stage4_v023/sprites/canopy.png",
+      "sha256": "0bd4bcd080d28a672b4673f203c35f7b5a890717d171b0e761f9ba614bb266a7",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "plant",
+      "path": "assets/stage4_v023/sprites/plant.png",
+      "sha256": "668c137f2475d069a1e886aa7408bce6920ef1320ea49f71c2c50bbaf44a4c76",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "lamp",
+      "path": "assets/stage4_v023/sprites/lamp.png",
+      "sha256": "1075c1b9110b537327f9ce2125797bc8f8f0a733753128cc6a812eb80020a260",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "bench",
+      "path": "assets/stage4_v023/sprites/bench.png",
+      "sha256": "e9c0d4a85d0ddd2ab0e8fb69c6c72f985364a0588e9c9aa06cd1b4a62e5a55bd",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "cart_view_b",
+      "path": "assets/stage4_v023/sprites/cart_view_b.png",
+      "sha256": "2a3cf5bf5b1c2bfe6f2d171b07c33a138d1f867f5878c252d0b7320c435db11d",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "cart_view_c",
+      "path": "assets/stage4_v023/sprites/cart_view_c.png",
+      "sha256": "d6f1bb5038e30cdadbe4e7fbb327934c0f7089e9d7603b91ba9d2cf39e4ed925",
+      "status": "visual-approved-technical-pending"
+    },
+    {
+      "sku": "cart_view_d",
+      "path": "assets/stage4_v023/sprites/cart_view_d.png",
+      "sha256": "d43dc3c50f20ffaaf0fad4c431ebc61c17bdb4bfdcd24cec2e41f79a41a2d864",
+      "status": "visual-approved-technical-pending"
+    }
+  ]
+}

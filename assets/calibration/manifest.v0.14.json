@@ -1,0 +1,1244 @@
+{
+  "version": "0.14",
+  "status": "prototype-only",
+  "projection": {
+    "tileWidthPx": 128,
+    "tileHeightPx": 64,
+    "grid": [
+      8,
+      8
+    ],
+    "entry": [
+      0,
+      0
+    ],
+    "directionByAxis": {
+      "+x": "DR",
+      "+y": "DL",
+      "-x": "UL",
+      "-y": "UR"
+    },
+    "formula": "screen=(originX+(x-y)*64, originY+(x+y)*32)",
+    "camera": "2:1 dimetric display target; source camera not measured"
+  },
+  "assets": {
+    "cart": {
+      "path": "assets/pilot/cart_viewA_pilot_v001.png",
+      "dimensionsPx": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "ea20eb25cd13be636225d440b49b79c8d773fb3faaf9ac1683c32b9186d7dbec",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "alphaZeroFraction": 0.6968,
+      "sheet": [
+        1,
+        1
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "bbox": [
+            369,
+            36,
+            1131,
+            987
+          ],
+          "sourceRect": [
+            363,
+            30,
+            1137,
+            993
+          ],
+          "estimatedGroundAnchorPx": [
+            750.0,
+            986
+          ],
+          "borderGapPx": 36,
+          "review": "visual-check-required"
+        }
+      ]
+    },
+    "stool": {
+      "path": "assets/pilot/stool_viewA_pilot_v001.png",
+      "dimensionsPx": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "c2673481abeb61dc7f15ff54d459eb26538688f67f4a229261d692be2294f59f",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "alphaZeroFraction": 0.7826,
+      "sheet": [
+        1,
+        1
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "bbox": [
+            361,
+            177,
+            1149,
+            880
+          ],
+          "sourceRect": [
+            355,
+            171,
+            1155,
+            886
+          ],
+          "estimatedGroundAnchorPx": [
+            755.0,
+            879
+          ],
+          "borderGapPx": 144,
+          "review": "visual-check-required"
+        }
+      ]
+    },
+    "tile": {
+      "path": "assets/pilot/ground_tile_pilot_v001.png",
+      "dimensionsPx": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "sha256": "3701122ca3b294906af23bd8d6067b8493f6b3158f62da43ba34a1e61a033990",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.6201,
+      "sheet": [
+        1,
+        1
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            1774,
+            887
+          ],
+          "bbox": [
+            120,
+            59,
+            1652,
+            826
+          ],
+          "sourceRect": [
+            114,
+            53,
+            1658,
+            832
+          ],
+          "estimatedGroundAnchorPx": [
+            886.0,
+            825
+          ],
+          "borderGapPx": 59,
+          "review": "visual-check-required"
+        }
+      ]
+    },
+    "npc": {
+      "path": "assets/pilot/npc_idle_viewA_pilot_v001.png",
+      "dimensionsPx": [
+        1144,
+        1375
+      ],
+      "mode": "RGBA",
+      "sha256": "c556dc4de21074c6e52839512f015808708bbd9701455bbc0529df24191bc886",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.7538,
+      "sheet": [
+        1,
+        1
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            1144,
+            1375
+          ],
+          "bbox": [
+            356,
+            40,
+            784,
+            1346
+          ],
+          "sourceRect": [
+            350,
+            34,
+            790,
+            1352
+          ],
+          "estimatedGroundAnchorPx": [
+            570.0,
+            1345
+          ],
+          "borderGapPx": 29,
+          "review": "visual-check-required"
+        }
+      ]
+    },
+    "cash": {
+      "path": "assets/pilot/cash_icon_pilot_v001.png",
+      "dimensionsPx": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "86149206e3785fac1c777cc6869f0c1b115b0a7182c1c56e286f3bb0087dd6f3",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "alphaZeroFraction": 0.7456,
+      "sheet": [
+        1,
+        1
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "bbox": [
+            322,
+            190,
+            1197,
+            825
+          ],
+          "sourceRect": [
+            316,
+            184,
+            1203,
+            831
+          ],
+          "estimatedGroundAnchorPx": [
+            759.5,
+            824
+          ],
+          "borderGapPx": 190,
+          "review": "visual-check-required"
+        }
+      ]
+    },
+    "walk": {
+      "path": "assets/calibration/walk_source_v001.png",
+      "dimensionsPx": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "sha256": "fe60d803f3b4e7235e01b077368f9ba64721e1d7ab63c69e0e6f3460095214de",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.8721,
+      "sheet": [
+        2,
+        2
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            887,
+            444
+          ],
+          "bbox": [
+            344,
+            14,
+            548,
+            426
+          ],
+          "sourceRect": [
+            338,
+            8,
+            554,
+            432
+          ],
+          "estimatedGroundAnchorPx": [
+            446.0,
+            425
+          ],
+          "borderGapPx": 14,
+          "review": "visual-check-required",
+          "role": "left contact"
+        },
+        {
+          "cell": 1,
+          "cellRect": [
+            887,
+            0,
+            1774,
+            444
+          ],
+          "bbox": [
+            1250,
+            14,
+            1419,
+            433
+          ],
+          "sourceRect": [
+            1244,
+            8,
+            1425,
+            439
+          ],
+          "estimatedGroundAnchorPx": [
+            1334.5,
+            432
+          ],
+          "borderGapPx": 11,
+          "review": "visual-check-required",
+          "role": "passing A"
+        },
+        {
+          "cell": 2,
+          "cellRect": [
+            0,
+            444,
+            887,
+            887
+          ],
+          "bbox": [
+            347,
+            463,
+            559,
+            868
+          ],
+          "sourceRect": [
+            341,
+            457,
+            565,
+            874
+          ],
+          "estimatedGroundAnchorPx": [
+            453.0,
+            867
+          ],
+          "borderGapPx": 19,
+          "review": "visual-check-required",
+          "role": "right contact"
+        },
+        {
+          "cell": 3,
+          "cellRect": [
+            887,
+            444,
+            1774,
+            887
+          ],
+          "bbox": [
+            1251,
+            463,
+            1413,
+            875
+          ],
+          "sourceRect": [
+            1245,
+            457,
+            1419,
+            881
+          ],
+          "estimatedGroundAnchorPx": [
+            1332.0,
+            874
+          ],
+          "borderGapPx": 12,
+          "review": "visual-check-required",
+          "role": "passing B"
+        }
+      ],
+      "review": "prototype-unapproved",
+      "bboxHeightSummary": {
+        "range": [
+          405,
+          419
+        ],
+        "median": 412.0,
+        "variationPctRelativeMedian": 3.4,
+        "note": "Pose height varies; bbox height is not physical scale. No uniform rescale per frame."
+      }
+    },
+    "actions": {
+      "path": "assets/calibration/actions_source_v001.png",
+      "dimensionsPx": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "sha256": "56b767f072b00fb6aaebcc7c7d14fde170244e77371aa72c32935563b2512207",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.8875,
+      "sheet": [
+        2,
+        2
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            887,
+            444
+          ],
+          "bbox": [
+            390,
+            12,
+            525,
+            420
+          ],
+          "sourceRect": [
+            384,
+            6,
+            531,
+            426
+          ],
+          "estimatedGroundAnchorPx": [
+            457.5,
+            419
+          ],
+          "borderGapPx": 12,
+          "review": "visual-check-required",
+          "role": "idle neutral"
+        },
+        {
+          "cell": 1,
+          "cellRect": [
+            887,
+            0,
+            1774,
+            444
+          ],
+          "bbox": [
+            1181,
+            11,
+            1397,
+            420
+          ],
+          "sourceRect": [
+            1175,
+            5,
+            1403,
+            426
+          ],
+          "estimatedGroundAnchorPx": [
+            1289.0,
+            419
+          ],
+          "borderGapPx": 11,
+          "review": "visual-check-required",
+          "role": "receive gesture (empty hand)"
+        },
+        {
+          "cell": 2,
+          "cellRect": [
+            0,
+            444,
+            887,
+            887
+          ],
+          "bbox": [
+            391,
+            456,
+            531,
+            867
+          ],
+          "sourceRect": [
+            385,
+            450,
+            537,
+            873
+          ],
+          "estimatedGroundAnchorPx": [
+            461.0,
+            866
+          ],
+          "borderGapPx": 12,
+          "review": "visual-check-required",
+          "role": "stand/carry with baked cup"
+        },
+        {
+          "cell": 3,
+          "cellRect": [
+            887,
+            444,
+            1774,
+            887
+          ],
+          "bbox": [
+            1174,
+            481,
+            1381,
+            878
+          ],
+          "sourceRect": [
+            1168,
+            475,
+            1387,
+            884
+          ],
+          "estimatedGroundAnchorPx": [
+            1277.5,
+            877
+          ],
+          "borderGapPx": 9,
+          "review": "visual-check-required",
+          "role": "sit/drink with baked cup"
+        }
+      ],
+      "review": "prototype-unapproved",
+      "bboxHeightSummary": {
+        "range": [
+          397,
+          411
+        ],
+        "median": 408.5,
+        "variationPctRelativeMedian": 3.43,
+        "note": "Pose height varies; bbox height is not physical scale. No uniform rescale per frame."
+      }
+    },
+    "npc_directions": {
+      "path": "assets/calibration/npc_directions_source_v001.png",
+      "dimensionsPx": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "sha256": "777eeb769442c4ed98a08bbfa34e770f1a2f418d293d4c99b5179625e3e61d20",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.8831,
+      "sheet": [
+        2,
+        2
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            887,
+            444
+          ],
+          "bbox": [
+            394,
+            12,
+            542,
+            430
+          ],
+          "sourceRect": [
+            388,
+            6,
+            548,
+            436
+          ],
+          "estimatedGroundAnchorPx": [
+            468.0,
+            429
+          ],
+          "borderGapPx": 12,
+          "review": "visual-check-required",
+          "role": "DR"
+        },
+        {
+          "cell": 1,
+          "cellRect": [
+            887,
+            0,
+            1774,
+            444
+          ],
+          "bbox": [
+            1232,
+            13,
+            1379,
+            430
+          ],
+          "sourceRect": [
+            1226,
+            7,
+            1385,
+            436
+          ],
+          "estimatedGroundAnchorPx": [
+            1305.5,
+            429
+          ],
+          "borderGapPx": 13,
+          "review": "visual-check-required",
+          "role": "DL"
+        },
+        {
+          "cell": 2,
+          "cellRect": [
+            0,
+            444,
+            887,
+            887
+          ],
+          "bbox": [
+            394,
+            458,
+            540,
+            874
+          ],
+          "sourceRect": [
+            388,
+            452,
+            546,
+            880
+          ],
+          "estimatedGroundAnchorPx": [
+            467.0,
+            873
+          ],
+          "borderGapPx": 13,
+          "review": "visual-check-required",
+          "role": "UL"
+        },
+        {
+          "cell": 3,
+          "cellRect": [
+            887,
+            444,
+            1774,
+            887
+          ],
+          "bbox": [
+            1235,
+            458,
+            1381,
+            874
+          ],
+          "sourceRect": [
+            1229,
+            452,
+            1387,
+            880
+          ],
+          "estimatedGroundAnchorPx": [
+            1308.0,
+            873
+          ],
+          "borderGapPx": 13,
+          "review": "visual-check-required",
+          "role": "UR"
+        }
+      ],
+      "review": "prototype-unapproved",
+      "bboxHeightSummary": {
+        "range": [
+          416,
+          418
+        ],
+        "median": 416.5,
+        "variationPctRelativeMedian": 0.48,
+        "note": "Pose height varies; bbox height is not physical scale. No uniform rescale per frame."
+      }
+    },
+    "cart_directions": {
+      "path": "assets/calibration/cart_directions_source_v001.png",
+      "dimensionsPx": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "sha256": "ea63fe143ec23be8e34e320c149621e74a3965fff21ae77b5c005c57e9a8ff96",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.7861,
+      "sheet": [
+        2,
+        2
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            887,
+            444
+          ],
+          "bbox": [
+            326,
+            9,
+            677,
+            437
+          ],
+          "sourceRect": [
+            320,
+            3,
+            683,
+            443
+          ],
+          "estimatedGroundAnchorPx": [
+            501.5,
+            436
+          ],
+          "borderGapPx": 7,
+          "review": "visual-check-required",
+          "role": "view A"
+        },
+        {
+          "cell": 1,
+          "cellRect": [
+            887,
+            0,
+            1774,
+            444
+          ],
+          "bbox": [
+            1192,
+            9,
+            1383,
+            429
+          ],
+          "sourceRect": [
+            1186,
+            3,
+            1389,
+            435
+          ],
+          "estimatedGroundAnchorPx": [
+            1287.5,
+            428
+          ],
+          "borderGapPx": 9,
+          "review": "visual-check-required",
+          "role": "view B candidate"
+        },
+        {
+          "cell": 2,
+          "cellRect": [
+            0,
+            444,
+            887,
+            887
+          ],
+          "bbox": [
+            347,
+            461,
+            677,
+            868
+          ],
+          "sourceRect": [
+            341,
+            455,
+            683,
+            874
+          ],
+          "estimatedGroundAnchorPx": [
+            512.0,
+            867
+          ],
+          "borderGapPx": 17,
+          "review": "visual-check-required",
+          "role": "view C candidate"
+        },
+        {
+          "cell": 3,
+          "cellRect": [
+            887,
+            444,
+            1774,
+            887
+          ],
+          "bbox": [
+            1195,
+            452,
+            1379,
+            868
+          ],
+          "sourceRect": [
+            1189,
+            446,
+            1385,
+            874
+          ],
+          "estimatedGroundAnchorPx": [
+            1287.0,
+            867
+          ],
+          "borderGapPx": 8,
+          "review": "visual-check-required",
+          "role": "view D candidate"
+        }
+      ],
+      "review": "prototype-unapproved",
+      "bboxHeightSummary": {
+        "range": [
+          407,
+          428
+        ],
+        "median": 418.0,
+        "variationPctRelativeMedian": 5.02,
+        "note": "Pose height varies; bbox height is not physical scale. No uniform rescale per frame."
+      }
+    },
+    "environment": {
+      "path": "assets/calibration/environment_source_v001.png",
+      "dimensionsPx": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "sha256": "da7e038c2a1890aea7a53a5c8b5fcb3885dfe9aa4005d9203128ada411eacd17",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.7879,
+      "sheet": [
+        2,
+        2
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            887,
+            444
+          ],
+          "bbox": [
+            242,
+            11,
+            711,
+            426
+          ],
+          "sourceRect": [
+            236,
+            5,
+            717,
+            432
+          ],
+          "estimatedGroundAnchorPx": [
+            476.5,
+            425
+          ],
+          "borderGapPx": 11,
+          "review": "visual-check-required",
+          "role": "tree"
+        },
+        {
+          "cell": 1,
+          "cellRect": [
+            887,
+            0,
+            1774,
+            444
+          ],
+          "bbox": [
+            1105,
+            98,
+            1469,
+            355
+          ],
+          "sourceRect": [
+            1099,
+            92,
+            1475,
+            361
+          ],
+          "estimatedGroundAnchorPx": [
+            1287.0,
+            354
+          ],
+          "borderGapPx": 89,
+          "review": "visual-check-required",
+          "role": "planter"
+        },
+        {
+          "cell": 2,
+          "cellRect": [
+            0,
+            444,
+            887,
+            887
+          ],
+          "bbox": [
+            416,
+            455,
+            522,
+            876
+          ],
+          "sourceRect": [
+            410,
+            449,
+            528,
+            882
+          ],
+          "estimatedGroundAnchorPx": [
+            469.0,
+            875
+          ],
+          "borderGapPx": 11,
+          "review": "visual-check-required",
+          "role": "lamppost"
+        },
+        {
+          "cell": 3,
+          "cellRect": [
+            887,
+            444,
+            1774,
+            887
+          ],
+          "bbox": [
+            1094,
+            497,
+            1520,
+            854
+          ],
+          "sourceRect": [
+            1088,
+            491,
+            1526,
+            860
+          ],
+          "estimatedGroundAnchorPx": [
+            1307.0,
+            853
+          ],
+          "borderGapPx": 33,
+          "review": "visual-check-required",
+          "role": "public bench"
+        }
+      ],
+      "review": "prototype-unapproved"
+    },
+    "icons": {
+      "path": "assets/calibration/icons_source_v001.png",
+      "dimensionsPx": [
+        1261,
+        1247
+      ],
+      "mode": "RGBA",
+      "sha256": "147a046dcd57bea2509595887635d0495538a8c429f531fd3075d13fabc5709c",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.5414,
+      "sheet": [
+        3,
+        3
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "cellRect": [
+            0,
+            0,
+            441,
+            408
+          ],
+          "bbox": [
+            111,
+            83,
+            396,
+            377
+          ],
+          "sourceRect": [
+            105,
+            77,
+            402,
+            383
+          ],
+          "estimatedGroundAnchorPx": [
+            253.5,
+            376
+          ],
+          "borderGapPx": 31,
+          "review": "visual-check-required",
+          "role": "build"
+        },
+        {
+          "cell": 1,
+          "cellRect": [
+            441,
+            0,
+            812,
+            408
+          ],
+          "bbox": [
+            487,
+            69,
+            767,
+            381
+          ],
+          "sourceRect": [
+            481,
+            63,
+            773,
+            387
+          ],
+          "estimatedGroundAnchorPx": [
+            627.0,
+            380
+          ],
+          "borderGapPx": 27,
+          "review": "visual-check-required",
+          "role": "shop"
+        },
+        {
+          "cell": 2,
+          "cellRect": [
+            812,
+            0,
+            1261,
+            408
+          ],
+          "bbox": [
+            870,
+            95,
+            1166,
+            380
+          ],
+          "sourceRect": [
+            864,
+            89,
+            1172,
+            386
+          ],
+          "estimatedGroundAnchorPx": [
+            1018.0,
+            379
+          ],
+          "borderGapPx": 28,
+          "review": "visual-check-required",
+          "role": "inventory"
+        },
+        {
+          "cell": 3,
+          "cellRect": [
+            0,
+            408,
+            441,
+            798
+          ],
+          "bbox": [
+            101,
+            460,
+            362,
+            765
+          ],
+          "sourceRect": [
+            95,
+            454,
+            368,
+            771
+          ],
+          "estimatedGroundAnchorPx": [
+            231.5,
+            764
+          ],
+          "borderGapPx": 33,
+          "review": "visual-check-required",
+          "role": "menu"
+        },
+        {
+          "cell": 4,
+          "cellRect": [
+            441,
+            408,
+            812,
+            798
+          ],
+          "bbox": [
+            499,
+            437,
+            756,
+            772
+          ],
+          "sourceRect": [
+            493,
+            431,
+            762,
+            778
+          ],
+          "estimatedGroundAnchorPx": [
+            627.5,
+            771
+          ],
+          "borderGapPx": 26,
+          "review": "visual-check-required",
+          "role": "report"
+        },
+        {
+          "cell": 5,
+          "cellRect": [
+            812,
+            408,
+            1261,
+            798
+          ],
+          "bbox": [
+            859,
+            479,
+            1191,
+            759
+          ],
+          "sourceRect": [
+            853,
+            473,
+            1197,
+            765
+          ],
+          "estimatedGroundAnchorPx": [
+            1025.0,
+            758
+          ],
+          "borderGapPx": 39,
+          "review": "visual-check-required",
+          "role": "coffee"
+        },
+        {
+          "cell": 6,
+          "cellRect": [
+            0,
+            798,
+            441,
+            1247
+          ],
+          "bbox": [
+            105,
+            847,
+            366,
+            1187
+          ],
+          "sourceRect": [
+            99,
+            841,
+            372,
+            1193
+          ],
+          "estimatedGroundAnchorPx": [
+            235.5,
+            1186
+          ],
+          "borderGapPx": 49,
+          "review": "visual-check-required",
+          "role": "milk"
+        },
+        {
+          "cell": 7,
+          "cellRect": [
+            441,
+            798,
+            812,
+            1247
+          ],
+          "bbox": [
+            497,
+            825,
+            760,
+            1187
+          ],
+          "sourceRect": [
+            491,
+            819,
+            766,
+            1193
+          ],
+          "estimatedGroundAnchorPx": [
+            628.5,
+            1186
+          ],
+          "borderGapPx": 27,
+          "review": "visual-check-required",
+          "role": "black coffee"
+        },
+        {
+          "cell": 8,
+          "cellRect": [
+            812,
+            798,
+            1261,
+            1247
+          ],
+          "bbox": [
+            892,
+            827,
+            1154,
+            1187
+          ],
+          "sourceRect": [
+            886,
+            821,
+            1160,
+            1193
+          ],
+          "estimatedGroundAnchorPx": [
+            1023.0,
+            1186
+          ],
+          "borderGapPx": 29,
+          "review": "visual-check-required",
+          "role": "milk coffee"
+        }
+      ],
+      "splitNote": "Non-uniform boundaries at empty alpha projection lanes; original thirds collided with four icon regions.",
+      "review": "prototype-unapproved"
+    }
+  },
+  "issues": [],
+  "tileProjectionMeasurement": {
+    "alphaBBox128Aspect": 1.99739,
+    "targetAspect": 2,
+    "relativeAspectErrorPct": 0.13,
+    "passedWithin1Percent": true,
+    "seamlessTextureVerified": false
+  }
+}

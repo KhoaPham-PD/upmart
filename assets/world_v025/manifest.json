@@ -1,0 +1,36 @@
+{
+  "status": "OWNER_REVIEW_CANDIDATE_NOT_ART_LOCK",
+  "assets": {
+    "bread.png": "690c5b59b7f88dc8871ceb2231f2db86b7cae677d4ef2574739f7ff32a613a7d",
+    "flowers.png": "97e29393821830bcce437fe8a738acccad69b592e8ede540454a0f2bc0cab523",
+    "fruit.png": "1b2b884caab2fdfbcb37d9469dc0e5b4bfaef3140c00eb106757bca26044cd47",
+    "juice.png": "b03b0ad9a1af038f9772906d6c7146659de398e4b7462736a30e1af87b1586a4",
+    "npc-0-back.png": "b7739ea9937ad099d6f3b6a1ed21c73896fcbc94b248665662bd2817c491db65",
+    "npc-0-front.png": "fd33b283d4e00ee5a3b5de620d8f0795cc8e64565fe31c2ea697ad1509f04cd5",
+    "npc-1-back.png": "10f1ea10077a956533a72e93ed428b3d10b642e98eec0283c29147b095fea565",
+    "npc-1-front.png": "98ad995f27ddc0ab80eec4f4bbce751681bdbda51f3de4a76011221963cefd9e",
+    "npc-10-front.png": "84b8e7abd20d52be3f02c29819d2e10b7e908c0c17757fea5e81ac3fc753cc8a",
+    "npc-11-front.png": "11c972451cf1f7a55656b94431a503cf405054c49a5b1cddc47842b6628ff7d1",
+    "npc-12-front.png": "040ec782bd9648ea1e92524b94f5633fbed2182dac3dad60b54bdd4bb9a73886",
+    "npc-2-back.png": "5670a535a52c29f11a7102c3eccc7775e665610d42c3b7d32fb45629afa93092",
+    "npc-2-front.png": "eba075944e226243a968d79b26812d85227068a8b4e130e333d02de2729d3c0d",
+    "npc-3-back.png": "11ba65b31bf20ed59858628d022903ca58d92b03195010dbc2f2f9aa53a610de",
+    "npc-3-front.png": "a132e36fd270441d2a53a76e501210bedbed32cedf9d6ba3d79333b7fc8c9ea1",
+    "npc-4-back.png": "bc26845340ba18bcb0d8ad373d519e633ae7b7fec1fcd22a83a1725a5493a509",
+    "npc-4-front.png": "26a74f4838525fbbbc6a4ee2319e71efba911f69f70e8dca256fa7dad62465ea",
+    "npc-5-back.png": "f2e41ada16ae5f1e3be3c654ce019b33b4acaa1d182808acfaf7cddebeecdeba",
+    "npc-5-front.png": "533c7823771633db3c337f52023545dbc1e1e7e9d1bc3a7c78a01dc54fc86bb7",
+    "npc-6-back.png": "2e28281c2c0928f917662d687dfabde55e8edd7463d0966ae0fb55747d9f6a28",
+    "npc-6-front.png": "a278743ba0b54edb507b25e5c9c1bf5716b39e8021f1db554e888dbf62b73eb2",
+    "npc-7-back.png": "5b03d1f4cb656fc1358079d2857f3de90dfc642079b70c7b36975a63501cc746",
+    "npc-7-front.png": "4bc15104432486ff27efac1f1bfd72519c18be225d02c8e62a2a8faf7838ebeb",
+    "npc-8-front.png": "ea59ead05b9392705422c25577ca0c9a64e4828e6b181de5aaeea3060476ec97",
+    "npc-9-front.png": "e60a183f35a9c839a069164172fb70f64cf6d7f46f9f113a7d97b295df7a5912"
+  },
+  "sources": {
+    "fruit_vendor.png": "7f196d6a8deeb904aeb249bd9e0722cf19fe6c91a8e4cb9660bf3b7eac826159",
+    "npc_back.png": "916bf1e0e2f39fabf1231fafdf682021934d7cb6bdd3265f66b60507d6e3530d",
+    "npc_front.png": "3f17ba29ee4e800d9d714d99e181cdf7217fb95a57ce03d56958e2e15e22dd24",
+    "stalls.png": "663f54b2edfa54dedb7d0bafe3d1d7fbc965eccc1776fd61980a7cb2a5665919"
+  }
+}

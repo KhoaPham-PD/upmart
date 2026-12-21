@@ -1,0 +1,122 @@
+{
+  "scope": "PIL decoded RGBA + manifest static QA; not renderer, real devices, performance or license",
+  "checks": [
+    {
+      "check": "All source master hashes preserved",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All four page hashes, sizes, RGBA",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "33 unique IDs",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No historical lamp in active pack",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Approved LED source sha used",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Four cart rotation candidates quarantined",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "world POT / <=2048",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "world padded rects in bounds and nonoverlap",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "world nonempty regions / marks in bounds",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "world transparent guards / no stray pixels",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "hud POT / <=2048",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "hud padded rects in bounds and nonoverlap",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "hud nonempty regions / marks in bounds",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "hud transparent guards / no stray pixels",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "candidate POT / <=2048",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "candidate padded rects in bounds and nonoverlap",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "candidate nonempty regions / marks in bounds",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "candidate transparent guards / no stray pixels",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "ground POT / <=2048",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Opaque continuous plot interior",
+      "status": "PASS",
+      "detail": {
+        "pixels": 1037343
+      }
+    },
+    {
+      "check": "Active decoded estimate <= proposed 20 MiB",
+      "status": "PASS",
+      "detail": {
+        "rawOriginalBytes": 75515300,
+        "activeDecodedBytes": 18874368,
+        "reductionPct": 75.01,
+        "excludes candidates, GPU overhead/mips/framebuffer": true
+      }
+    },
+    {
+      "check": "Gait uses shared scale",
+      "status": "PASS",
+      "detail": null
+    }
+  ]
+}

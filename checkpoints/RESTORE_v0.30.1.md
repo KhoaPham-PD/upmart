@@ -1,0 +1,3 @@
+# Restore v0.30.1 delta checkpoint
+
+Keep the existing GAME_STUDIO_CHECKPOINT_v0.30_REVIEW.zip as the full baseline. Extract that full checkpoint to a new folder, then extract GAME_STUDIO_CHECKPOINT_v0.30.1_DELTA.zip into the baseline's project root so the changed files overlay it. The delta paths are relative to that project root. CHECKPOINT_MANIFEST.json describes the resulting v0.30.1 snapshot. Old extra dist assets are harmless; running npm run build replaces dist. Dependencies are excluded: run npm ci inside frontend/, then npm run dev. Standalone HTML in demo/react_v0301 runs independently. Original archives are not overwritten. No user browser localStorage/save is packaged or modified by restoration.

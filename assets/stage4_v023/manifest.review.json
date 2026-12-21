@@ -1,0 +1,592 @@
+{
+  "version": "0.23",
+  "purpose": "isolated visual review; not runtime atlas",
+  "sourceSheet": {
+    "path": "assets/stage4_v023/source/catalog_sheet.png",
+    "sha256": "c4d71263fccf782c2f4f51f7ceca774bfd91139f457408074f5c1c2b58ad08c5",
+    "provenance": "AI generated 2026-12-17 using existing project art as reference; original output preserved",
+    "rights": "commercial release review outstanding"
+  },
+  "entries": [
+    {
+      "sku": "machine",
+      "name": "Máy nâng cấp",
+      "footprint": [
+        1,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/machine.png",
+      "size": [
+        257,
+        315
+      ],
+      "sha256": "2e6a8197d1c9595a93d843ade913d4dc05e73aa6d45b65599589bb1004bdb4c4",
+      "status": "new-candidate",
+      "source": "assets/stage4_v023/source/catalog_sheet.png",
+      "sourceFrame": null,
+      "crop": [
+        122,
+        70,
+        379,
+        385
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "storage",
+      "name": "Kho nâng cấp",
+      "footprint": [
+        2,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/storage.png",
+      "size": [
+        294,
+        233
+      ],
+      "sha256": "dce184f77515aa8dbffc3debcf135cf023ace42ce35c3c5607a3c8fdb8a159d9",
+      "status": "new-candidate",
+      "source": "assets/stage4_v023/source/catalog_sheet.png",
+      "sourceFrame": null,
+      "crop": [
+        518,
+        118,
+        812,
+        351
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "kiosk",
+      "name": "Bộ quầy",
+      "footprint": [
+        2,
+        2
+      ],
+      "path": "assets/stage4_v023/sprites/kiosk.png",
+      "size": [
+        347,
+        350
+      ],
+      "sha256": "212d442fee9679cf895b475ade73ef5eca9ba9246c85420d7efd489b0f8cd174",
+      "status": "new-candidate",
+      "source": "assets/stage4_v023/source/catalog_sheet.png",
+      "sourceFrame": null,
+      "crop": [
+        914,
+        35,
+        1261,
+        385
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "shop",
+      "name": "Bộ cửa hàng",
+      "footprint": [
+        3,
+        3
+      ],
+      "path": "assets/stage4_v023/sprites/shop.png",
+      "size": [
+        447,
+        315
+      ],
+      "sha256": "70c0b52f4011e39009428ed0823a418a04b7e430272bbdf12fcee1d8f99a24ec",
+      "status": "new-candidate",
+      "source": "assets/stage4_v023/source/catalog_sheet.png",
+      "sourceFrame": null,
+      "crop": [
+        23,
+        433,
+        470,
+        748
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "table",
+      "name": "Bàn inox",
+      "footprint": [
+        1,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/table.png",
+      "size": [
+        221,
+        224
+      ],
+      "sha256": "cf0f74307f2067b000c5a3ec72d79e8027ad773baef10847d9b187716b2307fc",
+      "status": "new-candidate",
+      "source": "assets/stage4_v023/source/catalog_sheet.png",
+      "sourceFrame": null,
+      "crop": [
+        557,
+        480,
+        778,
+        704
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "sign",
+      "name": "Biển hiệu",
+      "footprint": [
+        1,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/sign.png",
+      "size": [
+        247,
+        276
+      ],
+      "sha256": "4964a3492df93b4acbdf9305942617db2b946032e064aa42a0261721d1dfed4e",
+      "status": "new-candidate",
+      "source": "assets/stage4_v023/source/catalog_sheet.png",
+      "sourceFrame": null,
+      "crop": [
+        975,
+        442,
+        1222,
+        718
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "fence",
+      "name": "Vách thấp",
+      "footprint": [
+        1,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/fence.png",
+      "size": [
+        262,
+        234
+      ],
+      "sha256": "0d7a2ab75c238b1fb54e0eb2605ad7b23bf3091986433c581f512af4ed688f68",
+      "status": "new-candidate",
+      "source": "assets/stage4_v023/source/catalog_sheet.png",
+      "sourceFrame": null,
+      "crop": [
+        117,
+        861,
+        379,
+        1095
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "floor",
+      "name": "Sàn (bộ)",
+      "footprint": [
+        2,
+        2
+      ],
+      "path": "assets/stage4_v023/sprites/floor.png",
+      "size": [
+        377,
+        228
+      ],
+      "sha256": "c6b208ff72311a49bf8cce144c8b2802fbb6a5a1f7e70b414f1412e943b6bd77",
+      "status": "new-candidate",
+      "source": "assets/stage4_v023/source/catalog_sheet.png",
+      "sourceFrame": null,
+      "crop": [
+        479,
+        849,
+        856,
+        1077
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "canopy",
+      "name": "Mái che",
+      "footprint": [
+        2,
+        2
+      ],
+      "path": "assets/stage4_v023/sprites/canopy.png",
+      "size": [
+        355,
+        338
+      ],
+      "sha256": "0bd4bcd080d28a672b4673f203c35f7b5a890717d171b0e761f9ba614bb266a7",
+      "status": "new-candidate",
+      "source": "assets/stage4_v023/source/catalog_sheet.png",
+      "sourceFrame": null,
+      "crop": [
+        912,
+        787,
+        1267,
+        1125
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "cart",
+      "name": "Xe cà phê",
+      "footprint": [
+        2,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/cart.png",
+      "size": [
+        366,
+        456
+      ],
+      "sha256": "f5d3cdfe86a07e9c7ab15815bbd241199b8a6b488b2453d1bc47a12a5dd39c32",
+      "status": "approved-baseline",
+      "source": "assets/technical_v015/atlas_world.png",
+      "sourceFrame": "world.cart.a",
+      "crop": [
+        557,
+        4,
+        923,
+        460
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    },
+    {
+      "sku": "stool",
+      "name": "Ghế đỏ",
+      "footprint": [
+        1,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/stool.png",
+      "size": [
+        137,
+        122
+      ],
+      "sha256": "32a490a4724a30742424197bffa008a22b8d3479e88acdb369bd65d55d3632eb",
+      "status": "approved-baseline",
+      "source": "assets/technical_v015/atlas_world.png",
+      "sourceFrame": "world.stool.a",
+      "crop": [
+        1457,
+        496,
+        1594,
+        618
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    },
+    {
+      "sku": "plant",
+      "name": "Cây / bồn cây",
+      "footprint": [
+        1,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/plant.png",
+      "size": [
+        234,
+        167
+      ],
+      "sha256": "668c137f2475d069a1e886aa7408bce6920ef1320ea49f71c2c50bbaf44a4c76",
+      "status": "reuse-proposed",
+      "source": "assets/technical_v015/atlas_world.png",
+      "sourceFrame": "world.park.planter",
+      "crop": [
+        1016,
+        496,
+        1250,
+        663
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "lamp",
+      "name": "Đèn LED Việt Nam",
+      "footprint": [
+        1,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/lamp.png",
+      "size": [
+        172,
+        443
+      ],
+      "sha256": "1075c1b9110b537327f9ce2125797bc8f8f0a733753128cc6a812eb80020a260",
+      "status": "reuse-proposed",
+      "source": "assets/technical_v015/atlas_world.png",
+      "sourceFrame": "world.park.lamp",
+      "crop": [
+        931,
+        4,
+        1103,
+        447
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "bench",
+      "name": "Ghế dài",
+      "footprint": [
+        2,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/bench.png",
+      "size": [
+        191,
+        161
+      ],
+      "sha256": "e9c0d4a85d0ddd2ab0e8fb69c6c72f985364a0588e9c9aa06cd1b4a62e5a55bd",
+      "status": "reuse-proposed",
+      "source": "assets/technical_v015/atlas_world.png",
+      "sourceFrame": "world.park.bench",
+      "crop": [
+        1258,
+        496,
+        1449,
+        657
+      ],
+      "rotation": "visual-reference-only",
+      "groundAnchor": null,
+      "technicalStatus": "review only; camera/pivot/rotation/scale not certified"
+    },
+    {
+      "sku": "coffee",
+      "name": "Cà phê",
+      "footprint": null,
+      "path": "assets/stage4_v023/sprites/coffee.png",
+      "size": [
+        147,
+        125
+      ],
+      "sha256": "4b2712ed21255819ac272435863e5a4bbbb667f38bcd8e89fec4b37c77524bfb",
+      "status": "existing-ui",
+      "source": "assets/technical_v015/atlas_hud.png",
+      "sourceFrame": "hud.coffee",
+      "crop": [
+        133,
+        4,
+        280,
+        129
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    },
+    {
+      "sku": "milk",
+      "name": "Sữa",
+      "footprint": null,
+      "path": "assets/stage4_v023/sprites/milk.png",
+      "size": [
+        96,
+        124
+      ],
+      "sha256": "e46e161600d3c535f61422c9507c24763df3da64666e5de2642d5fdd8ab984d1",
+      "status": "existing-ui",
+      "source": "assets/technical_v015/atlas_hud.png",
+      "sourceFrame": "hud.milk",
+      "crop": [
+        859,
+        4,
+        955,
+        128
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    },
+    {
+      "sku": "coffee_black",
+      "name": "Cà phê đen",
+      "footprint": null,
+      "path": "assets/stage4_v023/sprites/coffee_black.png",
+      "size": [
+        91,
+        124
+      ],
+      "sha256": "f3f1e0635b57b974963632044395df4af8f16dacbc6a78a92c868e2d557149db",
+      "status": "existing-ui",
+      "source": "assets/technical_v015/atlas_hud.png",
+      "sourceFrame": "hud.coffee_black",
+      "crop": [
+        661,
+        4,
+        752,
+        128
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    },
+    {
+      "sku": "coffee_milk",
+      "name": "Cà phê sữa",
+      "footprint": null,
+      "path": "assets/stage4_v023/sprites/coffee_milk.png",
+      "size": [
+        91,
+        124
+      ],
+      "sha256": "8e86ef46e4afce1490e321323156b0adc021399a113bdf15991fdcc82b9d44ac",
+      "status": "existing-ui",
+      "source": "assets/technical_v015/atlas_hud.png",
+      "sourceFrame": "hud.coffee_milk",
+      "crop": [
+        760,
+        4,
+        851,
+        128
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    },
+    {
+      "sku": "cash",
+      "name": "Tiền giấy",
+      "footprint": null,
+      "path": "assets/stage4_v023/sprites/cash.png",
+      "size": [
+        168,
+        122
+      ],
+      "sha256": "f9315bbe7d1b71418fb8fdf32e4258c7b5cdf4c5def3eb6505f98e54a5262c6c",
+      "status": "approved-baseline",
+      "source": "assets/technical_v015/atlas_hud.png",
+      "sourceFrame": "hud.cash",
+      "crop": [
+        108,
+        137,
+        276,
+        259
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    },
+    {
+      "sku": "cart_view_b",
+      "name": "Xe cà phê · Góc B",
+      "footprint": [
+        2,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/cart_view_b.png",
+      "size": [
+        218,
+        463
+      ],
+      "sha256": "2a3cf5bf5b1c2bfe6f2d171b07c33a138d1f867f5878c252d0b7320c435db11d",
+      "status": "existing-candidate",
+      "source": "assets/technical_v015/atlas_candidate.png",
+      "sourceFrame": "candidate.cart.b",
+      "crop": [
+        394,
+        4,
+        612,
+        467
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    },
+    {
+      "sku": "cart_view_c",
+      "name": "Xe cà phê · Góc C",
+      "footprint": [
+        2,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/cart_view_c.png",
+      "size": [
+        378,
+        463
+      ],
+      "sha256": "d6f1bb5038e30cdadbe4e7fbb327934c0f7089e9d7603b91ba9d2cf39e4ed925",
+      "status": "existing-candidate",
+      "source": "assets/technical_v015/atlas_candidate.png",
+      "sourceFrame": "candidate.cart.c",
+      "crop": [
+        620,
+        4,
+        998,
+        467
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    },
+    {
+      "sku": "cart_view_d",
+      "name": "Xe cà phê · Góc D",
+      "footprint": [
+        2,
+        1
+      ],
+      "path": "assets/stage4_v023/sprites/cart_view_d.png",
+      "size": [
+        212,
+        463
+      ],
+      "sha256": "d43dc3c50f20ffaaf0fad4c431ebc61c17bdb4bfdcd24cec2e41f79a41a2d864",
+      "status": "existing-candidate",
+      "source": "assets/technical_v015/atlas_candidate.png",
+      "sourceFrame": "candidate.cart.d",
+      "crop": [
+        4,
+        475,
+        216,
+        938
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    },
+    {
+      "sku": "npc",
+      "name": "NPC gốc",
+      "footprint": null,
+      "path": "assets/stage4_v023/sprites/npc.png",
+      "size": [
+        123,
+        330
+      ],
+      "sha256": "a9e6ce3a3c2a413611cdcfd6be82068f03d86919e37fb26395f58d82d3787425",
+      "status": "approved-baseline",
+      "source": "assets/technical_v015/atlas_world.png",
+      "sourceFrame": "world.npc.idle.dr",
+      "crop": [
+        1704,
+        4,
+        1827,
+        334
+      ],
+      "rotation": null,
+      "groundAnchor": null,
+      "technicalStatus": "visual reference; original runtime uses existing manifest"
+    }
+  ]
+}

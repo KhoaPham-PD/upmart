@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "version": "0.8.0-review",
+    "status": "proposed",
+    "locale": "vi-VN",
+    "source": "Vietnamese Street Life + Stylized 3D Cartoon Character; visual concept approved; tokens pending review",
+    "units": "CSS px except durations in ms, lineHeight unitless"
+  },
+  "color": {
+    "canvas": "#F5E8CF",
+    "surface": "#FFFDF7",
+    "surfaceRaised": "#FFFFFF",
+    "surfaceMuted": "#EDE4D4",
+    "ink": "#343C35",
+    "muted": "#5B675D",
+    "border": "#C8C2B3",
+    "controlBorder": "#887C68",
+    "primary": "#386B52",
+    "primaryHover": "#2D5843",
+    "primaryPressed": "#224636",
+    "onPrimary": "#FFFFFF",
+    "terracotta": "#C45D3C",
+    "coin": "#E4B95B",
+    "onCoin": "#343C35",
+    "naturalGreen": "#8B9C79",
+    "success": "#276749",
+    "successBg": "#E6F2E7",
+    "warning": "#925400",
+    "warningBg": "#FFF0D2",
+    "error": "#B42318",
+    "errorBg": "#FDEAE4",
+    "info": "#2563A6",
+    "infoBg": "#E8F1FA",
+    "disabledBg": "#E6E3D9",
+    "disabledInk": "#5B6058",
+    "focus": "#2563A6",
+    "scrim": "#343C3599"
+  },
+  "spacing": {
+    "0": 0,
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "8": 32,
+    "10": 40,
+    "12": 48
+  },
+  "radius": {
+    "sm": 6,
+    "md": 10,
+    "lg": 14,
+    "xl": 20,
+    "pill": 999
+  },
+  "stroke": {
+    "default": 1,
+    "focus": 2,
+    "placement": 2
+  },
+  "shadow": {
+    "panel": "0 4px 16px rgba(52,60,53,0.12)",
+    "floating": "0 8px 28px rgba(52,60,53,0.18)"
+  },
+  "typography": {
+    "family": "Be Vietnam Pro, system-ui, sans-serif",
+    "styles": {
+      "display": {
+        "size": 32,
+        "weight": 700,
+        "lineHeight": 1.25
+      },
+      "h1": {
+        "size": 24,
+        "weight": 700,
+        "lineHeight": 1.3333
+      },
+      "h2": {
+        "size": 20,
+        "weight": 600,
+        "lineHeight": 1.4
+      },
+      "body": {
+        "size": 16,
+        "weight": 400,
+        "lineHeight": 1.5
+      },
+      "bodySmall": {
+        "size": 14,
+        "weight": 400,
+        "lineHeight": 1.4286
+      },
+      "label": {
+        "size": 14,
+        "weight": 600,
+        "lineHeight": 1.4286
+      },
+      "caption": {
+        "size": 12,
+        "weight": 400,
+        "lineHeight": 1.5
+      },
+      "currency": {
+        "size": 24,
+        "weight": 700,
+        "lineHeight": 1.3333,
+        "fontVariantNumeric": "tabular-nums"
+      }
+    }
+  },
+  "layout": {
+    "compactBelow": 768,
+    "wideAt": 1024,
+    "desktopReference": [
+      1280,
+      720
+    ],
+    "mobileReference": [
+      390,
+      844
+    ],
+    "minimumReviewWidth": 320,
+    "sidePanelWidth": 360,
+    "sidePanelMaxViewportPercent": 40,
+    "touchMin": 44,
+    "hudMin": 56,
+    "toolbarMin": 72,
+    "panelPadding": 16,
+    "sheetRadius": 20,
+    "sheetDefaultMaxDvh": 65,
+    "sheetBuildMaxDvh": 35,
+    "sheetFullMaxDvh": 90
+  },
+  "icon": {
+    "small": 16,
+    "regular": 24,
+    "large": 32
+  },
+  "motion": {
+    "pressMs": 100,
+    "feedbackMs": 160,
+    "panelMs": 220,
+    "dialogMs": 180,
+    "ease": "cubic-bezier(.2,.8,.2,1)",
+    "reducedMotionMs": 0
+  },
+  "art": {
+    "tileWidthPx": 128,
+    "tileHeightPx": 64,
+    "plotColumns": 8,
+    "plotRows": 8,
+    "rotationDegrees": 90,
+    "npcBodyHeads": [
+      3,
+      4
+    ],
+    "reference": "references/VISUAL_MASTER_REFERENCE.png"
+  }
+}

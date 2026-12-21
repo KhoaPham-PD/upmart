@@ -1,0 +1,149 @@
+// Extracted from v0.20 renderer; original draw/NPC logic retained, lifecycle now instance-scoped.
+import {core as C} from '../game/domain.js';
+import {placementHint} from '../game/presentation.js';
+import './motion.js';
+import './npc_gait.js';
+import './articulated_walk.js';
+import {exploredCamera,boundedPan,project,unproject,worldPoint,screenPoint} from '../world/camera.js';
+import {expandedActors,ALL_STALLS,confirmedLiveSale} from '../world/ambient.js';
+import {PlayerTraffic} from '../world/playerTraffic.js';
+import {DISTRICT_DECOR} from '../world/district.js';
+import {drawGround,decor} from '../world/scene.js';
+import {makeCandidateArt} from '../world/actorArt.js';
+import artCandidate from '../world/artCandidate.json' with {type:'json'};
+import marketArt from '../world/marketArt.json' with {type:'json'};
+const allArt={...artCandidate,...marketArt};
+export function createWorldRenderer(canvas,ART,{onCell=()=>{},onError=()=>{},onAnchors=()=>{}}={}){
+const M=ART.manifest,ctx=canvas.getContext('2d');
+const CafeMotion=globalThis.CafeMotion,OriginalGait=globalThis.OriginalGait,ArticulatedWalk=globalThis.ArticulatedWalk;
+let state=null,active=null,ghost=null,busy=false,images={},traffic=null,lastMotionTime=null,layoutKey=null,visualSales=0,raf=0,sceneReady=false,disposed=false,ghostValidation=null;
+let pan=[0,0],drag=null,suppressClick=false;
+let viewport=null,groundCache=null,ambientTime=0,previousFrame=null,artwork=null,keeperCache=null,stats={visible:0,total:0,mobile:false};
+const resizeObserver=typeof ResizeObserver==='function'?new ResizeObserver(()=>{groundCache=null;invalidateScene()}):null;
+resizeObserver?.observe(canvas);
+const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');let reduce=motionPreference.matches;
+function validGhost(){if(!state||!ghost)return '';const key=JSON.stringify(ghost);if(ghostValidation?.state===state&&ghostValidation.key===key)return ghostValidation.error;const error=placementHint(state,ghost)||'';ghostValidation={state,key,error};return error}
+function diamond(x,y){const [a,b]=project(x,y);ctx.beginPath();ctx.moveTo(a,b-32);ctx.lineTo(a+64,b);ctx.lineTo(a,b+32);ctx.lineTo(a-64,b);ctx.closePath()}
+function sprite(id,x,y,alpha=1){const f=M.frames[id];if(!f||!images[f.page])return;const [a,b,w,h]=f.rect,anchor=f.anchorPx,scale=f.drawScale??(.5*(f.displayScale??1));ctx.save();ctx.globalAlpha=alpha;ctx.drawImage(images[f.page],a,b,w,h,x-anchor[0]*scale,y-anchor[1]*scale,w*scale,h*scale);ctx.restore()}
+function placeholder(o,p){ctx.save();ctx.fillStyle='#cfaa71';ctx.strokeStyle='#8b6840';ctx.lineWidth=2;ctx.beginPath();ctx.roundRect(p[0]-47,p[1]-58,94,49,8);ctx.fill();ctx.stroke();ctx.fillStyle='#382c21';ctx.font='bold 13px system-ui';ctx.textAlign='center';ctx.fillText(C.CATALOG[o.sku].name,p[0],p[1]-36,90);ctx.font='11px system-ui';ctx.fillText('Mẫu tạm',p[0],p[1]-19);ctx.restore()}
+function center(o){let a=C.cells(o);return [a.reduce((s,v)=>s+v[0],0)/a.length,a.reduce((s,v)=>s+v[1],0)/a.length]}
+function visualFrame(o){return o.sku==='cart'&&o.r===0?'world.cart.a':o.sku==='stool'?'world.stool.a':null}
+// Preserve owner-approved NPC artwork. Controller poses are independent of art.
+function restoreNpcFrame(n){return ArticulatedWalk.select(n,OriginalGait)}
+function customers(t,layout,mobile,stock){
+ try{
+  const key=JSON.stringify(layout.filter(o=>o.x!==null))+':'+mobile;
+  if(key!==layoutKey||!traffic){traffic=new PlayerTraffic(layout,C,CafeMotion,mobile);layoutKey=key;lastMotionTime=t}
+  if(visualSales){traffic.addSales(visualSales);visualSales=0}
+  const dt=lastMotionTime===null?0:Math.max(0,(t-lastMotionTime)/1000);lastMotionTime=t;
+  const raw=reduce?traffic.poses(stock):traffic.tick(dt,stock);
+  return raw.map(a=>{
+   if(a.variant!=='original'){
+    const kind=a.kind==='receive'?'visit':a.kind==='carry'?'walk':a.kind==='seated'?'hold':a.kind;
+    return {...a,id:undefined,kind};
+   }
+   const {variant,...pose}=a;let n=restoreNpcFrame(pose);
+   if(n?.seatItem){const o=n.seatItem,f=M.frames['world.stool.a'],fr=M.frames[n.id],sc=f.displayScale??1,ac=fr.displayScale??1,pos=project(o.x,o.y);
+    n={...n,xy:[pos[0]+(f.marksPx.seat[0]-f.anchorPx[0])*sc/2-(fr.marksPx.hipSeat[0]-fr.anchorPx[0])*ac/2,pos[1]+(f.marksPx.seat[1]-f.anchorPx[1])*sc/2-(fr.marksPx.hipSeat[1]-fr.anchorPx[1])*ac/2]};
+   }
+   return n;
+  }).filter(Boolean);
+ }catch(e){console.error(e);return []}
+}
+
+function viewportForFrame(){
+ const r=canvas.getBoundingClientRect(),w=Math.max(1,r.width),h=Math.max(1,r.height),dpr=Math.min(2,Math.max(1,globalThis.devicePixelRatio||1));
+ const panel=active&&typeof document.querySelector==='function'?document.querySelector('#panel'):null;
+ const pr=panel?.getBoundingClientRect();
+ const next=exploredCamera(w,h,{panel:active==='shop'?null:active,panelWidth:pr?pr.width+24:0,panelHeight:pr?pr.height+88:0},pan);
+ const changed=!viewport||Object.keys(next).some(k=>next[k]!==viewport[k])||viewport.dpr!==dpr;
+ if(changed){if(!viewport||viewport.width!==w||viewport.height!==h||viewport.dpr!==dpr){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr)}viewport={...next,dpr};groundCache=null}
+ return viewport;
+}
+function transform(target,c){target.setTransform(c.scale*c.dpr,0,0,c.scale*c.dpr,c.tx*c.dpr,c.ty*c.dpr)}
+function draw(t){if(!state||!images.world||!artwork)return;
+ const c=viewportForFrame();
+ if(!reduce&&previousFrame!==null)ambientTime+=Math.min(.12,Math.max(0,(t-previousFrame)/1000));
+ previousFrame=t;
+ ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,canvas.width,canvas.height);
+ if(!groundCache&&typeof document.createElement==='function'){
+  groundCache=document.createElement('canvas');groundCache.width=canvas.width;groundCache.height=canvas.height;
+  const g=groundCache.getContext('2d');transform(g,c);drawGround(g,images.park,c);
+ }
+ if(groundCache){ctx.drawImage(groundCache,0,0)}else{transform(ctx,c);drawGround(ctx,images.park,c)}
+ transform(ctx,c);
+ ctx.save();ctx.strokeStyle='#f9f7e0';ctx.lineWidth=2;ctx.beginPath();let corners=[[-.5,-.5],[7.5,-.5],[7.5,7.5],[-.5,7.5]];corners.forEach(([x,y],i)=>{let p=project(x,y);if(i===0)ctx.moveTo(...p);else ctx.lineTo(...p)});ctx.closePath();ctx.stroke();ctx.restore();
+ if(active==='build'){for(let x=0;x<8;x++)for(let y=0;y<8;y++){diamond(x,y);ctx.strokeStyle='#66795c66';ctx.lineWidth=1;ctx.stroke()}}
+ const items=[]; // Public landscaping is rearranged; source atlas and plot objects remain unchanged.
+ items.push(...decor,...DISTRICT_DECOR,...ALL_STALLS.map(s=>({stall:s.id,at:s.at,depth:s.at[0]+s.at[1]+.03})));
+ for(const o of state.layout){if(o.x===null)continue;let at=center(o),cat=C.CATALOG[o.sku];if(cat.floor){for(const pt of C.cells(o)){diamond(...pt);ctx.fillStyle='#dbca9e88';ctx.fill()}continue}items.push({id:visualFrame(o),o,at,depth:at[0]+at[1]+.05})}
+ const lk=JSON.stringify(state.layout);
+ if(keeperCache?.key!==lk){
+ const cart=state.layout.find(o=>o.sku==='cart'&&o.x!==null);
+ const cells=cart?C.cells(cart):[[2,3]],occupied=new Set(state.layout.filter(o=>o.x!==null&&!C.CATALOG[o.sku].floor).flatMap(C.cells).map(p=>p.join(',')));
+ const route=new Set(C.paths(state.layout).route.map(p=>p.join(',')));
+ const candidates=cells.flatMap(([x,y])=>[[x,y-1],[x-1,y],[x+1,y],[x,y+1]]).filter(p=>p.every(q=>q>=0&&q<8)&&!occupied.has(p.join(','))&&!route.has(p.join(',')));
+ const cc=cart?center(cart):[2,3];candidates.sort((a,b)=>{const score=p=>(p[0]-cc[0])-(p[1]-cc[1])+.15*((p[0]+p[1])-(cc[0]+cc[1]));return score(b)-score(a)});
+ keeperCache={key:lk,at:candidates[0]||[cells[0][0],cells[0][1]-.75]};
+ }
+ const kp=keeperCache.at;
+ const actors=expandedActors({mobile:c.mobile,time:reduce?0:ambientTime,keeperAt:[kp[0]-.08,kp[1]-.1]});
+ const patrons=customers(t,state.layout,c.mobile,state.inventory.coffee>0);
+ if(patrons.some(n=>n.phase==='receive')&&!reduce){actors[0].kind='service';actors[0].gesture=.8}
+ items.push(...actors,...patrons);
+ // Semantic DOM markers track camera; position above the actual placed service object.
+ const business=['shop','kiosk','cart'].map(sku=>state.layout.find(o=>o.sku===sku&&o.x!==null)).find(Boolean);
+ const businessRoot=business?project(...center(business)):null;
+ const anchor=(p,lift)=>p?screenPoint(p[0],p[1]-lift,c):null;
+ onAnchors({cash:anchor(businessRoot,business?.sku==='shop'?190:business?.sku==='kiosk'?170:204),store:null,width:c.width,height:c.height});
+
+ items.sort((a,b)=>a.depth-b.depth);
+ let visible=0;const population=[];
+ function cue(it,p){
+  if(it.product&&it.variant!==undefined){const left=it.direction==='dl'||it.direction==='ul';ctx.save();ctx.translate(p[0]+(left?-13:13),p[1]-77);
+   ctx.fillStyle='#a47947';ctx.strokeStyle='#785631';ctx.lineWidth=1.1;ctx.beginPath();ctx.roundRect(-7,-10,14,17,3);ctx.fill();ctx.stroke();ctx.fillStyle='#fff1cf';ctx.fillRect(-5,-9,10,4);ctx.restore()}
+  if(['order','wait','receive','queue'].includes(it.phase)){
+   const y=p[1]-174;ctx.save();ctx.fillStyle=it.phase==='receive'?'#dff2d5':'#fff9e9';ctx.strokeStyle='#b6a887';ctx.lineWidth=1.5;ctx.beginPath();ctx.roundRect(p[0]-22,y-13,44,26,13);ctx.fill();ctx.stroke();ctx.font='bold 17px system-ui';ctx.fillStyle=it.phase==='receive'?'#3c7950':'#82673e';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(it.phase==='receive'?'✓':it.phase==='order'?'!':'···',p[0],y);ctx.restore()
+  }
+ }
+
+ for(const it of items){
+  const p=it.xy||project(...it.at),sx=p[0]*c.scale+c.tx,sy=p[1]*c.scale+c.ty;
+  // Whole silhouette cull with a margin for tall park props.
+  if(sx<-320*c.scale||sx>c.width+320*c.scale||sy<-24*c.scale||sy>c.height+280*c.scale)continue;
+  if(it.visualId){population.push({id:it.visualId,role:it.role,variant:it.variant??'original',x:sx,y:sy});
+    if(sx>=0&&sx<=c.width&&sy>=0&&sy<=c.height)visible++;
+  }
+  if(it.stall){artwork.stall(ctx,it.stall,...p);continue}
+  if(it.variant!==undefined){artwork.draw(ctx,it,...p);cue(it,p);continue}
+  if(it.id){
+   if(!it.gait||!(it.articulated?ArticulatedWalk.draw(ctx,images[M.frames[it.id].page],M.frames[it.id],it,...p):OriginalGait.draw(ctx,images[M.frames[it.id].page],M.frames[it.id],it,...p)))sprite(it.id,...p);if(it.visualId)cue(it,p)
+  }else if(it.o)placeholder(it.o,p)
+ }
+ stats={visible,total:actors.length+patrons.length,mobile:c.mobile,actors:population};
+ if(canvas.dataset){canvas.dataset.npcVisible=String(visible);canvas.dataset.npcTarget=String(stats.total);canvas.dataset.panX=String(pan[0]);canvas.dataset.panY=String(pan[1]);canvas.dataset.playerCustomers=String(patrons.length);canvas.dataset.playerServing=String(patrons.filter(n=>n.phase==='order'||n.phase==='wait'||n.phase==='receive').length);canvas.dataset.playerReceived=String(patrons.filter(n=>n.phase==='receive'||n.product).length);canvas.dataset.playerQueue=String(patrons.filter(n=>n.phase==='queue').length)}
+ if(ghost){try{let valid=!validGhost();for(const [x,y] of C.cells(ghost)){diamond(x,y);ctx.fillStyle=valid?'#498e5266':'#c64a4066';ctx.fill();ctx.strokeStyle=valid?'#2f743d':'#ad2b27';ctx.lineWidth=2;ctx.stroke()}const p=project(...center(ghost));let id=visualFrame(ghost);if(id)sprite(id,...p,.63);else placeholder(ghost,p)}catch{}}
+}
+// Do not render while backgrounded; exactly one RAF; teardown before StrictMode/remount.
+function invalidateScene(){if(!disposed&&sceneReady&&!document.hidden&&active!=='shop'&&!raf)raf=requestAnimationFrame(tick)}
+function stopScene(){if(raf)cancelAnimationFrame(raf);raf=0;lastMotionTime=null;previousFrame=null}
+function tick(t){raf=0;if(disposed||!sceneReady||document.hidden||active==='shop')return;draw(t);if(!reduce)invalidateScene()}
+const visibility=()=>{if(document.hidden)stopScene();else invalidateScene()};
+const preference=e=>{reduce=e.matches;stopScene();invalidateScene()};
+document.addEventListener('visibilitychange',visibility);motionPreference.addEventListener?.('change',preference);
+const click=e=>{if(suppressClick){suppressClick=false;return}if(!ghost||active!=='build'||busy)return;const p=worldPoint(e.clientX,e.clientY,canvas.getBoundingClientRect(),viewport);if(!p)return;let [gx,gy]=unproject(...p);if(gx>=0&&gx<8&&gy>=0&&gy<8)onCell(gx,gy)};
+const pointerdown=e=>{if(e.button!==0||!viewport||busy||active==='shop'||drag)return;suppressClick=false;drag={id:e.pointerId,x:e.clientX,y:e.clientY,pan:[...pan],moved:false};canvas.setPointerCapture?.(e.pointerId)};
+const pointermove=e=>{if(!drag||drag.id!==e.pointerId||!viewport)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(!drag.moved&&Math.hypot(dx,dy)<6)return;drag.moved=true;suppressClick=true;pan=boundedPan(drag.pan[0]-dx/viewport.scale,drag.pan[1]-dy/viewport.scale);canvas.dataset.dragging='true';invalidateScene()};
+const pointerend=e=>{if(!drag||drag.id!==e.pointerId)return;suppressClick=drag.moved;drag=null;canvas.dataset.dragging='false';if(canvas.hasPointerCapture?.(e.pointerId))canvas.releasePointerCapture(e.pointerId)};
+const keydown=e=>{const v={ArrowLeft:[-110,0],ArrowRight:[110,0],ArrowUp:[0,-110],ArrowDown:[0,110]}[e.key];if(v){e.preventDefault();pan=boundedPan(pan[0]+v[0],pan[1]+v[1]);invalidateScene()}else if(e.key==='Home'){e.preventDefault();pan=[0,0];invalidateScene()}};
+const listeners={click,pointerdown,pointermove,pointerup:pointerend,pointercancel:pointerend,lostpointercapture:pointerend,keydown};Object.entries(listeners).forEach(([k,f])=>canvas.addEventListener(k,f));
+
+Promise.all(Object.entries({...ART.sources,...Object.fromEntries(Object.entries(allArt).map(([k,v])=>[k,v.src]))}).map(([k,v])=>new Promise((resolve,reject)=>{let im=new Image();im.onload=()=>{if(!disposed)images[k]=im;resolve()};im.onerror=reject;im.src=v}))).then(()=>{if(!disposed){artwork=makeCandidateArt(images,allArt);sceneReady=true;invalidateScene()}}).catch(e=>{if(!disposed)onError(e)});
+return {
+ update(next){if(disposed)return;if(state&&next.state){if(next.state.version<state.version){traffic=null;layoutKey=null;visualSales=0;lastMotionTime=null}else if(confirmedLiveSale(state,next.state))visualSales=Math.min(24,visualSales+next.state.sales-state.sales)}
+ if(next.active==='build'&&active!=='build')pan=[0,0];state=next.state;active=next.active;ghost=next.ghost;busy=next.busy;if(active==='shop')stopScene();else invalidateScene()},
+ getStats(){return {...stats,pan:[...pan]}},
+ home(){pan=[0,0];invalidateScene()},
+ dispose(){if(disposed)return;resizeObserver?.disconnect();artwork?.clear();groundCache=null;disposed=true;sceneReady=false;stopScene();document.removeEventListener('visibilitychange',visibility);motionPreference.removeEventListener?.('change',preference);Object.entries(listeners).forEach(([k,f])=>canvas.removeEventListener(k,f))}
+};
+}

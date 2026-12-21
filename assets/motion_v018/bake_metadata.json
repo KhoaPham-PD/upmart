@@ -1,0 +1,3295 @@
+{
+  "version": "0.18",
+  "status": "candidate-not-approved-production-art",
+  "resolution": 256,
+  "framesPerCycle": 8,
+  "strideTiles": 0.5,
+  "directions": {
+    "dr": 0,
+    "dl": -90,
+    "ul": 180,
+    "ur": 90
+  },
+  "frames": [
+    {
+      "id": "walk_dr_0",
+      "file": "walk_dr_0.png",
+      "kind": "walk",
+      "direction": "dr",
+      "frame": 0,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.125,
+            0.0
+          ],
+          "pixel": [
+            143.23199,
+            209.90291
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            -0.125,
+            0.0
+          ],
+          "pixel": [
+            112.76801,
+            209.1349
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "walk_dr_1",
+      "file": "walk_dr_1.png",
+      "kind": "walk",
+      "direction": "dr",
+      "frame": 1,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.0625,
+            0.0
+          ],
+          "pixel": [
+            139.23199,
+            207.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            -0.085938,
+            0.074246
+          ],
+          "pixel": [
+            115.268,
+            204.56522
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_dr_2",
+      "file": "walk_dr_2.png",
+      "kind": "walk",
+      "direction": "dr",
+      "frame": 2,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            205.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.105
+          ],
+          "pixel": [
+            120.768,
+            204.90462
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "walk_dr_3",
+      "file": "walk_dr_3.png",
+      "kind": "walk",
+      "direction": "dr",
+      "frame": 3,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            -0.0625,
+            0.0
+          ],
+          "pixel": [
+            131.23199,
+            203.90291
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            0.085938,
+            0.074246
+          ],
+          "pixel": [
+            126.268,
+            210.06522
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_dr_4",
+      "file": "walk_dr_4.png",
+      "kind": "walk",
+      "direction": "dr",
+      "frame": 4,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            -0.125,
+            0.0
+          ],
+          "pixel": [
+            127.232,
+            201.9029
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.113,
+            0.125,
+            0.0
+          ],
+          "pixel": [
+            128.76801,
+            217.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "walk_dr_5",
+      "file": "walk_dr_5.png",
+      "kind": "walk",
+      "direction": "dr",
+      "frame": 5,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            -0.085938,
+            0.074246
+          ],
+          "pixel": [
+            129.73199,
+            197.33321
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.113,
+            0.0625,
+            0.0
+          ],
+          "pixel": [
+            124.768,
+            215.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_dr_6",
+      "file": "walk_dr_6.png",
+      "kind": "walk",
+      "direction": "dr",
+      "frame": 6,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.0,
+            0.105
+          ],
+          "pixel": [
+            135.23199,
+            197.67262
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            213.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "walk_dr_7",
+      "file": "walk_dr_7.png",
+      "kind": "walk",
+      "direction": "dr",
+      "frame": 7,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.085938,
+            0.074246
+          ],
+          "pixel": [
+            140.73199,
+            202.83322
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.113,
+            -0.0625,
+            0.0
+          ],
+          "pixel": [
+            116.768,
+            211.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_dr_0",
+      "file": "carry_dr_0.png",
+      "kind": "carry",
+      "direction": "dr",
+      "frame": 0,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.125,
+            0.0
+          ],
+          "pixel": [
+            143.23199,
+            209.90291
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            -0.125,
+            0.0
+          ],
+          "pixel": [
+            112.76801,
+            209.1349
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "carry_dr_1",
+      "file": "carry_dr_1.png",
+      "kind": "carry",
+      "direction": "dr",
+      "frame": 1,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.0625,
+            0.0
+          ],
+          "pixel": [
+            139.23199,
+            207.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            -0.085938,
+            0.074246
+          ],
+          "pixel": [
+            115.268,
+            204.56522
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_dr_2",
+      "file": "carry_dr_2.png",
+      "kind": "carry",
+      "direction": "dr",
+      "frame": 2,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            205.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.105
+          ],
+          "pixel": [
+            120.768,
+            204.90462
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "carry_dr_3",
+      "file": "carry_dr_3.png",
+      "kind": "carry",
+      "direction": "dr",
+      "frame": 3,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            -0.0625,
+            0.0
+          ],
+          "pixel": [
+            131.23199,
+            203.90291
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            0.085938,
+            0.074246
+          ],
+          "pixel": [
+            126.268,
+            210.06522
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_dr_4",
+      "file": "carry_dr_4.png",
+      "kind": "carry",
+      "direction": "dr",
+      "frame": 4,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            -0.125,
+            0.0
+          ],
+          "pixel": [
+            127.232,
+            201.9029
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.113,
+            0.125,
+            0.0
+          ],
+          "pixel": [
+            128.76801,
+            217.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "carry_dr_5",
+      "file": "carry_dr_5.png",
+      "kind": "carry",
+      "direction": "dr",
+      "frame": 5,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            -0.085938,
+            0.074246
+          ],
+          "pixel": [
+            129.73199,
+            197.33321
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.113,
+            0.0625,
+            0.0
+          ],
+          "pixel": [
+            124.768,
+            215.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_dr_6",
+      "file": "carry_dr_6.png",
+      "kind": "carry",
+      "direction": "dr",
+      "frame": 6,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.0,
+            0.105
+          ],
+          "pixel": [
+            135.23199,
+            197.67262
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            213.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "carry_dr_7",
+      "file": "carry_dr_7.png",
+      "kind": "carry",
+      "direction": "dr",
+      "frame": 7,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.085938,
+            0.074246
+          ],
+          "pixel": [
+            140.73199,
+            202.83322
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.113,
+            -0.0625,
+            0.0
+          ],
+          "pixel": [
+            116.768,
+            211.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "idle_dr",
+      "file": "idle_dr.png",
+      "kind": "idle",
+      "direction": "dr",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            205.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            213.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "receive_dr",
+      "file": "receive_dr.png",
+      "kind": "receive",
+      "direction": "dr",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            205.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            213.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "hold_dr",
+      "file": "hold_dr.png",
+      "kind": "hold",
+      "direction": "dr",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            205.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            213.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "seated_dr",
+      "file": "seated_dr.png",
+      "kind": "seated",
+      "direction": "dr",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.113,
+            0.27,
+            0.0
+          ],
+          "pixel": [
+            152.51199,
+            214.54291
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.113,
+            0.27,
+            0.0
+          ],
+          "pixel": [
+            138.048,
+            221.7749
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        171.89474
+      ]
+    },
+    {
+      "id": "walk_dl_0",
+      "file": "walk_dl_0.png",
+      "kind": "walk",
+      "direction": "dl",
+      "frame": 0,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.125,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            127.232,
+            217.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.125,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            128.76801,
+            201.9029
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "walk_dl_1",
+      "file": "walk_dl_1.png",
+      "kind": "walk",
+      "direction": "dl",
+      "frame": 1,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0625,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            131.23199,
+            215.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.085938,
+            -0.113,
+            0.074246
+          ],
+          "pixel": [
+            126.268,
+            197.33321
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_dl_2",
+      "file": "walk_dl_2.png",
+      "kind": "walk",
+      "direction": "dl",
+      "frame": 2,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            213.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.105
+          ],
+          "pixel": [
+            120.768,
+            197.67262
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "walk_dl_3",
+      "file": "walk_dl_3.png",
+      "kind": "walk",
+      "direction": "dl",
+      "frame": 3,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.0625,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            139.23199,
+            211.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.085938,
+            -0.113,
+            0.074246
+          ],
+          "pixel": [
+            115.268,
+            202.83322
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_dl_4",
+      "file": "walk_dl_4.png",
+      "kind": "walk",
+      "direction": "dl",
+      "frame": 4,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.125,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            143.23199,
+            209.1349
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.125,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            112.76801,
+            209.90291
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "walk_dl_5",
+      "file": "walk_dl_5.png",
+      "kind": "walk",
+      "direction": "dl",
+      "frame": 5,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.085938,
+            0.113,
+            0.074246
+          ],
+          "pixel": [
+            140.73199,
+            204.56522
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.0625,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            116.768,
+            207.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_dl_6",
+      "file": "walk_dl_6.png",
+      "kind": "walk",
+      "direction": "dl",
+      "frame": 6,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.105
+          ],
+          "pixel": [
+            135.23199,
+            204.90462
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            205.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "walk_dl_7",
+      "file": "walk_dl_7.png",
+      "kind": "walk",
+      "direction": "dl",
+      "frame": 7,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.085938,
+            0.113,
+            0.074246
+          ],
+          "pixel": [
+            129.73199,
+            210.06522
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.0625,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            124.768,
+            203.90291
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_dl_0",
+      "file": "carry_dl_0.png",
+      "kind": "carry",
+      "direction": "dl",
+      "frame": 0,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.125,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            127.232,
+            217.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.125,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            128.76801,
+            201.9029
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "carry_dl_1",
+      "file": "carry_dl_1.png",
+      "kind": "carry",
+      "direction": "dl",
+      "frame": 1,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0625,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            131.23199,
+            215.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.085938,
+            -0.113,
+            0.074246
+          ],
+          "pixel": [
+            126.268,
+            197.33321
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_dl_2",
+      "file": "carry_dl_2.png",
+      "kind": "carry",
+      "direction": "dl",
+      "frame": 2,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            213.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.105
+          ],
+          "pixel": [
+            120.768,
+            197.67262
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "carry_dl_3",
+      "file": "carry_dl_3.png",
+      "kind": "carry",
+      "direction": "dl",
+      "frame": 3,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.0625,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            139.23199,
+            211.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.085938,
+            -0.113,
+            0.074246
+          ],
+          "pixel": [
+            115.268,
+            202.83322
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_dl_4",
+      "file": "carry_dl_4.png",
+      "kind": "carry",
+      "direction": "dl",
+      "frame": 4,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.125,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            143.23199,
+            209.1349
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.125,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            112.76801,
+            209.90291
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "carry_dl_5",
+      "file": "carry_dl_5.png",
+      "kind": "carry",
+      "direction": "dl",
+      "frame": 5,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.085938,
+            0.113,
+            0.074246
+          ],
+          "pixel": [
+            140.73199,
+            204.56522
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.0625,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            116.768,
+            207.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_dl_6",
+      "file": "carry_dl_6.png",
+      "kind": "carry",
+      "direction": "dl",
+      "frame": 6,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.105
+          ],
+          "pixel": [
+            135.23199,
+            204.90462
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            205.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "carry_dl_7",
+      "file": "carry_dl_7.png",
+      "kind": "carry",
+      "direction": "dl",
+      "frame": 7,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.085938,
+            0.113,
+            0.074246
+          ],
+          "pixel": [
+            129.73199,
+            210.06522
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.0625,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            124.768,
+            203.90291
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "idle_dl",
+      "file": "idle_dl.png",
+      "kind": "idle",
+      "direction": "dl",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            213.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            205.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "receive_dl",
+      "file": "receive_dl.png",
+      "kind": "receive",
+      "direction": "dl",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            213.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            205.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "hold_dl",
+      "file": "hold_dl.png",
+      "kind": "hold",
+      "direction": "dl",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            213.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            205.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "seated_dl",
+      "file": "seated_dl.png",
+      "kind": "seated",
+      "direction": "dl",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.27,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            117.952,
+            221.7749
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.27,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            103.488,
+            214.54291
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        171.89474
+      ]
+    },
+    {
+      "id": "walk_ul_0",
+      "file": "walk_ul_0.png",
+      "kind": "walk",
+      "direction": "ul",
+      "frame": 0,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            -0.125,
+            0.0
+          ],
+          "pixel": [
+            112.76801,
+            209.1349
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            0.125,
+            0.0
+          ],
+          "pixel": [
+            143.23199,
+            209.9029
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "walk_ul_1",
+      "file": "walk_ul_1.png",
+      "kind": "walk",
+      "direction": "ul",
+      "frame": 1,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            -0.0625,
+            0.0
+          ],
+          "pixel": [
+            116.76801,
+            211.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            0.085937,
+            0.074246
+          ],
+          "pixel": [
+            140.73199,
+            202.83322
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_ul_2",
+      "file": "walk_ul_2.png",
+      "kind": "walk",
+      "direction": "ul",
+      "frame": 2,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            213.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            -0.0,
+            0.105
+          ],
+          "pixel": [
+            135.23199,
+            197.67262
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "walk_ul_3",
+      "file": "walk_ul_3.png",
+      "kind": "walk",
+      "direction": "ul",
+      "frame": 3,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.0625,
+            0.0
+          ],
+          "pixel": [
+            124.768,
+            215.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            -0.085938,
+            0.074246
+          ],
+          "pixel": [
+            129.73199,
+            197.33322
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_ul_4",
+      "file": "walk_ul_4.png",
+      "kind": "walk",
+      "direction": "ul",
+      "frame": 4,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.125,
+            0.0
+          ],
+          "pixel": [
+            128.76801,
+            217.1349
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.113,
+            -0.125,
+            0.0
+          ],
+          "pixel": [
+            127.23199,
+            201.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "walk_ul_5",
+      "file": "walk_ul_5.png",
+      "kind": "walk",
+      "direction": "ul",
+      "frame": 5,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.085938,
+            0.074246
+          ],
+          "pixel": [
+            126.26801,
+            210.06522
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.113,
+            -0.0625,
+            0.0
+          ],
+          "pixel": [
+            131.23199,
+            203.90291
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_ul_6",
+      "file": "walk_ul_6.png",
+      "kind": "walk",
+      "direction": "ul",
+      "frame": 6,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.105
+          ],
+          "pixel": [
+            120.768,
+            204.90462
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.113,
+            -0.0,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            205.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "walk_ul_7",
+      "file": "walk_ul_7.png",
+      "kind": "walk",
+      "direction": "ul",
+      "frame": 7,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            -0.085937,
+            0.074246
+          ],
+          "pixel": [
+            115.26801,
+            204.56522
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.113,
+            0.0625,
+            0.0
+          ],
+          "pixel": [
+            139.23199,
+            207.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_ul_0",
+      "file": "carry_ul_0.png",
+      "kind": "carry",
+      "direction": "ul",
+      "frame": 0,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            -0.125,
+            0.0
+          ],
+          "pixel": [
+            112.76801,
+            209.1349
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            0.125,
+            0.0
+          ],
+          "pixel": [
+            143.23199,
+            209.9029
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "carry_ul_1",
+      "file": "carry_ul_1.png",
+      "kind": "carry",
+      "direction": "ul",
+      "frame": 1,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            -0.0625,
+            0.0
+          ],
+          "pixel": [
+            116.76801,
+            211.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            0.085937,
+            0.074246
+          ],
+          "pixel": [
+            140.73199,
+            202.83322
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_ul_2",
+      "file": "carry_ul_2.png",
+      "kind": "carry",
+      "direction": "ul",
+      "frame": 2,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            213.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            -0.0,
+            0.105
+          ],
+          "pixel": [
+            135.23199,
+            197.67262
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "carry_ul_3",
+      "file": "carry_ul_3.png",
+      "kind": "carry",
+      "direction": "ul",
+      "frame": 3,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.0625,
+            0.0
+          ],
+          "pixel": [
+            124.768,
+            215.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            -0.085938,
+            0.074246
+          ],
+          "pixel": [
+            129.73199,
+            197.33322
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_ul_4",
+      "file": "carry_ul_4.png",
+      "kind": "carry",
+      "direction": "ul",
+      "frame": 4,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.125,
+            0.0
+          ],
+          "pixel": [
+            128.76801,
+            217.1349
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.113,
+            -0.125,
+            0.0
+          ],
+          "pixel": [
+            127.23199,
+            201.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "carry_ul_5",
+      "file": "carry_ul_5.png",
+      "kind": "carry",
+      "direction": "ul",
+      "frame": 5,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.085938,
+            0.074246
+          ],
+          "pixel": [
+            126.26801,
+            210.06522
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.113,
+            -0.0625,
+            0.0
+          ],
+          "pixel": [
+            131.23199,
+            203.90291
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_ul_6",
+      "file": "carry_ul_6.png",
+      "kind": "carry",
+      "direction": "ul",
+      "frame": 6,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.105
+          ],
+          "pixel": [
+            120.768,
+            204.90462
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.113,
+            -0.0,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            205.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "carry_ul_7",
+      "file": "carry_ul_7.png",
+      "kind": "carry",
+      "direction": "ul",
+      "frame": 7,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            -0.085937,
+            0.074246
+          ],
+          "pixel": [
+            115.26801,
+            204.56522
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.113,
+            0.0625,
+            0.0
+          ],
+          "pixel": [
+            139.23199,
+            207.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "idle_ul",
+      "file": "idle_ul.png",
+      "kind": "idle",
+      "direction": "ul",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            213.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            -0.0,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            205.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "receive_ul",
+      "file": "receive_ul.png",
+      "kind": "receive",
+      "direction": "ul",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            213.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            -0.0,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            205.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "hold_ul",
+      "file": "hold_ul.png",
+      "kind": "hold",
+      "direction": "ul",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            0.0,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            213.13491
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            -0.0,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            205.9029
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "seated_ul",
+      "file": "seated_ul.png",
+      "kind": "seated",
+      "direction": "ul",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.113,
+            -0.27,
+            0.0
+          ],
+          "pixel": [
+            103.488,
+            204.4949
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.113,
+            -0.27,
+            0.0
+          ],
+          "pixel": [
+            117.952,
+            197.26291
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        171.89474
+      ]
+    },
+    {
+      "id": "walk_ur_0",
+      "file": "walk_ur_0.png",
+      "kind": "walk",
+      "direction": "ur",
+      "frame": 0,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.125,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            128.76801,
+            201.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.125,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            127.232,
+            217.1349
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "walk_ur_1",
+      "file": "walk_ur_1.png",
+      "kind": "walk",
+      "direction": "ur",
+      "frame": 1,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.0625,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            124.768,
+            203.90291
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.085938,
+            0.113,
+            0.074246
+          ],
+          "pixel": [
+            129.73199,
+            210.06522
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_ur_2",
+      "file": "walk_ur_2.png",
+      "kind": "walk",
+      "direction": "ur",
+      "frame": 2,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            205.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.105
+          ],
+          "pixel": [
+            135.23199,
+            204.90462
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "walk_ur_3",
+      "file": "walk_ur_3.png",
+      "kind": "walk",
+      "direction": "ur",
+      "frame": 3,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0625,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            116.76801,
+            207.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.085938,
+            0.113,
+            0.074246
+          ],
+          "pixel": [
+            140.73199,
+            204.56522
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_ur_4",
+      "file": "walk_ur_4.png",
+      "kind": "walk",
+      "direction": "ur",
+      "frame": 4,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.125,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            112.76801,
+            209.9029
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.125,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            143.23199,
+            209.1349
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "walk_ur_5",
+      "file": "walk_ur_5.png",
+      "kind": "walk",
+      "direction": "ur",
+      "frame": 5,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.085938,
+            -0.113,
+            0.074246
+          ],
+          "pixel": [
+            115.268,
+            202.83322
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.0625,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            139.23199,
+            211.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "walk_ur_6",
+      "file": "walk_ur_6.png",
+      "kind": "walk",
+      "direction": "ur",
+      "frame": 6,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.105
+          ],
+          "pixel": [
+            120.768,
+            197.67262
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            213.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "walk_ur_7",
+      "file": "walk_ur_7.png",
+      "kind": "walk",
+      "direction": "ur",
+      "frame": 7,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.085938,
+            -0.113,
+            0.074246
+          ],
+          "pixel": [
+            126.268,
+            197.33322
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.0625,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            131.23199,
+            215.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_ur_0",
+      "file": "carry_ur_0.png",
+      "kind": "carry",
+      "direction": "ur",
+      "frame": 0,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.125,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            128.76801,
+            201.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.125,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            127.232,
+            217.1349
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "carry_ur_1",
+      "file": "carry_ur_1.png",
+      "kind": "carry",
+      "direction": "ur",
+      "frame": 1,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.0625,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            124.768,
+            203.90291
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.085938,
+            0.113,
+            0.074246
+          ],
+          "pixel": [
+            129.73199,
+            210.06522
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_ur_2",
+      "file": "carry_ur_2.png",
+      "kind": "carry",
+      "direction": "ur",
+      "frame": 2,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            205.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.105
+          ],
+          "pixel": [
+            135.23199,
+            204.90462
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "carry_ur_3",
+      "file": "carry_ur_3.png",
+      "kind": "carry",
+      "direction": "ur",
+      "frame": 3,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0625,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            116.76801,
+            207.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.085938,
+            0.113,
+            0.074246
+          ],
+          "pixel": [
+            140.73199,
+            204.56522
+          ],
+          "stance": false
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_ur_4",
+      "file": "carry_ur_4.png",
+      "kind": "carry",
+      "direction": "ur",
+      "frame": 4,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.125,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            112.76801,
+            209.9029
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.125,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            143.23199,
+            209.1349
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        144.3037
+      ]
+    },
+    {
+      "id": "carry_ur_5",
+      "file": "carry_ur_5.png",
+      "kind": "carry",
+      "direction": "ur",
+      "frame": 5,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.085938,
+            -0.113,
+            0.074246
+          ],
+          "pixel": [
+            115.268,
+            202.83322
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            -0.0625,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            139.23199,
+            211.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "carry_ur_6",
+      "file": "carry_ur_6.png",
+      "kind": "carry",
+      "direction": "ur",
+      "frame": 6,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.105
+          ],
+          "pixel": [
+            120.768,
+            197.67262
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.0,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            213.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        146.1849
+      ]
+    },
+    {
+      "id": "carry_ur_7",
+      "file": "carry_ur_7.png",
+      "kind": "carry",
+      "direction": "ur",
+      "frame": 7,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.085938,
+            -0.113,
+            0.074246
+          ],
+          "pixel": [
+            126.268,
+            197.33322
+          ],
+          "stance": false
+        },
+        {
+          "world": [
+            0.0625,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            131.23199,
+            215.13491
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "idle_ur",
+      "file": "idle_ur.png",
+      "kind": "idle",
+      "direction": "ur",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            205.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.0,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            213.1349
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "receive_ur",
+      "file": "receive_ur.png",
+      "kind": "receive",
+      "direction": "ur",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            205.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.0,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            213.1349
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "hold_ur",
+      "file": "hold_ur.png",
+      "kind": "hold",
+      "direction": "ur",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            0.0,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            120.768,
+            205.9029
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.0,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            135.23199,
+            213.1349
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        145.2443
+      ]
+    },
+    {
+      "id": "seated_ur",
+      "file": "seated_ur.png",
+      "kind": "seated",
+      "direction": "ur",
+      "frame": null,
+      "root": [
+        128.0,
+        209.51891
+      ],
+      "feet": [
+        {
+          "world": [
+            -0.27,
+            -0.113,
+            0.0
+          ],
+          "pixel": [
+            138.048,
+            197.26291
+          ],
+          "stance": true
+        },
+        {
+          "world": [
+            -0.27,
+            0.113,
+            0.0
+          ],
+          "pixel": [
+            152.51199,
+            204.4949
+          ],
+          "stance": true
+        }
+      ],
+      "hip": [
+        128.0,
+        171.89474
+      ]
+    }
+  ]
+}

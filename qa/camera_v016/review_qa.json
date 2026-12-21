@@ -1,0 +1,73 @@
+{
+  "scope": "Node VM DOM/canvas mock; no browser rendering or accessibility measurement",
+  "checks": [
+    {
+      "check": "Initialized all embedded images",
+      "status": "PASS"
+    },
+    {
+      "check": "Four cart and four NPC gallery canvases",
+      "status": "PASS"
+    },
+    {
+      "check": "Default cart and NPC",
+      "status": "PASS"
+    },
+    {
+      "check": "Default cart footprint",
+      "status": "PASS"
+    },
+    {
+      "check": "B/D swap footprint and center",
+      "status": "PASS"
+    },
+    {
+      "check": "C uses X footprint and midpoint",
+      "status": "PASS"
+    },
+    {
+      "check": "All four NPC directions select proper textures",
+      "status": "PASS"
+    },
+    {
+      "check": "Play advances four-frame cycle",
+      "status": "PASS"
+    },
+    {
+      "check": "Pause cancels loop",
+      "status": "PASS"
+    },
+    {
+      "check": "Reduced motion selects static idle",
+      "status": "PASS"
+    },
+    {
+      "check": "Manual idle mode chooses idle frame",
+      "status": "PASS"
+    },
+    {
+      "check": "Grid toggles footprint paths",
+      "status": "PASS"
+    },
+    {
+      "check": "Pivot toggle disables marks",
+      "status": "PASS"
+    },
+    {
+      "check": "Reset returns first frame",
+      "status": "PASS"
+    },
+    {
+      "check": "Visibility stops playback",
+      "status": "PASS"
+    },
+    {
+      "check": "Projection matches fixed logical basis",
+      "status": "PASS"
+    },
+    {
+      "check": "All draws use embedded image source",
+      "status": "PASS"
+    }
+  ]
+}

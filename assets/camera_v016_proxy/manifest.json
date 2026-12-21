@@ -1,0 +1,1191 @@
+{
+  "version": "0.16",
+  "status": "proxy-quarantined-not-active",
+  "camera": {
+    "type": "orthographic",
+    "azimuthDeg": 45,
+    "elevationDeg": 30,
+    "orthoWidth": 2.8284270763397217,
+    "canvasPx": [
+      512,
+      512
+    ],
+    "density": 2,
+    "logicalGroundBasis": {
+      "x": [
+        64,
+        32
+      ],
+      "y": [
+        -64,
+        32
+      ]
+    },
+    "measuredGroundPx": [
+      256.0,
+      419.0378
+    ],
+    "coordinateMapping": "Game +X = Blender +Y; Game +Y = Blender +X",
+    "measuredXUnitPx": [
+      384.0,
+      483.0378
+    ],
+    "measuredYUnitPx": [
+      128.0,
+      483.0378
+    ]
+  },
+  "directions": {
+    "DR": 0,
+    "DL": -90,
+    "UL": 180,
+    "UR": 90
+  },
+  "cartRotations": {
+    "a": 270,
+    "b": 0,
+    "c": 90,
+    "d": 180
+  },
+  "source": "Procedural Blender meshes, one master per cart/NPC/cup, not approved game artwork",
+  "renders": [
+    {
+      "id": "cart_a",
+      "kind": "cart",
+      "rotationDegrees": 270,
+      "walkFrame": null,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": null,
+      "path": "cart_a.png",
+      "sha256": "0a1e1c96d79df1b85ef190c7378301e74ce3bb66188f7d7dc749487da27ef0a1"
+    },
+    {
+      "id": "cart_b",
+      "kind": "cart",
+      "rotationDegrees": 0,
+      "walkFrame": null,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": null,
+      "path": "cart_b.png",
+      "sha256": "aa89fe7cf30eb2fd40b2cd387e4d4bb0bcbe33a916b84b69a77a44874221500c"
+    },
+    {
+      "id": "cart_c",
+      "kind": "cart",
+      "rotationDegrees": 90,
+      "walkFrame": null,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": null,
+      "path": "cart_c.png",
+      "sha256": "5fe3592309ece453c269df9b596347a30c9702781052515831663caceb93e0a8"
+    },
+    {
+      "id": "cart_d",
+      "kind": "cart",
+      "rotationDegrees": 180,
+      "walkFrame": null,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": null,
+      "path": "cart_d.png",
+      "sha256": "e34a024f6035224cc5ccf7679c175affb37949696ba39b67a2a9f4acb49c3faa"
+    },
+    {
+      "id": "npc_idle_DR",
+      "kind": "idle",
+      "rotationDegrees": 0,
+      "walkFrame": null,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_idle_DR.png",
+      "sha256": "50a2657be050a659b89b166e4f92f1f63b3eb5ba8b7d275def523bde841c709b"
+    },
+    {
+      "id": "npc_walk_DR_0",
+      "kind": "walk",
+      "rotationDegrees": 0,
+      "walkFrame": 0,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_walk_DR_0.png",
+      "sha256": "8e9b81596921f567ad13c178d436234cf013cd353e952d63923a5293b7f0d0e4"
+    },
+    {
+      "id": "npc_walk_DR_1",
+      "kind": "walk",
+      "rotationDegrees": 0,
+      "walkFrame": 1,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": 0.0,
+      "path": "npc_walk_DR_1.png",
+      "sha256": "65f420082cfcb581c67c64319ade2cc3419ead4603a89fb741d64fd0885b6c41"
+    },
+    {
+      "id": "npc_walk_DR_2",
+      "kind": "walk",
+      "rotationDegrees": 0,
+      "walkFrame": 2,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_walk_DR_2.png",
+      "sha256": "441ab3d2533db2c4c471889c6b2d9359926e2c18a3190aface1853efd80ffc94"
+    },
+    {
+      "id": "npc_walk_DR_3",
+      "kind": "walk",
+      "rotationDegrees": 0,
+      "walkFrame": 3,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": 0.0,
+      "path": "npc_walk_DR_3.png",
+      "sha256": "4ce43ebd4528fedc88c22fa055e47ca081f0349c459fa32c657a8b7bf7727e5e"
+    },
+    {
+      "id": "npc_idle_DL",
+      "kind": "idle",
+      "rotationDegrees": -90,
+      "walkFrame": null,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_idle_DL.png",
+      "sha256": "6d018b830326f769497aadbf5ba04c226d493e2a55412884b846c758b73182ed"
+    },
+    {
+      "id": "npc_walk_DL_0",
+      "kind": "walk",
+      "rotationDegrees": -90,
+      "walkFrame": 0,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_walk_DL_0.png",
+      "sha256": "4ca337dbe6370cc745722ee022befc119ff711a4a5c61ced5905cbd1362c51b1"
+    },
+    {
+      "id": "npc_walk_DL_1",
+      "kind": "walk",
+      "rotationDegrees": -90,
+      "walkFrame": 1,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": 0.0,
+      "path": "npc_walk_DL_1.png",
+      "sha256": "177fd3a2a232cdaf7eee8575b6963a5a49f5add1479c65b0aef24948fe027832"
+    },
+    {
+      "id": "npc_walk_DL_2",
+      "kind": "walk",
+      "rotationDegrees": -90,
+      "walkFrame": 2,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_walk_DL_2.png",
+      "sha256": "f51f6925af17b413fa9da637566de752622ed02c41adb968d15b7a97b0e183a6"
+    },
+    {
+      "id": "npc_walk_DL_3",
+      "kind": "walk",
+      "rotationDegrees": -90,
+      "walkFrame": 3,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": 0.0,
+      "path": "npc_walk_DL_3.png",
+      "sha256": "da575d421902d78d3ef334b59fbde90c41678b708979a6a882d7ec96ef617ab6"
+    },
+    {
+      "id": "npc_idle_UL",
+      "kind": "idle",
+      "rotationDegrees": 180,
+      "walkFrame": null,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_idle_UL.png",
+      "sha256": "3cdedf0750addb99b13faa49aeafedb34ca58cf1545c23eceb461b70950dad16"
+    },
+    {
+      "id": "npc_walk_UL_0",
+      "kind": "walk",
+      "rotationDegrees": 180,
+      "walkFrame": 0,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_walk_UL_0.png",
+      "sha256": "f411531e471573c390c5440afa7c1ca6341600e4dc27d19266f0721e9f12e4ef"
+    },
+    {
+      "id": "npc_walk_UL_1",
+      "kind": "walk",
+      "rotationDegrees": 180,
+      "walkFrame": 1,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": 0.0,
+      "path": "npc_walk_UL_1.png",
+      "sha256": "d2bc76478604d6d4bccf81c7ec443f6245bab38c93a402a614cc78921d6822ec"
+    },
+    {
+      "id": "npc_walk_UL_2",
+      "kind": "walk",
+      "rotationDegrees": 180,
+      "walkFrame": 2,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_walk_UL_2.png",
+      "sha256": "841bfb1b438c78ac644441a3a3ef63537607c41e93a4ccb1cf18818c674a4111"
+    },
+    {
+      "id": "npc_walk_UL_3",
+      "kind": "walk",
+      "rotationDegrees": 180,
+      "walkFrame": 3,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        128.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "soleLowerBoundZ": 0.0,
+      "path": "npc_walk_UL_3.png",
+      "sha256": "e7619704a59fead5723fbcf84a483c644382273fbb98e6cb34cbdd38281e32a8"
+    },
+    {
+      "id": "npc_idle_UR",
+      "kind": "idle",
+      "rotationDegrees": 90,
+      "walkFrame": null,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_idle_UR.png",
+      "sha256": "a2114b16dc36f0d2c6a7296cd7769aa0cc10aed0d314032cae5c3ccbe34dd238"
+    },
+    {
+      "id": "npc_walk_UR_0",
+      "kind": "walk",
+      "rotationDegrees": 90,
+      "walkFrame": 0,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_walk_UR_0.png",
+      "sha256": "7ad8e9584795f81ef494b3a48450c1e4d90908b5ec4b18497f6aedc94d91059a"
+    },
+    {
+      "id": "npc_walk_UR_1",
+      "kind": "walk",
+      "rotationDegrees": 90,
+      "walkFrame": 1,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": 0.0,
+      "path": "npc_walk_UR_1.png",
+      "sha256": "aa3c254eb5f170ab3bda9a30ae9617910b1f6143e6ee48fc3b5c353ec6763692"
+    },
+    {
+      "id": "npc_walk_UR_2",
+      "kind": "walk",
+      "rotationDegrees": 90,
+      "walkFrame": 2,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": -0.0,
+      "path": "npc_walk_UR_2.png",
+      "sha256": "ba1885211b0c70ba8e807c7a1fb1755b4446083e20e6e8f97b53f7c137c2d0b2"
+    },
+    {
+      "id": "npc_walk_UR_3",
+      "kind": "walk",
+      "rotationDegrees": 90,
+      "walkFrame": 3,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        355.0378
+      ],
+      "longAxisUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": 0.0,
+      "path": "npc_walk_UR_3.png",
+      "sha256": "0cd8186042b72dcd42d41807b18014a352770d86ebbd29a99f0c8c6343b6afb1"
+    },
+    {
+      "id": "cup",
+      "kind": "prop",
+      "rotationDegrees": 0,
+      "walkFrame": null,
+      "rootGroundPx": [
+        256.0,
+        419.0378
+      ],
+      "frontUnitPx": [
+        384.0,
+        483.0378
+      ],
+      "longAxisUnitPx": [
+        128.0,
+        483.0378
+      ],
+      "soleLowerBoundZ": null,
+      "path": "cup.png",
+      "sha256": "4d916b3b36bdeaa0d2cbf1aed88245cfd2fa13276568b2fd008d3bb43a2cfa4f"
+    }
+  ],
+  "atlas": {
+    "path": "atlas_proxy.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "sha256": "031de6ecb1ef966b8fccf17fa273b75418999cf15d5e64373044c6b2707d8117",
+    "guardPx": 4,
+    "decodedRGBABytes": 16777216
+  },
+  "frames": {
+    "cart_b": {
+      "rect": [
+        4,
+        4,
+        384,
+        468
+      ],
+      "cropInOriginalPx": [
+        64,
+        24,
+        448,
+        492
+      ],
+      "anchorPx": [
+        192.0,
+        395.0378
+      ],
+      "source": "cart_b.png",
+      "kind": "cart",
+      "rotationDegrees": 0,
+      "walkFrame": null,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "cart_c": {
+      "rect": [
+        396,
+        4,
+        384,
+        468
+      ],
+      "cropInOriginalPx": [
+        64,
+        24,
+        448,
+        492
+      ],
+      "anchorPx": [
+        192.0,
+        395.0378
+      ],
+      "source": "cart_c.png",
+      "kind": "cart",
+      "rotationDegrees": 90,
+      "walkFrame": null,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "cart_a": {
+      "rect": [
+        788,
+        4,
+        384,
+        462
+      ],
+      "cropInOriginalPx": [
+        64,
+        24,
+        448,
+        486
+      ],
+      "anchorPx": [
+        192.0,
+        395.0378
+      ],
+      "source": "cart_a.png",
+      "kind": "cart",
+      "rotationDegrees": 270,
+      "walkFrame": null,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "cart_d": {
+      "rect": [
+        1180,
+        4,
+        384,
+        462
+      ],
+      "cropInOriginalPx": [
+        64,
+        24,
+        448,
+        486
+      ],
+      "anchorPx": [
+        192.0,
+        395.0378
+      ],
+      "source": "cart_d.png",
+      "kind": "cart",
+      "rotationDegrees": 180,
+      "walkFrame": null,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_UR_0": {
+      "rect": [
+        1572,
+        4,
+        127,
+        355
+      ],
+      "cropInOriginalPx": [
+        197,
+        95,
+        324,
+        450
+      ],
+      "anchorPx": [
+        59.0,
+        324.0378
+      ],
+      "source": "npc_walk_UR_0.png",
+      "kind": "walk",
+      "rotationDegrees": 90,
+      "walkFrame": 0,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_DL_0": {
+      "rect": [
+        1707,
+        4,
+        127,
+        353
+      ],
+      "cropInOriginalPx": [
+        188,
+        104,
+        315,
+        457
+      ],
+      "anchorPx": [
+        68.0,
+        315.0378
+      ],
+      "source": "npc_walk_DL_0.png",
+      "kind": "walk",
+      "rotationDegrees": -90,
+      "walkFrame": 0,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_DR_2": {
+      "rect": [
+        1842,
+        4,
+        127,
+        353
+      ],
+      "cropInOriginalPx": [
+        197,
+        104,
+        324,
+        457
+      ],
+      "anchorPx": [
+        59.0,
+        315.0378
+      ],
+      "source": "npc_walk_DR_2.png",
+      "kind": "walk",
+      "rotationDegrees": 0,
+      "walkFrame": 2,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_UL_2": {
+      "rect": [
+        4,
+        480,
+        128,
+        353
+      ],
+      "cropInOriginalPx": [
+        188,
+        97,
+        316,
+        450
+      ],
+      "anchorPx": [
+        68.0,
+        322.0378
+      ],
+      "source": "npc_walk_UL_2.png",
+      "kind": "walk",
+      "rotationDegrees": 180,
+      "walkFrame": 2,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_UR_3": {
+      "rect": [
+        140,
+        480,
+        117,
+        350
+      ],
+      "cropInOriginalPx": [
+        201,
+        89,
+        318,
+        439
+      ],
+      "anchorPx": [
+        55.0,
+        330.0378
+      ],
+      "source": "npc_walk_UR_3.png",
+      "kind": "walk",
+      "rotationDegrees": 90,
+      "walkFrame": 3,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_UL_1": {
+      "rect": [
+        265,
+        480,
+        113,
+        348
+      ],
+      "cropInOriginalPx": [
+        198,
+        90,
+        311,
+        438
+      ],
+      "anchorPx": [
+        58.0,
+        329.0378
+      ],
+      "source": "npc_walk_UL_1.png",
+      "kind": "walk",
+      "rotationDegrees": 180,
+      "walkFrame": 1,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_idle_UL": {
+      "rect": [
+        386,
+        480,
+        113,
+        346
+      ],
+      "cropInOriginalPx": [
+        198,
+        90,
+        311,
+        436
+      ],
+      "anchorPx": [
+        58.0,
+        329.0378
+      ],
+      "source": "npc_idle_UL.png",
+      "kind": "idle",
+      "rotationDegrees": 180,
+      "walkFrame": null,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_idle_UR": {
+      "rect": [
+        507,
+        480,
+        117,
+        346
+      ],
+      "cropInOriginalPx": [
+        201,
+        89,
+        318,
+        435
+      ],
+      "anchorPx": [
+        55.0,
+        330.0378
+      ],
+      "source": "npc_idle_UR.png",
+      "kind": "idle",
+      "rotationDegrees": 90,
+      "walkFrame": null,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_UL_3": {
+      "rect": [
+        632,
+        480,
+        113,
+        346
+      ],
+      "cropInOriginalPx": [
+        198,
+        90,
+        311,
+        436
+      ],
+      "anchorPx": [
+        58.0,
+        329.0378
+      ],
+      "source": "npc_walk_UL_3.png",
+      "kind": "walk",
+      "rotationDegrees": 180,
+      "walkFrame": 3,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_UR_1": {
+      "rect": [
+        753,
+        480,
+        117,
+        346
+      ],
+      "cropInOriginalPx": [
+        201,
+        89,
+        318,
+        435
+      ],
+      "anchorPx": [
+        55.0,
+        330.0378
+      ],
+      "source": "npc_walk_UR_1.png",
+      "kind": "walk",
+      "rotationDegrees": 90,
+      "walkFrame": 1,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_idle_DL": {
+      "rect": [
+        878,
+        480,
+        117,
+        345
+      ],
+      "cropInOriginalPx": [
+        194,
+        97,
+        311,
+        442
+      ],
+      "anchorPx": [
+        62.0,
+        322.0378
+      ],
+      "source": "npc_idle_DL.png",
+      "kind": "idle",
+      "rotationDegrees": -90,
+      "walkFrame": null,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_idle_DR": {
+      "rect": [
+        1003,
+        480,
+        113,
+        345
+      ],
+      "cropInOriginalPx": [
+        201,
+        97,
+        314,
+        442
+      ],
+      "anchorPx": [
+        55.0,
+        322.0378
+      ],
+      "source": "npc_idle_DR.png",
+      "kind": "idle",
+      "rotationDegrees": 0,
+      "walkFrame": null,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_DL_3": {
+      "rect": [
+        1124,
+        480,
+        117,
+        345
+      ],
+      "cropInOriginalPx": [
+        194,
+        97,
+        311,
+        442
+      ],
+      "anchorPx": [
+        62.0,
+        322.0378
+      ],
+      "source": "npc_walk_DL_3.png",
+      "kind": "walk",
+      "rotationDegrees": -90,
+      "walkFrame": 3,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_DR_1": {
+      "rect": [
+        1249,
+        480,
+        113,
+        345
+      ],
+      "cropInOriginalPx": [
+        201,
+        97,
+        314,
+        442
+      ],
+      "anchorPx": [
+        55.0,
+        322.0378
+      ],
+      "source": "npc_walk_DR_1.png",
+      "kind": "walk",
+      "rotationDegrees": 0,
+      "walkFrame": 1,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_DL_1": {
+      "rect": [
+        1370,
+        480,
+        117,
+        340
+      ],
+      "cropInOriginalPx": [
+        194,
+        97,
+        311,
+        437
+      ],
+      "anchorPx": [
+        62.0,
+        322.0378
+      ],
+      "source": "npc_walk_DL_1.png",
+      "kind": "walk",
+      "rotationDegrees": -90,
+      "walkFrame": 1,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_DR_3": {
+      "rect": [
+        1495,
+        480,
+        113,
+        340
+      ],
+      "cropInOriginalPx": [
+        201,
+        97,
+        314,
+        437
+      ],
+      "anchorPx": [
+        55.0,
+        322.0378
+      ],
+      "source": "npc_walk_DR_3.png",
+      "kind": "walk",
+      "rotationDegrees": 0,
+      "walkFrame": 3,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_UR_2": {
+      "rect": [
+        1616,
+        480,
+        151,
+        340
+      ],
+      "cropInOriginalPx": [
+        183,
+        95,
+        334,
+        435
+      ],
+      "anchorPx": [
+        73.0,
+        324.0378
+      ],
+      "source": "npc_walk_UR_2.png",
+      "kind": "walk",
+      "rotationDegrees": 90,
+      "walkFrame": 2,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_UL_0": {
+      "rect": [
+        1775,
+        480,
+        151,
+        339
+      ],
+      "cropInOriginalPx": [
+        178,
+        97,
+        329,
+        436
+      ],
+      "anchorPx": [
+        78.0,
+        322.0378
+      ],
+      "source": "npc_walk_UL_0.png",
+      "kind": "walk",
+      "rotationDegrees": 180,
+      "walkFrame": 0,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_DL_2": {
+      "rect": [
+        4,
+        841,
+        151,
+        338
+      ],
+      "cropInOriginalPx": [
+        178,
+        104,
+        329,
+        442
+      ],
+      "anchorPx": [
+        78.0,
+        315.0378
+      ],
+      "source": "npc_walk_DL_2.png",
+      "kind": "walk",
+      "rotationDegrees": -90,
+      "walkFrame": 2,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "npc_walk_DR_0": {
+      "rect": [
+        163,
+        841,
+        151,
+        338
+      ],
+      "cropInOriginalPx": [
+        183,
+        104,
+        334,
+        442
+      ],
+      "anchorPx": [
+        73.0,
+        315.0378
+      ],
+      "source": "npc_walk_DR_0.png",
+      "kind": "walk",
+      "rotationDegrees": 0,
+      "walkFrame": 0,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    },
+    "cup": {
+      "rect": [
+        322,
+        841,
+        42,
+        57
+      ],
+      "cropInOriginalPx": [
+        235,
+        371,
+        277,
+        428
+      ],
+      "anchorPx": [
+        21.0,
+        48.0378
+      ],
+      "source": "cup.png",
+      "kind": "prop",
+      "rotationDegrees": 0,
+      "walkFrame": null,
+      "displayScale": 1,
+      "status": "proxy-quarantined"
+    }
+  },
+  "clipFpsPreview": 6
+}

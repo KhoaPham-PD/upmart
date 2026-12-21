@@ -1,0 +1,15 @@
+const fs=require('fs'),path=require('path'),{createCanvas,loadImage,GlobalFonts}=require('@napi-rs/canvas'),G=require('../../prototype/v0183/npc_gait'),W=require('../../prototype/v0183/articulated_walk');
+GlobalFonts.registerFromPath('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf','DejaVu Sans');GlobalFonts.registerFromPath('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf','DejaVu Sans');
+const R=path.resolve(__dirname,'../..'),F=JSON.parse(fs.readFileSync(path.join(R,'assets/technical_v015/manifest.v0.15.1.json'))).frames;
+const D=path.join(R,'design'),dirs=['dr','dl','ur','ul'];
+function draw(ctx,img,d,q,x,y,newer){const n={kind:'walk',direction:d,distance:q,frame:Math.floor(q*16)%8};let o=newer?W.select(n,G):G.select(n),f=F[o.id];if(o.articulated)return W.draw(ctx,img,f,o,x,y);if(o.gait)return G.draw(ctx,img,f,o,x,y);const [a,b,w,h]=f.rect,s=f.drawScale??(.5*(f.displayScale??1));ctx.drawImage(img,a,b,w,h,x-f.anchorPx[0]*s,y-f.anchorPx[1]*s,w*s,h*s)}
+(async()=>{let img=await loadImage(path.join(R,'assets/technical_v015/atlas_world.png')),c=createCanvas(1440,936),ctx=c.getContext('2d');ctx.fillStyle='#f8f5ea';ctx.fillRect(0,0,1440,936);ctx.fillStyle='#304b33';ctx.font='bold 27px DejaVu Sans';ctx.fillText('NPC gốc · Walk cycle v0.18.3',24,36);ctx.font='15px DejaVu Sans';ctx.fillText('Vung tay đối nhịp chân · Gập gối · 4 hướng · Cùng atlas gốc',24,61);
+for(let j=0;j<4;j++){let d=dirs[j],y=78+j*212;ctx.fillStyle='#e7eddf';ctx.fillRect(18,y,1404,204);ctx.fillStyle='#304b33';ctx.font='bold 17px DejaVu Sans';ctx.fillText(d.toUpperCase(),34,y+23);ctx.font='13px DejaVu Sans';ctx.fillText('v0.18.2',34,y+43);draw(ctx,img,d,.31,132,y+185,false);for(let i=0;i<8;i++){let x=286+i*147;ctx.fillStyle='#adbea7';ctx.fillRect(x-50,y+185,100,1);draw(ctx,img,d,i/16,x,y+185,true);ctx.fillStyle='#516651';ctx.font='12px DejaVu Sans';ctx.fillText('P'+i,x-8,y+199)}}
+fs.writeFileSync(path.join(D,'NPC_WALK_POSES_v0.18.3.png'),c.toBuffer('image/png'));
+if(process.argv.includes('--board-only'))return;
+const tmp=path.join(__dirname,'tmp_frames');fs.mkdirSync(tmp,{recursive:true});
+// One cycle with fixed root in each direction, repeated so limb changes are easy to see.
+for(let k=0;k<24;k++){const c=createCanvas(900,470),g=c.getContext('2d');g.fillStyle='#f8f5ea';g.fillRect(0,0,900,470);g.fillStyle='#304b33';g.font='bold 22px DejaVu Sans';g.fillText('So sánh bước đi · v0.18.2 / v0.18.3',22,30);g.font='14px DejaVu Sans';g.fillText('Cùng hình ảnh, tỷ lệ và nhịp bước; chỉ thay chuyển động.',22,52);
+for(let j=0;j<4;j++){let x=20+j*216;g.fillStyle='#e7eddf';g.fillRect(x,70,210,370);g.fillStyle='#36543b';g.font='bold 14px DejaVu Sans';g.fillText(dirs[j].toUpperCase(),x+85,88);g.font='12px DejaVu Sans';g.fillText('Cũ',x+12,108);g.fillText('Mới',x+12,290);draw(g,img,dirs[j],k/24*.5,x+105,240,false);draw(g,img,dirs[j],k/24*.5,x+105,420,true)}
+fs.writeFileSync(path.join(tmp,String(k).padStart(3,'0')+'.png'),c.toBuffer('image/png'))}
+})().catch(e=>{console.error(e);process.exitCode=1});

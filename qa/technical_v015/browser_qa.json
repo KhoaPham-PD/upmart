@@ -1,0 +1,5 @@
+{
+  "scope": "Real headless Chromium / emulated viewports; not actual devices",
+  "status": "NOT_RUN",
+  "reason": "Chromium executable missing; set CHROMIUM_EXECUTABLE to installed binary."
+}

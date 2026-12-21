@@ -1,0 +1,21 @@
+﻿id,area,scenario,expected,status,phase
+A01,Identity,Unauthenticated/expired/revoked session to own+visit APIs,"401, no private state/mutation",NOT_RUN,C
+A02,Ownership,A uses B IDs in state/command/replay paths,no cross-account data or mutation; same generic denial for inaccessible objects,NOT_RUN,C
+A03,Starter,Concurrent initialize same identity twice,"one account plot and one starter grant, consistent version",NOT_RUN,C
+A04,Replay,Same actor + exact request retried after response lost/restart,"identical receipt, one debit/event",NOT_RUN,C
+A05,Scoped receipt,A and B submit same requestId; then A reuse ID with different payload,two isolated receipts; conflicting A request rejected,NOT_RUN,C
+A06,Concurrent mutation,Two sessions for one plot submit same expectedVersion,"atomic valid winner; stale refresh for loser, no double debit",NOT_RUN,C
+A07,Input,"Unknown SKU/inherited property, forged clock/wallet/price, invalid integer/JSON",reject with no command effect; legitimate settlement only,NOT_RUN,C
+A08,Atomic crash,Inject DB failure before commit across state/event/receipt,"rollback all, retry safely",NOT_RUN,C
+A09,Offline parity,"48h,90d, long absence on server clock; no inventory","matches repeated settle and no sales past stock, no cap",NOT_RUN,C
+A10,Economy,"All 92 parity fixtures + core tests, recovery repeated",trial spec preserved; no farm or negative values,NOT_RUN,C
+A11,Hub,List visible plots with bounded pagination,"only allowed public projection, no account/cash/stock leakage",NOT_RUN,D
+A12,Visit,Read another plot concurrently with owner build; guess inaccessible ID,"read-only monotonic or coherent snapshot, denied hidden plot",NOT_RUN,D
+A13,Client sync,Disconnect after confirmation; reload tab; stale GET; account switch,"pending scoped to actor, replay exact; no foreign draft or stale UI",NOT_RUN,D
+A14,Sessions,Login/logout/expiry and CSRF/origin/token misuse fixtures,unauthorized effects denied; no token exposure in response/log,NOT_RUN,D
+A15,Input + abuse,"Markup/injection, large body, request bursts, long settle","safe render, parameterized data, bounded load, no offline cap",NOT_RUN,D
+A16,Privacy,"Public response and log inspection, account delete rehearsal",only allowlist and authorized logs; retention policy reviewed,NOT_RUN,D
+A17,Recovery ops,Backup restore/check balances/commands/projection after simulated incident,"verified ledger/state and replay continuity, documented recovery",NOT_RUN,D
+A18,Device,"Real desktop and mobile browser; focus, touch, panel, 5-min play","complete loop, accessible controls, no critical visual or performance issue",NOT_RUN,D
+A19,Pilot,Independent participants navigate auth/private plot/hub/visit,"PT backlog observations, no owner-only substitute",NOT_RUN,E
+A20,Deployment gate,"Staging config, secrets, HTTPS access, load and budget review","access restricted, rollback rehearsed, explicit owner approval before launch",NOT_RUN,E

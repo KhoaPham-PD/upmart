@@ -1,0 +1,16 @@
+# Dependencies and local build output
+node_modules
+frontend/dist/
+# Local archive checkpoints are retained outside Git history
+/checkpoints/*.zip
+# OS/editor/runtime caches
+.DS_Store
+._*
+*.swp
+*.swo
+.github/modernize/.runtime/
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.local

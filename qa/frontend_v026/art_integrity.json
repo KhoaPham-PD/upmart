@@ -1,0 +1,154 @@
+{
+  "count": 37,
+  "all_match": true,
+  "files": [
+    {
+      "path": "assets/calibration/actions_source_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/calibration/cart_directions_source_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/calibration/environment_source_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/calibration/icons_source_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/calibration/lamp_vietnamese_led_candidate_v002.png",
+      "ok": true
+    },
+    {
+      "path": "assets/calibration/npc_directions_source_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/calibration/walk_source_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/motion_v018/park_decor.json",
+      "ok": true
+    },
+    {
+      "path": "assets/motion_v018/park_floor_candidate.jpg",
+      "ok": true
+    },
+    {
+      "path": "assets/pilot/cart_viewA_pilot_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/pilot/cash_icon_pilot_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/pilot/ground_tile_pilot_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/pilot/manifest.v0.13.json",
+      "ok": true
+    },
+    {
+      "path": "assets/pilot/npc_idle_viewA_pilot_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/pilot/stool_viewA_pilot_v001.png",
+      "ok": true
+    },
+    {
+      "path": "assets/technical_v015/atlas_hud.png",
+      "ok": true
+    },
+    {
+      "path": "assets/technical_v015/atlas_world.png",
+      "ok": true
+    },
+    {
+      "path": "assets/technical_v015/manifest.v0.15.1.json",
+      "ok": true
+    },
+    {
+      "path": "assets/technical_v015/plot_ground_8x8.png",
+      "ok": true
+    },
+    {
+      "path": "design/CA_PHE_NHO_PLAYABLE_v0.18.1.html",
+      "ok": true
+    },
+    {
+      "path": "design/design-tokens.css",
+      "ok": true
+    },
+    {
+      "path": "design/design-tokens.json",
+      "ok": true
+    },
+    {
+      "path": "design/game-ui-kit.visual-tokens.json",
+      "ok": true
+    },
+    {
+      "path": "prototype/v0181/index.html",
+      "ok": true
+    },
+    {
+      "path": "prototype/v0181/index.template.html",
+      "ok": true
+    },
+    {
+      "path": "prototype/v0181/ui.js",
+      "ok": true
+    },
+    {
+      "path": "references/FUNCTION_AUXILIARY_CONCEPT.png",
+      "ok": true
+    },
+    {
+      "path": "references/FUNCTION_BUILD_CONCEPT.png",
+      "ok": true
+    },
+    {
+      "path": "references/FUNCTION_INVENTORY_CONCEPT.png",
+      "ok": true
+    },
+    {
+      "path": "references/FUNCTION_MENU_CONCEPT.png",
+      "ok": true
+    },
+    {
+      "path": "references/FUNCTION_REPORT_CONCEPT.png",
+      "ok": true
+    },
+    {
+      "path": "references/FUNCTION_SHOP_CONCEPT.png",
+      "ok": true
+    },
+    {
+      "path": "references/GAME_UI_KIT_CASH_CONCEPT.png",
+      "ok": true
+    },
+    {
+      "path": "references/GAME_UI_KIT_CONCEPT.png",
+      "ok": true
+    },
+    {
+      "path": "references/MAIN_GAMEPLAY_DESKTOP_CONCEPT.png",
+      "ok": true
+    },
+    {
+      "path": "references/MAIN_GAMEPLAY_MOBILE_CONCEPT.png",
+      "ok": true
+    },
+    {
+      "path": "references/VISUAL_MASTER_REFERENCE.png",
+      "ok": true
+    }
+  ]
+}

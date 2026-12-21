@@ -1,0 +1,24 @@
+✔ starter parity, snapshot clone and separate demo key (2.459933ms)
+✔ buy, demand, 1h and 24h match approved core (9.012626ms)
+✔ local reload retains state, clock and paid receipt (3.546628ms)
+✔ changed request ID payload is rejected and no second debit (0.45875ms)
+✔ stale/insufficient cash rejected without economy mutation (0.410438ms)
+✔ price pending applies at next hour; exact reference parity (0.378049ms)
+✔ placement quote is pure and confirmation enforces existing rules (0.43182ms)
+✔ storage blocked visibly marks memory only (3.580529ms)
+✔ demo time controls are separate from gateway and reset only current slot (0.741976ms)
+✔ session receives confirmed response, no optimistic debit, locks concurrent request (0.873204ms)
+✔ unknown command result retries identical ID without double debit (0.629898ms)
+✔ future gateway substitution has no demo actions and never uses local storage (0.611721ms)
+✔ old response cannot overwrite newer confirmed version (0.253962ms)
+✔ online pending journal is persisted before send, restored on reload and retried with same command (0.569347ms)
+✔ online gateway cannot send without a durable journal or on journal-write failure (1.057121ms)
+✔ renderer mounts, draws, uses one RAF and cleans up on hide/dispose (8.164448ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 187.246999

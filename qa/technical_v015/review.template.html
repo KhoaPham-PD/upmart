@@ -1,0 +1,77 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Cà Phê Nhỏ · Technical Asset Lab</title>
+<style>
+:root{--ink:#24392e;--muted:#576a5c;--cream:#f6f1e6;--paper:#fffdf7;--green:#3e7051;--line:#d6dfcf}*{box-sizing:border-box}body{margin:0;background:var(--cream);font:15px/1.5 system-ui,sans-serif;color:var(--ink)}main{max-width:1240px;margin:auto;padding:24px 24px max(32px,env(safe-area-inset-bottom))}header{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:16px}h1{margin:0;font-size:25px;letter-spacing:-.5px}h2{font-size:19px;margin:0 0 9px}p{margin:4px 0 12px;color:var(--muted)}small{color:var(--muted)}.brand{font-weight:750;color:var(--green);font-size:13px;letter-spacing:.04em}.chip{background:#e6ebda;border:1px solid #cad8bd;border-radius:20px;padding:5px 10px;font-size:12px;white-space:nowrap}.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 6px 24px #24392e0a}.layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:14px}.viewport{border:1px solid #c8d4c2;border-radius:12px;background:#cedfc6;overflow:auto;position:relative}.viewport canvas{display:block;width:100%;height:auto;max-width:none;touch-action:pan-x pan-y}.viewport.zoom canvas{width:max(100%,850px)}.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}button,select,input[type=range]{font:inherit}button,select{min-height:44px;border-radius:10px;border:1px solid #b5c6b6;background:#fafbf3;color:var(--ink);padding:8px 12px;cursor:pointer}button.primary{background:var(--green);color:white;border-color:var(--green)}button:disabled{opacity:.48;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #247b60;outline-offset:3px}input[type=range]{width:100%;accent-color:var(--green);height:32px;cursor:pointer}.check{display:flex;gap:9px;align-items:center;min-height:44px}.check input{width:20px;height:20px;accent-color:var(--green)}.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metric{padding:10px;background:#f1f2e6;border-radius:10px}.metric strong{display:block;font-size:18px}.row{display:flex;justify-content:space-between;gap:8px;align-items:center}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(124px,1fr));gap:8px}.frame{background:#e7ecdf;padding:8px;border:1px solid #d5dfcf;border-radius:12px;text-align:center;min-width:0}.frame canvas{width:min(100%,140px);aspect-ratio:1;display:block;margin:auto}.frame .label{display:block;font-size:13px;font-weight:650}.frame .sub{font-size:11px;color:#607061}.hud{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px}.tool{background:#e8edde;border:2px solid transparent;border-radius:12px;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px;gap:2px}.tool[aria-pressed=true]{border-color:var(--green);background:#dce8ce}.tool:disabled{opacity:1;color:#6c7168;background:#f0f1eb;border-color:#d8ddd4}.tool:disabled canvas{filter:grayscale(1);opacity:.55}.tool canvas{width:44px;height:44px}.notice{padding:10px 12px;border-radius:9px;background:#faeed4;color:#654b27}.error{color:#a12424;display:none}.tag{font-size:12px;color:var(--muted)}.wide{grid-column:1/-1}@media(max-width:820px){main{padding:14px}header{align-items:flex-start;flex-wrap:wrap}.layout{grid-template-columns:1fr}.side{order:2}.card{padding:12px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:21px}.viewport canvas{min-width:0}.wide{grid-column:auto}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body><main>
+<header><div><div class="brand">CÀ PHÊ NHỎ / ART LAB</div><h1>Hiệu chỉnh asset &amp; chuyển động</h1><p>Prototype kỹ thuật v0.15 · Khu đất 8×8</p></div><div class="chip">TASK-005B.2 · In Review</div></header>
+<div class="layout">
+<section class="card"><div class="row"><h2>Cảnh khởi nghiệp</h2><small>2:1 · 128×64</small></div><div id="error" class="error" role="alert"></div>
+<div class="viewport" id="viewport"><canvas id="stage" width="1280" height="800" tabindex="0" role="img" aria-label="Cảnh thử isometric 8x8; phím mũi tên để di chuyển ô chọn"></canvas></div>
+<div class="row" style="margin-top:9px"><strong id="phase">Đang nạp ảnh…</strong><span id="time">0.0 / 14.8s</span></div>
+<input id="scrub" aria-label="Thời gian animation mẫu" type="range" min="0" max="14.8" step=".05" value="0">
+<div class="controls"><button class="primary" id="play">Chạy thử</button><button id="pause" disabled>Tạm dừng</button><button id="reset">Đặt lại</button><button id="zoom" aria-pressed="false">Phóng to cảnh</button></div>
+<small>Thời gian chỉ để xem animation. Chạm ô để kiểm điểm chiếu; phím mũi tên chọn ô. Phóng to để cuộn cảnh trên mobile.</small></section>
+<aside class="card side"><h2>Kiểm tra kỹ thuật</h2>
+<label for="mode">Chế độ xem</label><select id="mode" style="width:100%;margin:6px 0"><option value="cycle">Chuỗi khách ghé quán</option><option value="walk">Thử đi bộ tại chỗ</option><option value="idle">Hướng NPC tĩnh</option><option value="receive">Nhận sản phẩm</option><option value="carry">Cầm cà phê</option><option value="seated">Ngồi uống</option></select>
+<label for="dir">Hướng kiểm tra</label><select id="dir" style="width:100%;margin:6px 0"><option value="dr">Xuống phải (DR)</option><option value="dl">Xuống trái (DL)</option><option value="ul">Lên trái (UL)</option><option value="ur">Lên phải (UR)</option></select>
+<label class="check"><input type="checkbox" id="confirmed" checked> Giao dịch mẫu đã xác nhận</label>
+<label class="check"><input type="checkbox" id="reduce"> Giảm chuyển động</label>
+<label class="check"><input type="checkbox" id="grid" checked> Lưới / footprint</label>
+<label class="check"><input type="checkbox" id="anchors"> Điểm neo / ghế</label>
+<div class="meta"><div class="metric"><small>Ô đang chọn</small><strong id="cell">0, 0</strong></div><div class="metric"><small>Sprite</small><strong style="font-size:13px;overflow-wrap:anywhere" id="sprite">—</strong></div></div>
+<p class="notice">Đèn LED Việt Nam giữ nguyên. Xe chỉ dùng góc A. Walk DR có 4 frame; các hướng còn lại giữ pose tĩnh. Ly đang gắn sẵn trên pose, chưa tách prop.</p>
+<small>Không phải bản game chạy kinh tế; nút xác nhận chỉ là tình huống thử visual, không thực hiện mua bán.</small></aside>
+</div>
+<section class="card"><h2>Điểm neo và bốn khung đi bộ</h2><p>Cùng tỷ lệ xuất ảnh, đánh dấu điểm đăng ký. Chưa xác nhận chân không trượt trong game.</p><div id="walkgallery" class="gallery"></div></section>
+<section class="card"><h2>Hướng NPC &amp; tương tác</h2><p>Pose độc lập để quan sát trang phục, tỉ lệ và biểu cảm.</p><div id="posegallery" class="gallery"></div></section>
+<section class="card"><h2>UI Kit Cash · trạng thái icon</h2><p>Nút thử selected, focus, disabled; không mở màn hình gameplay.</p><div id="hud" class="hud"></div><div class="row" style="margin-top:12px"><span>Cash: 120</span><label class="check"><input id="disableHud" type="checkbox"> Thử trạng thái disabled</label></div><small>Cash tiền giấy hư cấu. Không Gold trong MVP.</small></section>
+<section class="card"><h2>Xoay xe · mẫu chưa đạt kỹ thuật</h2><p>Atlas candidate cách ly; góc B/C/D gần chính diện, không dùng cho scene. Cần dựng/bake cùng camera trước khi sản xuất.</p><div id="cartgallery" class="gallery"></div></section>
+<footer><small>v0.15 · Prototype atlas RGBA / Canvas. Không chọn engine chính thức, chưa nghiệm thu sản xuất hoặc thiết bị thật.</small></footer>
+</main><script>/*CORE*/</script><script>
+const M=/*MANIFEST*/,SRC=/*SOURCES*/,C=SceneCore,$=id=>document.getElementById(id);const stage=$('stage'),ctx=stage.getContext('2d');let images={},time=0,playing=false,raf,last=0,pick=[0,0],ready=false;
+function diamond(c,x,y){c.beginPath();c.moveTo(x,y-32);c.lineTo(x+64,y);c.lineTo(x,y+32);c.lineTo(x-64,y);c.closePath()}
+function drawFrame(c,id,x,y,anchor=null,scale=.5){const f=M.frames[id];if(!f||!images[f.page])return;let [sx,sy,w,h]=f.rect;let a=anchor||f.anchorPx;c.drawImage(images[f.page],sx,sy,w,h,x-a[0]*scale,y-a[1]*scale,w*scale,h*scale)}
+function mark(c,x,y,color='#315c40'){c.beginPath();c.arc(x,y,4,0,2*Math.PI);c.fillStyle='#fff';c.fill();c.strokeStyle=color;c.lineWidth=2;c.stroke();c.beginPath();c.moveTo(x-8,y);c.lineTo(x+8,y);c.moveTo(x,y-8);c.lineTo(x,y+8);c.stroke()}
+function shadow(c,x,y,rx,ry){c.beginPath();c.ellipse(x,y,rx,ry,0,0,Math.PI*2);c.fillStyle='#29442b24';c.fill()}
+function state(){let m=$('mode').value,yes=$('confirmed').checked,red=$('reduce').checked,d=$('dir').value;if(m==='cycle')return C.cycle(time,yes,red);
+ if(m==='walk'||m==='idle')return {x:1,y:3,dir:d,pose:m};
+ return {x:yes&&m==='seated'?2:1,y:yes&&m==='seated'?5:3,dir:'dr',pose:yes?m:'idle'}
+}
+const names={walk:'Đi bộ',idle:'Đứng chờ',receive:'Nhận cà phê',carry:'Cầm ly',seated:'Ngồi uống'};
+function draw(){if(!ready)return;let s=state(),yes=$('confirmed').checked,red=$('reduce').checked;
+ let id=C.selectFrame(s,time,yes,red);
+ ctx.clearRect(0,0,C.W,C.H);let g=ctx.createLinearGradient(0,0,0,C.H);g.addColorStop(0,'#e0ebd7');g.addColorStop(1,'#bfcfb5');ctx.fillStyle=g;ctx.fillRect(0,0,C.W,C.H);
+ ctx.drawImage(images.ground,C.OX-512,C.OY-32,1024,512);
+ if($('grid').checked){for(let x=0;x<8;x++)for(let y=0;y<8;y++){diamond(ctx,...C.project(x,y));ctx.strokeStyle='#816b5370';ctx.lineWidth=1;ctx.stroke()}
+ for(const xy of [...M.scene.cart.cells,...M.scene.stools.flatMap(x=>x.cells)]){diamond(ctx,...C.project(...xy));ctx.fillStyle='#447e4b3b';ctx.fill();ctx.strokeStyle='#56854b';ctx.stroke()}
+ diamond(ctx,...C.project(0,0));ctx.strokeStyle='#4e7c4e';ctx.lineWidth=3;ctx.stroke();ctx.font='bold 17px system-ui';ctx.textAlign='center';ctx.fillStyle='#34513b';let p=C.project(0,0);ctx.fillText('Lối vào',p[0],p[1]+5)
+ diamond(ctx,...C.project(...pick));ctx.strokeStyle='#146f62';ctx.lineWidth=3;ctx.stroke();
+ }
+ let items=[M.scene.cart,...M.scene.stools,...M.scene.props,{frame:id,at:[s.x,s.y],depth:s.pose==='seated'?7.01:s.x+s.y+.015,actor:true}];
+ for(const o of C.order(items)){let xy=C.project(...o.at),p=xy,f=M.frames[o.frame];if(o.actor&&s.pose==='seated'&&id.endsWith('seated'))p=C.seatPosition(M.frames['world.stool.a'],f,xy);
+ if(!o.actor||s.pose!=='seated'){let rx=o.frame.includes('cart')?53:o.frame.includes('tree')?37:o.frame.includes('lamp')?12:o.frame.includes('bench')?36:19;shadow(ctx,xy[0],xy[1],rx,rx*.32)}
+ drawFrame(ctx,o.frame,...p);
+ if($('anchors').checked){mark(ctx,...p);for(const [k,v] of Object.entries(f.marksPx||{})){if(k==='seat'||k==='hipSeat'){let mx=p[0]+(v[0]-f.anchorPx[0])/2,my=p[1]+(v[1]-f.anchorPx[1])/2;mark(ctx,mx,my,'#bd6629')}}}
+ }
+ $('phase').textContent=names[s.pose]+(!yes&&['receive','carry','seated'].includes($('mode').value)?' · Chưa xác nhận':'');$('time').textContent=time.toFixed(1)+' / 14.8s';$('scrub').value=time;$('cell').textContent=pick.join(', ');$('sprite').textContent=id.replace('world.npc.','');stage.dataset.sprite=id;stage.dataset.pose=s.pose;
+}
+function stop(){playing=false;cancelAnimationFrame(raf);last=0;$('play').disabled=false;$('pause').disabled=true;draw()}
+function tick(ts){if(!playing)return;let dt=last?Math.min(.1,(ts-last)/1000):0;last=ts;time+=dt;if(time>=14.8){time=14.8;stop();return}draw();raf=requestAnimationFrame(tick)}
+function play(){if(!ready)return;if(time>=14.8)time=0;playing=true;last=0;$('play').disabled=true;$('pause').disabled=false;raf=requestAnimationFrame(tick)}
+function reset(){stop();time=0;draw()}
+function gallery(container,items,anchors=false){let wrap=$(container);for(let [id,label,sub] of items){const frame=M.frames[id],el=document.createElement('div');el.className='frame';let c=document.createElement('canvas');c.width=180;c.height=180;let cc=c.getContext('2d'),sc=Math.min(150/frame.size[0],150/frame.size[1]);drawFrame(cc,id,90,83,[frame.size[0]/2,frame.size[1]/2],sc);if(anchors){let a=frame.anchorPx;mark(cc,90+(a[0]-frame.size[0]/2)*sc,83+(a[1]-frame.size[1]/2)*sc)}let l=document.createElement('span');l.className='label';l.textContent=label;let d=document.createElement('span');d.className='sub';d.textContent=sub;el.append(c,l,d);wrap.append(el)}}
+const hudLabels={cash:'Tiền',build:'Xây dựng',shop:'Mua sắm',inventory:'Kho',menu:'Menu',report:'Báo cáo',coffee:'Cà phê',milk:'Sữa',coffee_black:'CF đen',coffee_milk:'CF sữa'};
+async function init(){try{await Promise.all(Object.entries(SRC).map(([key,url])=>new Promise((resolve,reject)=>{let i=new Image();i.onload=()=>{images[key]=i;resolve()};i.onerror=()=>reject(key);i.src=url})));$('reduce').checked=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ gallery('walkgallery',M.motion.walkDR.map((id,i)=>[id,'Frame '+(i+1),'6 FPS preview']),true);
+ gallery('posegallery',[...C.dirs.map((d,i)=>['world.npc.idle.'+d,d.toUpperCase(),'Idle']),...['receive','carry','seated'].map(id=>['world.npc.action.'+id,names[id],'Pose thử'])],true);
+ gallery('cartgallery',['a','b','c','d'].map(d=>['candidate.cart.'+d,'Góc '+d.toUpperCase(),'Chưa nghiệm thu']),true);
+ for(let [key,label] of Object.entries(hudLabels)){let b=document.createElement('button');b.className='tool';b.setAttribute('aria-pressed','false');let c=document.createElement('canvas');c.width=c.height=88;let f=M.frames['hud.'+key],sc=Math.min(78/f.size[0],78/f.size[1]);drawFrame(c.getContext('2d'),f.id,44,44,f.anchorPx,sc);let t=document.createElement('span');t.textContent=label;b.append(c,t);b.onclick=()=>{for(const e of $('hud').children)e.setAttribute('aria-pressed','false');b.setAttribute('aria-pressed','true')};$('hud').append(b)}
+ ready=true;window.__ready=true;draw()}catch(e){$('error').style.display='block';$('error').textContent='Không nạp được ảnh: '+String(e);$('phase').textContent='Lỗi nạp ảnh'}}
+ $('disableHud').onchange=()=>{for(const b of $('hud').children)b.disabled=$('disableHud').checked};
+ $('play').onclick=play;$('pause').onclick=stop;$('reset').onclick=reset;
+ $('scrub').oninput=e=>{let v=+e.target.value;stop();time=v;draw()};
+ for(const k of ['mode','dir','confirmed','reduce'])$(k).onchange=reset;for(const k of ['grid','anchors'])$(k).onchange=draw;
+ $('zoom').onclick=()=>{let z=$('viewport').classList.toggle('zoom');$('zoom').setAttribute('aria-pressed',z);$('zoom').textContent=z?'Thu vừa màn hình':'Phóng to cảnh'};
+ stage.addEventListener('click',e=>{let r=stage.getBoundingClientRect(),p=C.pick((e.clientX-r.left)*C.W/r.width,(e.clientY-r.top)*C.H/r.height);if(p){pick=p;draw()}});
+ stage.addEventListener('keydown',e=>{let d={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];if(d){e.preventDefault();pick=pick.map((v,i)=>Math.max(0,Math.min(7,v+d[i])));draw()}});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});window.__probe={state,draw,seek:t=>{stop();time=t;draw()}};init();
+</script></body></html>

@@ -1,0 +1,6 @@
+# v0.29.1 — NPC shadow review (17/12/2026)
+Owner requested more realistic NPC shadows. Presentation-only change in frontend/src/legacy/worldRenderer.js: replace two broad ovals with a soft tapered ground cast to lower right, a diffuse root and two compact shoe contact gradients. Direction remains fixed in world space. Same renderer for desktop/mobile and original/candidate NPC. No new animation, sprite edits, economy, save, gateway, dependencies or backend changes. Object shadows unchanged.
+
+QA rerun: 42/42 Node module tests; TypeScript noEmit and Vite build pass in temporary copy using existing locked dependencies. Standalone generated (9,301,120 bytes). Existing large bundle warning remains. Browser visual and physical device review pending; previous v0.29 viewport evidence does not validate this change. Extra gradients increase NPC draw calls; physical performance not measured.
+
+Candidate: demo/react_v0291/CA_PHE_NHO_SHADOW_REVIEW_v0.29.1.html. Existing v0.29 playable/dist retained. Source rollback and original manifest retained in qa/frontend_shadow_v0291/. Status: In Review, not approved or release. Next: Owner visual review on light paths and grass while walking, desktop/mobile, then only scoped corrections.

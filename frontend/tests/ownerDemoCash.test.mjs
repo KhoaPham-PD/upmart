@@ -1,0 +1,20 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {applyOwnerDemoCash} from '../src/game/ownerDemoCash.js';
+import {createHarvestGateway,HARVEST_KEY} from '../src/game/harvestGateway.js';
+test('owner dev wallet sets spendable exactly once, preserves pending proceeds and progress',async()=>{
+ const map=new Map(),storage={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)};
+ const {gateway,demo}=createHarvestGateway({storage,clock:()=>0});
+ const initial=(await gateway.read()).state;
+ await gateway.execute({type:'buy',coffee:10,milk:10,requestId:'owner-test-buy',expectedVersion:initial.version});await demo.advance(1);
+ const before=JSON.parse(storage.getItem(HARVEST_KEY));
+ assert(applyOwnerDemoCash(storage));
+ const after=JSON.parse(storage.getItem(HARVEST_KEY));
+ assert.equal(after.state.cash-after.uncollected,500000);
+ assert.equal(after.uncollected,before.uncollected);
+ assert.deepEqual({...after.state,cash:before.state.cash,version:before.state.version},before.state);
+ assert.deepEqual(after.receipts,before.receipts);
+ const reloaded=createHarvestGateway({storage,clock:()=>0});assert.equal((await reloaded.gateway.read()).state.cash,500000);
+ const raw=storage.getItem(HARVEST_KEY);assert.equal(applyOwnerDemoCash(storage),false);assert.equal(storage.getItem(HARVEST_KEY),raw);
+ assert.equal(applyOwnerDemoCash(undefined),false);
+});

@@ -1,0 +1,29 @@
+{
+  "scope": "Simulated browser DOM/scheduler for diagnostic harness, not measured on a real device",
+  "checks": [
+    {
+      "name": "All scripts parse and QA save slot isolated",
+      "status": "PASS"
+    },
+    {
+      "name": "12 manual cases default to not tested; no automatic pass",
+      "status": "PASS"
+    },
+    {
+      "name": "Geometry captures simulated viewport, actual report only on user action",
+      "status": "PASS"
+    },
+    {
+      "name": "15 second run calculates callback cadence and p95 from synthetic samples",
+      "status": "PASS"
+    },
+    {
+      "name": "Hidden tab and viewport changes mark measurement interrupted",
+      "status": "PASS"
+    },
+    {
+      "name": "Manual results and notes serialize, JSON download built locally",
+      "status": "PASS"
+    }
+  ]
+}

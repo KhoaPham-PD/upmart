@@ -1,0 +1,41 @@
+Browser launched
+Viewport 1440
+Loaded 1440
+Automatic sale 1440
+{"width":1440,"height":900,"starter":100,"automaticSale":true,"products":["black","milk"],"seller":["preparing","idle","greet","accept","handoff","thanks"],"maxSeated":2,"maxQueue":4,"harvestOnce":true,"reloadNoReplay":true,"errors":[]}
+Viewport 1280
+Loaded 1280
+Automatic sale 1280
+{"width":1280,"height":720,"starter":100,"automaticSale":true,"products":["black","milk"],"seller":["preparing","handoff","thanks","idle","greet","accept"],"maxSeated":2,"maxQueue":4,"harvestOnce":true,"reloadNoReplay":true,"errors":[]}
+Viewport 390
+Loaded 390
+Automatic sale 390
+{"width":390,"height":844,"starter":100,"automaticSale":true,"products":["black","milk"],"seller":["handoff","thanks","idle","greet","accept","preparing"],"maxSeated":2,"maxQueue":4,"harvestOnce":true,"reloadNoReplay":true,"errors":[]}
+Viewport 430
+Loaded 430
+Automatic sale 430
+{"width":430,"height":932,"starter":100,"automaticSale":true,"products":["black","milk"],"seller":["handoff","thanks","idle","greet","accept","preparing"],"maxSeated":2,"maxQueue":4,"harvestOnce":true,"reloadNoReplay":true,"errors":[]}
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   'Failed to load resource: the server responded with a status of 404 (Not Found)',
++   'Failed to load resource: the server responded with a status of 404 (Not Found)',
++   'Failed to load resource: the server responded with a status of 404 (Not Found)',
++   'Failed to load resource: the server responded with a status of 404 (Not Found)',
++   'Failed to load resource: the server responded with a status of 404 (Not Found)',
++   'Failed to load resource: the server responded with a status of 404 (Not Found)',
++   'Failed to load resource: the server responded with a status of 404 (Not Found)',
++   'Failed to load resource: the server responded with a status of 404 (Not Found)',
++   'Failed to load resource: the server responded with a status of 404 (Not Found)'
++ ]
+- []
+
+    at /Users/macbook/Desktop/GAME_STUDIO_CHECKPOINT_v0.29_REVIEW/qa/frontend_v030/browser-check.cjs:33:9 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

@@ -1,0 +1,18 @@
+{
+  "status": "template-only",
+  "assetId": null,
+  "catalogSku": null,
+  "environmentOnly": false,
+  "file": null,
+  "sourceVersion": null,
+  "sourceAndRights": null,
+  "dimensionsPx": null,
+  "footprintCells": null,
+  "rotationDegrees": null,
+  "groundAnchorPx": null,
+  "trimOffsetPx": null,
+  "layer": null,
+  "depthAnchorCells": null,
+  "animation": null,
+  "reviewStatus": "not-produced"
+}

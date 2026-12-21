@@ -1,0 +1,38 @@
+{
+  "checks": [
+    {
+      "check": "Proxy RGBA image decodes at 2048x2048",
+      "status": "PASS"
+    },
+    {
+      "check": "25 proxy AtlasTexture regions",
+      "status": "PASS"
+    },
+    {
+      "check": "Four directional 4-frame clips at preview 6 FPS",
+      "status": "PASS"
+    },
+    {
+      "check": "AnimatedSprite2D 16 frame resources with per-frame offsets",
+      "status": "PASS"
+    },
+    {
+      "check": "Four real rotation textures with ground anchors",
+      "status": "PASS"
+    },
+    {
+      "check": "Independent cup region",
+      "status": "PASS"
+    },
+    {
+      "check": "Approved furniture display scales",
+      "status": "PASS"
+    },
+    {
+      "check": "29 prior active regions remain separate",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Headless resource and node creation only, not framebuffer, Web or device QA",
+  "version": "4.8-stable (official)"
+}

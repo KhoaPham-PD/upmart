@@ -1,0 +1,9 @@
+# Frontend v0.29 — retailer scale & audio
+## Scope
+- Shopkeeper anchor width 21% (was 28%). Position x=41%, counter baseline y=62.3%, unchanged. Same art, not regenerated. Current V029 art excludes pay/count and waved thanks; original v0.28 assets remain historical.
+- Smile 0ms -> handoff 550ms -> thanks 1450ms -> idle 3500ms. Thanks overlays "Cảm ơn quý khách!", nod from idle. Transaction animation driven exclusively by successful session buyItem receipt (retry as before), never cancel. Purchase amount and inventory unchanged.
+- frontend/src/game/audioEngine.js: lazy browser AudioContext, embedded MP3 decoded in-memory, cached buffers, independent master volume, one scene ambient loop, short event sounds, cancel queued sounds on mute/hidden, stop voice when leaving store. No runtime network calls or dependency changes. Installed local Vietnamese voice preferred; synthesized offline fallback is not a recorded natural voice. Native voice quality and available voices depend on device. Visual text persists even where audio is unavailable. No music track added yet.
+- frontend/src/art/audioV029.json embedded audio; assets/audio_v029/ MP3, source speech WAV, procedural generator and manifest. eSpeak NG used offline at generation only; package not shipped in runtime. Native and offline audio tested by fake engine/Chromium playback start event; actual sound loudness and voice naturalness pending Owner real device.
+- SoundButton shared switch, default enabled after first gesture, persisted using cafe-audio-enabled-v1 (NOT game save key). Master effect on both scenes. 44px tap target.
+## Non-goals
+No alteration to base game D/E/U/V, 37 ART_LOCK, NPC/walk, map v0.28, item costs/catalog, ownership, game gateway, persistent commercial state schema. No BE/DB/Auth/hosting/monetization. Approval only with Owner.

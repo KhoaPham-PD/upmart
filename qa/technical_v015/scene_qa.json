@@ -1,0 +1,70 @@
+{
+  "scope": "Node pure-function math and animation sample tests; not browser/renderer/device",
+  "checks": [
+    {
+      "check": "64 cell centers roundtrip",
+      "status": "PASS"
+    },
+    {
+      "check": "Outside plots rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "All path edges are four-neighbor",
+      "status": "PASS"
+    },
+    {
+      "check": "Path avoids cart and second stool",
+      "status": "PASS"
+    },
+    {
+      "check": "Seat is terminal waypoint only",
+      "status": "PASS"
+    },
+    {
+      "check": "5924 sampled states resolve active world frames",
+      "status": "PASS",
+      "detail": 11
+    },
+    {
+      "check": "5924 sampled positions stay inside grid",
+      "status": "PASS"
+    },
+    {
+      "check": "No receive/carry/seated for unconfirmed",
+      "status": "PASS"
+    },
+    {
+      "check": "Direct unconfirmed request guarded",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed phases correct",
+      "status": "PASS"
+    },
+    {
+      "check": "Reduced motion fixed pose between milestones",
+      "status": "PASS"
+    },
+    {
+      "check": "Only DR walk cycles, others fallback",
+      "status": "PASS"
+    },
+    {
+      "check": "Seat registration marks mathematically align",
+      "status": "PASS",
+      "detail": [
+        0,
+        0
+      ]
+    },
+    {
+      "check": "Stable depth tie and stool before seated actor",
+      "status": "PASS"
+    },
+    {
+      "check": "Only approved cart A in scene",
+      "status": "PASS"
+    }
+  ]
+}

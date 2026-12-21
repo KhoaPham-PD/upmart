@@ -1,0 +1,66 @@
+
+> ca-phe-nho-frontend@0.30.1 test
+> node --test tests/*.test.mjs
+
+✔ audio preference is independent and safe in denied storage (3.1127ms)
+✔ no autoplay, single loop per scene, mute and hidden tab stop audio, resume on visible (28.179819ms)
+✔ offline thanks voice only inside store, cancel on exit (7.503329ms)
+✔ installed local Vietnamese voice preferred, fallback on speech error (2.513673ms)
+✔ disabled audio and canceled pending voice cannot create a late playback (4.562828ms)
+✔ confirmed product receipts sum exactly to core report, including pending prices (174.746184ms)
+✔ milk outage sells black, coffee outage stops, restock resumes without fake receipts or overflow (37.482403ms)
+✔ FIFO uses each paid product once; no product or order before receipt; seller and queue are synchronized (269.145675ms)
+✔ multiple reserved starter/new stools have exclusive occupants; unsupported poses take away (170.027888ms)
+✔ moving/stashing occupied chair cancels reservation and sends paid patron out without replay (101.554505ms)
+✔ unavailable queue always clears and no walking path crosses occupied cells (132.563511ms)
+✔ visual serving and seating never debit stock, revenue or collection twice across reload (41.616277ms)
+✔ public sellers prepare and handoff in sync without touching player data (37.396879ms)
+✔ expanded scene population and public stalls remain distinct and outside private plot (361.685956ms)
+✔ service cycle orders, waits, receives, carries and returns; public activity cannot mutate economy (345.908811ms)
+✔ exploration camera has bounded panning and preserves the exact grid inverse (1.088614ms)
+✔ starter parity, snapshot clone and separate demo key (5.881411ms)
+✔ buy, demand, 1h and 24h match approved core (90.986192ms)
+✔ local reload retains state, clock and paid receipt (9.453066ms)
+✔ changed request ID payload is rejected and no second debit (0.92144ms)
+✔ stale/insufficient cash rejected without economy mutation (1.14763ms)
+✔ price pending applies at next hour; exact reference parity (1.318784ms)
+✔ placement quote is pure and confirmation enforces existing rules (1.517251ms)
+✔ storage blocked visibly marks memory only (0.685168ms)
+✔ demo time controls are separate from gateway and reset only current slot (1.313138ms)
+✔ session receives confirmed response, no optimistic debit, locks concurrent request (2.039507ms)
+✔ unknown command result retries identical ID without double debit (12.461737ms)
+✔ future gateway substitution has no demo actions and never uses local storage (1.068568ms)
+✔ old response cannot overwrite newer confirmed version (19.631654ms)
+✔ online pending journal is persisted before send, restored on reload and retried with same command (0.991926ms)
+✔ online gateway cannot send without a durable journal or on journal-write failure (6.149385ms)
+✔ sales only accumulate uncollected, collect transfers exactly, duplicate/stale cannot credit again (153.348471ms)
+✔ uncollected cannot fund a purchase or recovery, persists across reload; no double debit (154.458569ms)
+✔ legacy save migrates once, previously credited money remains collected, old save untouched (3.947209ms)
+✔ hour and offline catch-up conserve approved core totals, harvesting never increments revenue (77.079288ms)
+✔ picking selects only owned placed items, supports sprite body and flooring behind furniture (3.173715ms)
+✔ drag preserves grab offset; illegal preview cannot mutate economy/layout and valid move is free (103.978532ms)
+✔ illustrations correspond to public products; unconfirmed private queue never invents an order (0.550028ms)
+✔ owner dev wallet sets spendable exactly once, preserves pending proceeds and progress (61.053869ms)
+✔ renderer mounts, draws, uses one RAF and cleans up on hide/dispose (92.382115ms)
+✔ quantity purchase atomic, ownership limit and exact spendable debit; placement is free thereafter (77.088225ms)
+✔ quantity purchase rejects invalid, locked, unaffordable and no partial batch (41.470248ms)
+✔ busy cafe has staggered queue, one counter, continuous visitors, only confirmed tokens can create receive and carry (557.645105ms)
+✔ no stock creates pass-through visits without false sale; valid exit route avoids placed objects (36.08868ms)
+✔ terrain strictly preserves the 64 private tiles, public pads separate (250.553242ms)
+✔ screen corners backed by tile terrain at all camera extremes (17.719976ms)
+✔ confirmed receipt sequence stages and end (1.628375ms)
+✔ full screen camera preserves projection and accurate input at 4 desktop/mobile viewport sizes, panels and grid cells (32.417603ms)
+✔ normal world crowd matches 19 desktop / 15 mobile, unique ids, 5 keepers and 1 original customer supplied separately (161.803754ms)
+✔ crowd roots remain inside normal viewport with safe horizontal margin over 120s (127.155594ms)
+✔ ambient routes do not enter plot, walk poses move only along continuous segments (35.880926ms)
+✔ visual crowd isolated from approved domain and gateway; no money, inventory, plot mutation (69.576262ms)
+✔ visual confirmed sale only when new single-hour confirmed state has sales; no replay on stale, same, initial, reset or catch-up (0.417682ms)
+✔ stalls on public land; no ambient root enters a stall or decorative prop footprint (6.634261ms)
+ℹ tests 54
+ℹ suites 0
+ℹ pass 54
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3054.295394

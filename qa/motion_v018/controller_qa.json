@@ -1,0 +1,57 @@
+{
+  "scope": "Motion math and actual sprite metadata, not physical device QA",
+  "checks": [
+    {
+      "name": "16 sampled root moves per tile / 8 frame cycle, four unique headings",
+      "status": "PASS"
+    },
+    {
+      "name": "Carry uses walking frames at every moving sample, not hold pose translation",
+      "status": "PASS"
+    },
+    {
+      "name": "Grid corner has stationary turn interval and correct next heading",
+      "status": "PASS"
+    },
+    {
+      "name": "Distance, not wall clock, chooses the same pose for same travel sample",
+      "status": "PASS"
+    },
+    {
+      "name": "Stance pixels measured directly from atlas metadata, corrected root fixed through each stance",
+      "status": "PASS"
+    },
+    {
+      "name": "Sale while walking queues visual receive and does not teleport",
+      "status": "PASS"
+    },
+    {
+      "name": "No actual confirmed sale means no receive/carry/seat animation",
+      "status": "PASS"
+    },
+    {
+      "name": "One sale leads through receive, walking with cup, mount, seated, stand, exit",
+      "status": "PASS"
+    },
+    {
+      "name": "Motion controller cannot affect cash, inventory or any economic state",
+      "status": "PASS"
+    },
+    {
+      "name": "After large frame stall, visual state advances at most .25 seconds",
+      "status": "PASS"
+    },
+    {
+      "name": "Path rejects diagonal and handles one-cell idle, all art IDs present",
+      "status": "PASS"
+    },
+    {
+      "name": "Bench has hold state, no direct seat pose or crossing occupied bench",
+      "status": "PASS"
+    },
+    {
+      "name": "Prototype core exactly unchanged from v0.17",
+      "status": "PASS"
+    }
+  ]
+}

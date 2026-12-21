@@ -1,0 +1,82 @@
+{
+  "scope": "P0 single-plot actual loopback HTTP and SQLite, synthetic data; no browser, real accounts or production",
+  "passed": 13,
+  "total": 13,
+  "results": [
+    {
+      "id": "P01",
+      "name": "Concurrent starter reads: 24 requests, one starter grant",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "30 independent requests at identical version: one winner",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "30 simultaneous retries using identical request ID: one debit",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Same request ID with different payload rejected even after DB reopen",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Two devices: old version cannot debit after successful restock",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Invalid requests cannot mutate cash/inventory/layout",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Server hour, not client clock, determines sales and price application",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "90 days offline: batched server settlement equals incremental core; empty stock no money",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Fault after state + ledger, before receipt commit: transaction rolls back",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Fault during settlement transaction: no partial hour, recovery when fault removed",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "SQLite online backup and isolated restore preserve ledger and receipt",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "HTTP API is loopback lab; wrong route and wrong MIME do not affect state",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "500 reads + 20 confirmed mutations: smoke workload, not capacity benchmark",
+      "status": "PASS"
+    }
+  ],
+  "measurements": {
+    "singlePlotLoopback": {
+      "measuredReads": 500,
+      "confirmedMutations": 20,
+      "elapsedMs": 288.6,
+      "readP50Ms": 7.87,
+      "readP95Ms": 17.77,
+      "note": "One process, single plot, concurrency batch 25; includes HTTP overhead; not production capacity or device FPS."
+    }
+  }
+}

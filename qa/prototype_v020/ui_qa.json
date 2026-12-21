@@ -1,0 +1,69 @@
+{
+  "scope": "Actual bundled HTML scripts executed in DOM Canvas mock. No browser pixels, touch, layout, accessibility or performance.",
+  "checks": [
+    {
+      "name": "Standalone mode runs at HTTPS without backend, embedded assets load",
+      "status": "PASS"
+    },
+    {
+      "name": "Draw approved scene assets",
+      "status": "PASS"
+    },
+    {
+      "name": "Five tool buttons open expected panels",
+      "status": "PASS"
+    },
+    {
+      "name": "Inventory draft and cancel do not debit",
+      "status": "PASS"
+    },
+    {
+      "name": "Confirmed inventory updates HUD and local persistence",
+      "status": "PASS"
+    },
+    {
+      "name": "Advance simulated hour settles actual sales and stock",
+      "status": "PASS"
+    },
+    {
+      "name": "Menu change updates pending and activates after next hour",
+      "status": "PASS"
+    },
+    {
+      "name": "Report shows actual revenue, COGS and reconciled balance",
+      "status": "PASS"
+    },
+    {
+      "name": "Purchase ghost via shop, reject overlap, cancel without debit",
+      "status": "PASS"
+    },
+    {
+      "name": "Place valid stool, confirms debit and ownership increase",
+      "status": "PASS"
+    },
+    {
+      "name": "Inventory draft survives tab/panel changes and test-hour refresh",
+      "status": "PASS"
+    },
+    {
+      "name": "Original NPC artwork is actually drawn, proxy atlas excluded",
+      "status": "PASS"
+    },
+    {
+      "name": "Every controller direction and action maps to original sprite",
+      "status": "PASS"
+    },
+    {
+      "name": "Seated original source has preserved hip and stool anchor metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual bundled draw executes independent arm and leg transforms",
+      "status": "PASS"
+    },
+    {
+      "name": "Reset explicitly confirmed, starter restored",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "scope": "Actual Blender PNGs, computed ankle/sole contact coordinates and atlas pixels; not real device/visual QA",
+  "checks": [
+    {
+      "name": "80 unique source frames",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Stance drift below 0.00002 tile across walk and carry all directions",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "name": "Planted soles at ground within 0.00002 tile",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "name": "All renders RGBA with no silhouette clip, 256 origin retained",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Packed rectangles valid and all source crops exact",
+      "status": "PASS",
+      "detail": [
+        2048,
+        1024
+      ]
+    },
+    {
+      "name": "4 px atlas guards do not overlap",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Four distinct directions \u00d7 eight walk and eight carry plus 16 action poses",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Every render unique",
+      "status": "PASS",
+      "detail": null
+    }
+  ]
+}

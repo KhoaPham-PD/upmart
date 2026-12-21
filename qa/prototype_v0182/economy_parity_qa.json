@@ -1,0 +1,6 @@
+{
+  "scope": "Independent Python vs JS settlement kernel, all 42 price combinations x two hour parities + eight 90-day fixtures. Synthetic stock fixture. Old v0.3 simulation policy and absolute parity/epsilon differences are not compared as identical strategies.",
+  "cases": 92,
+  "passed": 92,
+  "failures": []
+}

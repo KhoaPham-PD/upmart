@@ -1,0 +1,6 @@
+{
+  "scope": "Real browser engine, desktop and mobile emulation, not physical device; no visual contact/performance certification",
+  "status": "BLOCKED",
+  "reason": "Chromium executable not present; no browser test run.",
+  "cases": []
+}

@@ -1,0 +1,51 @@
+{
+  "checks": [
+    {
+      "check": "Image decode world",
+      "detail": null,
+      "status": "PASS"
+    },
+    {
+      "check": "Image decode hud",
+      "detail": null,
+      "status": "PASS"
+    },
+    {
+      "check": "Image decode ground",
+      "detail": null,
+      "status": "PASS"
+    },
+    {
+      "check": "Three ImageTexture objects created",
+      "detail": null,
+      "status": "PASS"
+    },
+    {
+      "check": "29 active AtlasTexture regions validate",
+      "detail": 29,
+      "status": "PASS"
+    },
+    {
+      "check": "Scene assembles ground, cart, two stools, four props",
+      "detail": 8,
+      "status": "PASS"
+    },
+    {
+      "check": "Walk sequence swaps 4 actual textures and anchors",
+      "detail": null,
+      "status": "PASS"
+    },
+    {
+      "check": "Godot projection roundtrip 64 centers",
+      "detail": null,
+      "status": "PASS"
+    },
+    {
+      "check": "Candidate cart excluded",
+      "detail": null,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Godot headless resource creation & SceneTree nodes; dummy rendering, NOT framebuffer, device FPS, Web export or engine approval",
+  "version": "4.8-stable (official)"
+}

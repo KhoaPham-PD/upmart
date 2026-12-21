@@ -1,0 +1,13 @@
+checkins_per_day,day,coin,stock,sales,revenue,gross_profit,upgrade_spend,upgrades
+1,1,250,0,50,250,150,0,
+1,7,921,0,597,2985,1791,970,machine;kiosk;shop
+1,30,9201,0,3357,16785,10071,970,machine;kiosk;shop
+1,90,30801,0,10557,52785,31671,970,machine;kiosk;shop
+2,1,325,0,115,575,345,120,machine
+2,7,1866,48,944,4720,2832,970,machine;kiosk;shop
+2,30,11802,48,4256,21280,12768,970,machine;kiosk;shop
+2,90,37722,48,12896,64480,38688,970,machine;kiosk;shop
+4,1,244,84,144,720,432,120,machine
+4,7,1986,84,1008,5040,3024,970,machine;kiosk;shop
+4,30,11922,84,4320,21600,12960,970,machine;kiosk;shop
+4,90,37842,84,12960,64800,38880,970,machine;kiosk;shop

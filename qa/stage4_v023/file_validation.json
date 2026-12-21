@@ -1,0 +1,11 @@
+{
+  "file_validation": "PASS",
+  "sprites_png_rgba_sha": 23,
+  "build_sku_coverage": "14/14",
+  "embedded_gallery_images": 23,
+  "preview_exact_byte_match": true,
+  "runtime_changes": false,
+  "full_qa_security": "DEFERRED",
+  "visual_owner_approval": "PENDING",
+  "browser_visual_actual": "NOT_RUN"
+}

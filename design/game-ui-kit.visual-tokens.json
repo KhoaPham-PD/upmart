@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "version": "0.9.0-review",
+    "status": "proposed_visual_extension",
+    "base": "design-tokens.json",
+    "note": "Keeps base semantic color, spacing, typography, hit target. Original 3D art is review only."
+  },
+  "surface": {
+    "creamRimPx": 1,
+    "controlDepthPx": 2,
+    "controlShadow": "0 2px 0 rgba(52,60,53,0.22), 0 4px 8px rgba(52,60,53,0.12)",
+    "raisedHighlight": "inset 0 1px 0 rgba(255,255,255,0.28)",
+    "pressTranslateYPx": 1,
+    "primaryBaseColorToken": "color.primary",
+    "disabledColorToken": "color.disabledBg",
+    "focusColorToken": "color.focus"
+  },
+  "icon": {
+    "family": "original_stylized_3d_cartoon",
+    "sourceTrialPx": 128,
+    "reviewAtPx": [
+      24,
+      32,
+      48,
+      64
+    ],
+    "lightDirection": "upper-left",
+    "controlGlyphs": "simplified rounded",
+    "textBakedIn": false
+  },
+  "npc": {
+    "mode": "simple_visual_only",
+    "reuseBase": true,
+    "expressionVariants": [
+      "neutral",
+      "happy"
+    ],
+    "clipFamilies": [
+      "idle",
+      "walk",
+      "order",
+      "serving",
+      "receive",
+      "carry",
+      "sit",
+      "drink"
+    ],
+    "complexFacialAnimation": false,
+    "animationOffline": false,
+    "frameRate": null,
+    "runtimeFormat": null
+  },
+  "currencyDisplay": {
+    "status": "proposed_owner_direction_review",
+    "soft": {
+      "legacyReference": "Coin",
+      "labelVi": "Tiền",
+      "labelEn": "Cash",
+      "iconConcept": "fictional_green_paper_banknotes",
+      "iconDisabled": "grayscale_banknotes",
+      "mvp": true,
+      "compactFormat": "icon + localized integer",
+      "textFormat": "localized integer + tiền"
+    },
+    "premium": {
+      "legacyReference": "Gem",
+      "labelVi": "Vàng",
+      "labelEn": "Gold",
+      "iconConcept": "stylized_gold_bullion",
+      "mvp": false,
+      "showInHud": false
+    },
+    "noValueConversion": true,
+    "reference": "references/GAME_UI_KIT_CASH_CONCEPT.png"
+  }
+}

@@ -1,0 +1,2 @@
+# QA v0.27
+QA v0.27: 34/34 module tests; 4/4 Chromium emulated viewport full-screen store, quantity selection/cancel/purchase, free placement, queue/order/receive, harvest, save reload; default auto demo browser smoke confirmed revenue 58 after 25s and receiving NPC, 37/37 original ART_LOCK hashes. Production build passes (inline HTML 8.6MB bundle warning). Chưa physical device/Owner release review.

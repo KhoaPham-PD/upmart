@@ -1,0 +1,36 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ca-phe-nho-frontend@0.25.0 test
+> node --test tests/*.test.mjs
+
+✔ starter parity, snapshot clone and separate demo key (3.157191ms)
+✔ buy, demand, 1h and 24h match approved core (13.153106ms)
+✔ local reload retains state, clock and paid receipt (4.807266ms)
+✔ changed request ID payload is rejected and no second debit (0.61821ms)
+✔ stale/insufficient cash rejected without economy mutation (0.631811ms)
+✔ price pending applies at next hour; exact reference parity (0.463768ms)
+✔ placement quote is pure and confirmation enforces existing rules (0.779473ms)
+✔ storage blocked visibly marks memory only (0.431279ms)
+✔ demo time controls are separate from gateway and reset only current slot (0.911572ms)
+✔ session receives confirmed response, no optimistic debit, locks concurrent request (1.160516ms)
+✔ unknown command result retries identical ID without double debit (0.674776ms)
+✔ future gateway substitution has no demo actions and never uses local storage (0.621285ms)
+✔ old response cannot overwrite newer confirmed version (0.375425ms)
+✔ online pending journal is persisted before send, restored on reload and retried with same command (0.784501ms)
+✔ online gateway cannot send without a durable journal or on journal-write failure (1.343993ms)
+✔ renderer mounts, draws, uses one RAF and cleans up on hide/dispose (15.057132ms)
+✔ full screen camera preserves projection and accurate input at 4 desktop/mobile viewport sizes, panels and grid cells (9.219816ms)
+✔ normal world crowd matches 19 desktop / 15 mobile, unique ids, 5 keepers and 1 original customer supplied separately (15.626388ms)
+✔ crowd roots remain inside normal viewport with safe horizontal margin over 120s (22.722769ms)
+✔ ambient routes do not enter plot, walk poses move only along continuous segments (6.761386ms)
+✔ visual crowd isolated from approved domain and gateway; no money, inventory, plot mutation (25.425171ms)
+✔ visual confirmed sale only when new single-hour confirmed state has sales; no replay on stale, same, initial, reset or catch-up (0.285891ms)
+✔ stalls on public land; no ambient root enters a stall or decorative prop footprint (2.633203ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 256.904113

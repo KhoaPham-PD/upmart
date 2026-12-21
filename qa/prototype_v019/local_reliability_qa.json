@@ -1,0 +1,65 @@
+{
+  "scope": "Real loopback HTTP, SQLite, bundled UI scripts in DOM/canvas mock, transport failures injected; no physical browser/device.",
+  "checks": [
+    {
+      "name": "Unlisted or inherited SKU cannot mutate wallet or layout",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed envelopes and non-JSON MIME rejected before transaction",
+      "status": "PASS"
+    },
+    {
+      "name": "Local backend ignores extra client wallet/time fields",
+      "status": "PASS"
+    },
+    {
+      "name": "Server returns durable exact replay after losing first response and restart",
+      "status": "PASS"
+    },
+    {
+      "name": "Server mode reads real state and hides demo time controls",
+      "status": "PASS"
+    },
+    {
+      "name": "Form confirmation submits real transaction and updates ledger",
+      "status": "PASS"
+    },
+    {
+      "name": "Commit then response loss — pending persisted, next purchase blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload after ambiguous result exposes retry; same ID does not debit again",
+      "status": "PASS"
+    },
+    {
+      "name": "HTTP 500 after commit treated as unknown; replay no duplicate",
+      "status": "PASS"
+    },
+    {
+      "name": "Confirmed stale version clears pending and refreshes latest balance",
+      "status": "PASS"
+    },
+    {
+      "name": "Older in-flight GET cannot overwrite mutation result",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline refresh blocks new mutation; reconnect re-enables without stale data",
+      "status": "PASS"
+    },
+    {
+      "name": "Unavailable session storage prevents unsafe new POST",
+      "status": "PASS"
+    },
+    {
+      "name": "Legitimate retry after failed transport before server commit executes once",
+      "status": "PASS"
+    },
+    {
+      "name": "Final wallet/stock/ledger reconcile after all failures",
+      "status": "PASS"
+    }
+  ]
+}
