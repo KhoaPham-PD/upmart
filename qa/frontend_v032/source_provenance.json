@@ -1,0 +1,20 @@
+{
+  "repository": "KhoaPham-PD/upmart",
+  "ref": "734ae74f18f699aac85f673ba882497006751f96",
+  "imports": [
+    {
+      "path": "design/UPMART_UI_KIT_V3.2_REVIEW.html",
+      "size_bytes": 4706345,
+      "git_blob_sha": "b47c84fc4f2b7129cc1c0c894ba689188e34a128",
+      "sha256": "9d4566b3ea9f700cfe90df9ef8d915e2bd2ffdbadd2671b5f2e2ac312f0e5c8c"
+    },
+    {
+      "path": "docs/design-system/UPMART_TASK007M1_UI_KIT_V3.2_CODEX.md",
+      "size_bytes": 46907,
+      "git_blob_sha": "34f0fbf16a9b93fa69ccde6a335c3a2210618cf7",
+      "sha256": "18d27ee439396a71d4518bc834489f2b2c71168907d59a2354875570816eed4b"
+    }
+  ],
+  "method": "GitHub connector read for brief; pinned public raw HTML download; no merge/pull/reset; source imports only",
+  "runtimeBaseline": "v0.31.2 local candidate; previous task changes retained"
+}

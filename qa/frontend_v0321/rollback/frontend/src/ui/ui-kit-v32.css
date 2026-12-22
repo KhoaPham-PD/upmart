@@ -1,0 +1,70 @@
+/* UI Kit V3.2 light palette, scoped to the live UI. No demo layout/state rules. */
+.ui-kit-v32{--cream:#fff7ed;--surface:#fffdf6;--ink:#542e20;--muted:#805442;--line:#e7be90;--green:#39764f;--sun-cream:linear-gradient(180deg,#fffef8,#fff5e6 35%,#ffe7cf 88%,#ffe2bf);--sun-green:linear-gradient(180deg,#b9f866,#94e342 20%,#7cd732 52%,#61c429 83%,#56b827);--sun-yellow:linear-gradient(180deg,#ffea87,#ffda46 19%,#ffc02d 58%,#ffac17 89%,#ff9910);--sun-red:linear-gradient(180deg,#ffb180,#ff8452 23%,#fa6435 61%,#e94722);--sun-blue:linear-gradient(#a7e9ff,#50c6ff 34%,#299af7);--shadow:inset 0 2px white,0 3px #e7b78b,0 4px #af7855,0 6px 10px #642e1735;color:var(--ink);font-family:"Trebuchet MS",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:600}
+.ui-kit-v32 button:where(:not(.indoor-product):not(.wallet-plus)){--base:#efc299;--edge:#bf865a;--rim:#c68e62;--paint:var(--sun-cream);background:var(--paint);border:1.4px solid var(--rim);box-shadow:inset 0 2px #fffffff0,inset 2px 0 1px #ffffff65,inset -2px 0 1px #fffbdd70,inset 0 -2px #a53f0712,0 3px var(--base),0 5px 0 -1px var(--edge),0 7px 7px -2px #833e182c;color:#582e1e;border-radius:14px;font-weight:800;text-shadow:0 1px #fff9de;transition:filter 150ms,transform 150ms cubic-bezier(.2,.85,.25,1.28),box-shadow 150ms}
+.ui-kit-v32 button.primary,.ui-kit-v32 .tool.selected{--base:#4fa928;--edge:#387f1e;--rim:#589626;--paint:var(--sun-green);color:#fff;text-shadow:0 1.5px #367216,1px 0 #438822,-1px 0 #438822,0 -1px #4c9120,0 2px 3px #34751080}
+.ui-kit-v32 button.danger{--base:#db4121;--edge:#a3381f;--rim:#c84826;--paint:var(--sun-red);color:#fff;text-shadow:0 1.5px #9e391b}
+.ui-kit-v32 .indoor-tabs button[aria-pressed=true]{--base:#ef900d;--edge:#b8641e;--rim:#dc8717;--paint:var(--sun-yellow);background:var(--paint);border-color:var(--rim);color:#603016}
+.ui-kit-v32 button:not(.wallet-plus):hover:not(:disabled){filter:saturate(1.08) brightness(1.045)}
+.ui-kit-v32 button:not(.wallet-plus):not(.map-marker):active:not(:disabled){transform:translateY(3px);box-shadow:inset 0 2px 3px #88450826,0 1px var(--edge);filter:saturate(1.1)}
+.ui-kit-v32 button:disabled{background:linear-gradient(#f5efe6,#e5dbd1 63%,#d6cabe);border-color:#c2a996;color:#776658;box-shadow:inset 0 2px #fff9,0 2px #bfa794;text-shadow:0 1px #fff9ef;opacity:.75}
+.ui-kit-v32 :is(button,input,select):focus-visible{outline:3px solid #468bc5;outline-offset:3px}
+.ui-kit-v32 :is(.brand,.group,.stat,.panel,.indoor-catalog,.customer-order){background:linear-gradient(#fffdf6,#ffedd6);border:1.5px solid #c28b5e;box-shadow:var(--shadow)}
+.ui-kit-v32 :is(.panel-head,.indoor-catalog-head){background:linear-gradient(110deg,#ff9825,#ffb729 45%,#ff8b23);border:1px solid #df7a1e;border-radius:14px;padding:10px;box-shadow:inset 0 2px #fff7c5}
+.ui-kit-v32 :is(.panel-head h2,.indoor-catalog-head h2){color:#fff;text-shadow:0 2px #b65a17,1px 0 #c1681a,-1px 0 #c1681a}
+.ui-kit-v32 .toolbar{background:#71371692;box-shadow:0 3px 8px #552e2130;padding:5px 5px 8px;border-radius:18px;gap:6px}
+.ui-kit-v32 .toolbar .tool{border-radius:12px}
+.ui-kit-v32 .indoor-product{background:linear-gradient(145deg,#fffef8,#fff3de 80%,#ffedcf);border-color:#ebb889;box-shadow:inset 0 2px white,0 2px #efc79d,0 4px 9px #a4591914}
+.ui-kit-v32 .indoor-product.selected{border:2px solid #70a62b;background:linear-gradient(#f5ffd9,#dbf8a6)}
+.ui-kit-v32 .notice,.ui-kit-v32 .status.warn{background:linear-gradient(#fff9da,#ffe298);border-color:#f2b53d;color:#854010}
+.ui-kit-v32 .error{background:linear-gradient(#fff2e4,#ffcdb8);border-color:#f48e64;color:#973311}
+.ui-kit-v32 .status:not(.warn),.ui-kit-v32 .store-feedback.ok{background:linear-gradient(#f5ffd9,#dbf8a6);color:#366015}
+.ui-kit-v32 .track{background:#ead2bc;border:1px solid #d4a882;box-shadow:inset 0 2px 2px #8a522843}.ui-kit-v32 .track span{background:var(--sun-green)}
+.ui-kit-v32 :is(.toast,.restock-guide,.stock-guide,.lab){background:linear-gradient(#fffdf6,#ffebcf);border-color:#dda97b;color:#4d311e}
+.ui-kit-v32 .map-marker{--base:#f5b13b!important;--edge:#aa6727!important;--rim:#e6a229!important;--paint:linear-gradient(#fffdf7,#ffeaa2)!important}
+.ui-kit-v32 .map-marker::after{background:#ffeaa2;border-color:#d68e32}.ui-kit-v32 .map-marker:active{transform:translate(-50%,-100%)}
+.ui-kit-v32 .cash-flight{animation-duration:630ms}
+.ui-kit-v32 .cash-flight-layer{--cash-duration:630ms}
+.ui-kit-v32 .top{container-type:inline-size;container-name:wallet-area;flex-wrap:nowrap}
+.ui-kit-v32 .brand{max-width:210px;flex-shrink:1;color:var(--ink)}
+.ui-kit-v32 .stock-shortcut{display:flex;align-items:center;gap:4px;font-size:12px;padding:5px 7px;min-height:44px}.ui-kit-v32 .stock-shortcut .icon-img{width:22px;height:22px}
+/* Dimensions track the kit's HUD container, not screen media queries. */
+.ui-kit-v32 .wallets{--bar:148px;--h:40px;--icon:51px;--plus:29px;--number:20px;--overhang:13px;--gap:16px;margin-left:auto;flex:none;display:flex;align-items:flex-end;gap:var(--gap);padding-block:8px 4px}
+.ui-kit-v32 .wallets .wallet{position:relative;display:flex;align-items:center;justify-content:center;isolation:isolate;width:calc(var(--bar) + var(--counter-extra,0px));min-width:0;min-height:0;height:var(--h);margin:0 0 0 var(--overhang);padding:0 calc(var(--plus) + 6px) 0 calc(var(--icon) - var(--overhang) + 1px);background:linear-gradient(180deg,#fffdf4,#fff8ed 26%,#fff1dd 83%,#ffebd7);border:1.5px solid #98664b;border-radius:calc(var(--h)*.31);box-shadow:inset 0 2px 1px #fff,inset 0 -2px 1px #e8be9c99,0 2px #dca57c,0 3px #965d3f,0 5px 6px #48220c42;gap:0;flex:none;overflow:visible}
+.ui-kit-v32 .wallets .wallet-number{display:flex;justify-content:center;align-items:center;flex:1;min-width:0}
+.ui-kit-v32 .wallets strong{flex:none;color:#512516;font-size:var(--number);letter-spacing:-.035em;line-height:1.1;white-space:nowrap;font-weight:900;text-align:center;text-shadow:0 1px #fffaf3;font-variant-numeric:tabular-nums}
+.ui-kit-v32 .wallets .wallet>.icon-img,.ui-kit-v32 .wallets .goldbars{position:absolute;left:calc(-1 * var(--overhang));top:50%;display:block;width:var(--icon);height:var(--icon);transform:translateY(-50%);margin:0;pointer-events:none;filter:drop-shadow(0 2px #71341061) drop-shadow(0 3px 2px #602f1833)}
+.ui-kit-v32 .wallets .goldbars{transform:translateY(-50%) rotate(-9deg);isolation:isolate}
+.ui-kit-v32 .goldbars i{position:absolute;border:0;transform:none;width:52%;height:44%;clip-path:polygon(0 54%,13% 17%,52% 0,91% 5%,100% 63%,56% 100%,5% 93%);background:linear-gradient(133deg,#bb690a,#974709 84%)}
+.ui-kit-v32 .goldbars i::before,.ui-kit-v32 .goldbars i::after{content:"";position:absolute;inset:5%;clip-path:inherit;background:conic-gradient(from 17deg at 56% 56%,#ffca22 0deg 46deg,#df7a04 47deg 162deg,#ffa419 163deg 214deg,#ffcf31 239deg 257deg,#fff992 258deg)}
+.ui-kit-v32 .goldbars i::after{clip-path:polygon(13% 16%,54% 0,90% 5%,53% 41%,7% 35%);background:linear-gradient(125deg,#fffbe5 22%,#ffe443 30%,#fff583 50%,#ffca17 65%);inset:7%}
+.ui-kit-v32 .goldbars i:nth-child(1){left:46%;top:39%}.ui-kit-v32 .goldbars i:nth-child(2){left:2%;top:47%}.ui-kit-v32 .goldbars i:nth-child(3){left:23%;top:12%;width:54%;height:49%}
+.ui-kit-v32 .goldbars::after{content:"";position:absolute;top:7%;left:31%;width:24%;height:26%;background:#fffef3;clip-path:polygon(48% 0,61% 38%,100% 48%,61% 58%,49% 100%,38% 60%,0 50%,37% 37%)}
+.ui-kit-v32 button.wallet-plus{--face:clamp(18px,calc(var(--plus) * .76),22px);position:absolute;right:calc((var(--h) - var(--plus)) * .42 + var(--plus) / 2 - 22px);top:50%;width:44px;height:44px;min-height:44px;min-width:44px;padding:0;transform:translateY(-50%);border:0;border-radius:12px;background:transparent;box-shadow:none;display:grid;place-items:center;touch-action:manipulation;text-shadow:none}
+.ui-kit-v32 .wallet-plus-face{position:relative;display:grid;place-items:center;width:var(--face);height:var(--face);border-radius:32%;border:1px solid #448d19;background:linear-gradient(#bafb67,#8ee036 28%,#69ca22 61%,#4db019);box-shadow:inset 0 1.5px #eeffc0,inset 1px 0 1px #d9ff9399,inset -1px -1px 1px #448f2326,0 1.5px #367d15,0 3px 4px #59381440}
+.ui-kit-v32 .wallet-plus-face i,.ui-kit-v32 .wallet-plus-face::after{content:"";grid-area:1/1;width:62%;height:62%;clip-path:polygon(37% 0,63% 0,63% 37%,100% 37%,100% 63%,63% 63%,63% 100%,37% 100%,37% 63%,0 63%,0 37%,37% 37%)}
+.ui-kit-v32 .wallet-plus-face i{background:#377a1c;transform:translateY(1px)}.ui-kit-v32 .wallet-plus-face::after{background:#fff;z-index:1}
+.ui-kit-v32 button.wallet-plus:hover{filter:brightness(1.06)}.ui-kit-v32 button.wallet-plus:active{transform:translateY(calc(-50% + 1.7px))}.ui-kit-v32 button.wallet-plus:disabled{background:transparent;box-shadow:none}
+@container wallet-area (max-width:575px){.ui-kit-v32 .wallets{--bar:116px;--h:35px;--icon:42px;--plus:25px;--number:17px;--overhang:12px;--gap:10px}}
+@container wallet-area (max-width:452px){.ui-kit-v32 .wallets{--bar:99px;--h:32px;--icon:36px;--plus:22px;--number:15px;--overhang:9px;--gap:9px}}
+@container wallet-area (max-width:394px){.ui-kit-v32 .wallets{flex-direction:column;--bar:127px;--h:31px;--icon:39px;--plus:22px;--number:16px;--overhang:11px;--gap:13px;padding-top:3px}}
+@container wallet-area (max-width:296px){.ui-kit-v32 .wallets{--bar:115px;--icon:34px;--overhang:10px}.ui-kit-v32 .goldwallet{--bar:95px;--icon:31px;--overhang:8px;--number:14px}}
+@container wallet-area (max-width:245px){.ui-kit-v32 .wallets .cashwallet{--bar:107px}.ui-kit-v32 .wallets .goldwallet{--bar:90px;--icon:29px;--overhang:8px}}
+.ui-kit-v32.kit-modal{background:linear-gradient(#fffdf6,#ffedd6);border:1.5px solid #c28b5e;box-shadow:var(--shadow),0 20px 60px #542e2050;max-height:calc(100dvh - 24px);overflow:auto}
+.ui-kit-v32.kit-modal[open]{animation:kit-popup 240ms cubic-bezier(.2,.75,.28,1.2)}
+.ui-kit-v32 .toast:not(:empty){animation:kit-toast 220ms ease-out}
+@keyframes kit-popup{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes kit-toast{from{opacity:0;margin-bottom:-8px}to{opacity:1;margin-bottom:0}}
+@media(max-width:800px){.ui-kit-v32 .brand{max-width:42%}.ui-kit-v32 .toolbar{gap:4px}.ui-kit-v32 .stock-shortcut{font-size:11px}.ui-kit-v32 .modebar{max-width:calc(100% - 162px)}.ui-kit-v32 .panel-head{top:-12px}.ui-kit-v32 .restock-guide{bottom:140px}}
+@media(prefers-reduced-motion:reduce){.ui-kit-v32 *{animation:none!important;transition:none!important}.ui-kit-v32 button:active{transform:none!important}.ui-kit-v32 .map-marker:active{transform:translate(-50%,-100%)!important}.ui-kit-v32 .wallet-plus:active{transform:translateY(-50%)!important}}
+
+.ui-kit-v32[aria-busy=true] :is(.panel,.indoor-purchase) button.primary::after{content:"";display:inline-block;width:13px;height:13px;margin-left:7px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;vertical-align:middle;animation:kit-wait 700ms linear infinite}
+@keyframes kit-wait{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.ui-kit-v32[aria-busy=true] button::after{animation:none!important}}
+/* Keep the live cafe identity readable without inventing a player profile/EXP. */
+.ui-kit-v32 .brand{display:grid;grid-template-columns:36px minmax(0,1fr);gap:2px 8px;width:210px;max-width:210px;flex:none;padding:8px 12px}
+.ui-kit-v32 .brand>.icon-img{grid-row:span 2;width:34px;height:34px;align-self:center}
+.ui-kit-v32 .brand h1{font-size:18px;line-height:1.2;white-space:nowrap;letter-spacing:-.5px}
+.ui-kit-v32 .brand .status{width:max-content;max-width:100%;font-size:10px;padding:3px 6px;white-space:nowrap}
+.ui-kit-v32 .restock-guide button{--base:#4fa928;--edge:#387f1e;--rim:#589626;--paint:var(--sun-green);color:white;text-shadow:0 1.5px #367216}
+@media(max-width:800px){.ui-kit-v32 .brand{width:42%;max-width:210px;grid-template-columns:24px minmax(0,1fr);gap:2px 5px;padding:7px 8px}.ui-kit-v32 .brand>.icon-img{width:24px;height:24px}.ui-kit-v32 .brand h1{font-size:16px}}
+@media(max-width:360px){.ui-kit-v32 .brand{grid-template-columns:minmax(0,1fr)}.ui-kit-v32 .brand>.icon-img{display:none}.ui-kit-v32 .brand h1{font-size:14px}}

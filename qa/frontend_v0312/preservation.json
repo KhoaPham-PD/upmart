@@ -1,0 +1,87 @@
+{
+  "baseline": "v0.31.1 source manifest",
+  "checks": [
+    {
+      "path": "ART_LOCK.md",
+      "unchanged": true,
+      "sha256": "ffa2d09f92346c1e6622f8ba6aa8b6c6acfd80c1de5be6762f6db6bee2d73bb0"
+    },
+    {
+      "path": "ART_LOCK.json",
+      "unchanged": true,
+      "sha256": "e5b2eaf53e67eee44cd59b2aa4191433508840c289fb453b855bc0f76c012c44"
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "unchanged": true,
+      "sha256": "8c241ca47919bf097f2e0644d8919bd2985eb15d2a57d640520e95674022e087"
+    },
+    {
+      "path": "frontend/src/legacy/art.json",
+      "unchanged": true,
+      "sha256": "d623705c70f198cc42d8a4ea7956d834b295e934f3035a643503b6ee6c2e965b"
+    },
+    {
+      "path": "frontend/src/legacy/core.js",
+      "unchanged": true,
+      "sha256": "6ed0196755e1b21ab1aaaa4e5d77439341d2edf992ffa6fdc3c4ca2a1626b557"
+    },
+    {
+      "path": "frontend/src/legacy/motion.js",
+      "unchanged": true,
+      "sha256": "43350e0459d8f3cea621e4f4622babcaa1cfaee929376b6d7cbe116ca61f3ebb"
+    },
+    {
+      "path": "frontend/src/legacy/npc_gait.js",
+      "unchanged": true,
+      "sha256": "55489174bafed1e56b644dcba15d4c14030d09d824b6529a6a9504e9ab85aa89"
+    },
+    {
+      "path": "frontend/src/legacy/articulated_walk.js",
+      "unchanged": true,
+      "sha256": "bbc769b603434c3da6c1197a342c6674ba2f3a59de182be1648f0d5a2669dc46"
+    },
+    {
+      "path": "frontend/src/game/contracts.ts",
+      "unchanged": true,
+      "sha256": "b1c714d5e7ade9a9f6d99ce7d5ef0d4bcf021d7dd2fea6d6a2116019d54d1f4f"
+    },
+    {
+      "path": "frontend/src/game/domain.js",
+      "unchanged": true,
+      "sha256": "3e8083b7d1f4c944ccb9f48d5646485d942b2829017d315729622c0d25f7f686"
+    },
+    {
+      "path": "frontend/src/game/localGateway.js",
+      "unchanged": true,
+      "sha256": "53af243e141ef7116fe6f8ec18c131eef35c6544e82805272b8f72729927658b"
+    },
+    {
+      "path": "frontend/src/game/harvestGateway.js",
+      "unchanged": true,
+      "sha256": "8d0f603458b60e9d0d6f11a2692d59e4d117a2deefcb87f02b1ee21e0f9ee8a0"
+    },
+    {
+      "path": "frontend/src/game/sessionStore.js",
+      "unchanged": true,
+      "sha256": "755d62dd6051fb83a2491fd95c0cf0772e4ea4e616528843cc4acebb136fb383"
+    },
+    {
+      "path": "frontend/src/world/salesOrders.js",
+      "unchanged": true,
+      "sha256": "49ccc5208562210d2a245eccafff1202bae420e08ef2472eb0a95a82adca400f"
+    },
+    {
+      "path": "frontend/src/world/actorArt.js",
+      "unchanged": true,
+      "sha256": "0fb1028c952d5c5b283cef47b9c18ff8ff03f5ae9a5c57359d1b95c7e20b56be"
+    },
+    {
+      "path": "frontend/src/art/placeableArt007K.json",
+      "unchanged": true,
+      "sha256": "6324b463b27247a050b47149e4063da5090ac1fb45d5f1937a4f2568a123164a"
+    }
+  ],
+  "artLockCount": 37,
+  "artLockPass": true
+}

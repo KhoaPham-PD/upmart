@@ -1,0 +1,494 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "plusTargets44": true,
+      "keyboardFocusTrapAndRestore": true,
+      "infoDoesNotMutateSave": true,
+      "goldInactive": true,
+      "noCameraThroughTouch": true,
+      "noOverflow": true,
+      "primaryKitGreen": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "plusTargets44": true,
+      "keyboardFocusTrapAndRestore": true,
+      "infoDoesNotMutateSave": true,
+      "goldInactive": true,
+      "noCameraThroughTouch": true,
+      "noOverflow": true,
+      "primaryKitGreen": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "plusTargets44": true,
+      "keyboardFocusTrapAndRestore": true,
+      "infoDoesNotMutateSave": true,
+      "goldInactive": true,
+      "noCameraThroughTouch": true,
+      "noOverflow": true,
+      "primaryKitGreen": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "plusTargets44": true,
+      "keyboardFocusTrapAndRestore": true,
+      "infoDoesNotMutateSave": true,
+      "goldInactive": true,
+      "noCameraThroughTouch": true,
+      "noOverflow": true,
+      "primaryKitGreen": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "plusTargets44": true,
+      "keyboardFocusTrapAndRestore": true,
+      "infoDoesNotMutateSave": true,
+      "goldInactive": true,
+      "noCameraThroughTouch": true,
+      "noOverflow": true,
+      "primaryKitGreen": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "plusTargets44": true,
+      "keyboardFocusTrapAndRestore": true,
+      "infoDoesNotMutateSave": true,
+      "goldInactive": true,
+      "noCameraThroughTouch": true,
+      "noOverflow": true,
+      "primaryKitGreen": true
+    }
+  ],
+  "walletCases": [
+    {
+      "width": 576,
+      "value": 0,
+      "face": 22,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 575,
+      "value": 0,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 574,
+      "value": 0,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 453,
+      "value": 0,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 452,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 451,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 395,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 394,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 393,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 297,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 296,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 295,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 246,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 245,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 244,
+      "value": 0,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 576,
+      "value": 100,
+      "face": 22,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 575,
+      "value": 100,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 574,
+      "value": 100,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 453,
+      "value": 100,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 452,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 451,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 395,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 394,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 393,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 297,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 296,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 295,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 246,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 245,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 244,
+      "value": 100,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 576,
+      "value": 12500,
+      "face": 22,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 575,
+      "value": 12500,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 574,
+      "value": 12500,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 453,
+      "value": 12500,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 452,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 451,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 395,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 394,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 393,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 297,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 296,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 295,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 246,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 245,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 244,
+      "value": 12500,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 576,
+      "value": 9999999,
+      "face": 22,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 575,
+      "value": 9999999,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 574,
+      "value": 9999999,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 453,
+      "value": 9999999,
+      "face": 19,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 452,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 451,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 395,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 394,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 393,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 297,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 296,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 295,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 246,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 245,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    },
+    {
+      "width": 244,
+      "value": 9999999,
+      "face": 18,
+      "fit": true,
+      "target44": true
+    }
+  ],
+  "errors": [],
+  "environment": "Chrome headless; emulated viewport and CDP touch; fixture isolated from production saves"
+}

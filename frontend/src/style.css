@@ -217,3 +217,23 @@ html,body,#root{width:100%;height:100%;margin:0;overflow:hidden;overscroll-behav
 
 /* Approved TASK-007K pictures share the bounded item presentation. */
 .build-item-image{display:block;width:54px;height:52px;flex:0 0 54px;object-fit:contain;padding:4px;border-radius:9px;background:#eee8d4;overflow:hidden}.build-item-title{flex:1;min-width:0}
+
+/* v0.31.1 Owner mobile review: keep HUD fixed while the canvas consumes gestures. */
+.app{height:100%;height:100dvh;max-width:100vw}
+.world canvas{touch-action:none;-webkit-touch-callout:none}
+.app img{-webkit-user-drag:none;user-select:none}
+.map-marker:active:not(:disabled){transform:translate(-50%,-100%)}
+.top,.modebar,.toolbar,.panel,.home-camera{overscroll-behavior:contain}
+.lab{max-width:100%}.lab-body{max-width:100%;overflow-wrap:anywhere}
+.stock-guide{max-width:calc(100% - 24px);white-space:normal;text-align:center}
+@media(max-width:800px){
+ .brand{min-width:0;flex-shrink:1}.brand h1{overflow-wrap:anywhere}
+ .hud .wallet{flex:0 1 auto;min-width:0}.wallet strong{overflow-wrap:anywhere}
+ .world-label{max-width:calc(100% - 128px)}
+ .modebar{right:max(8px,env(safe-area-inset-right));width:max-content}
+ .panel{overflow-x:hidden;touch-action:pan-y}
+ .indoor-catalog{max-width:100vw;overflow:hidden}.indoor-products{touch-action:pan-y;overscroll-behavior:contain}
+}
+
+.wallet strong{white-space:nowrap;overflow-wrap:normal}
+@media(max-width:360px){.top .brand{max-width:40%;padding:6px}.brand h1{font-size:14px}.hud{gap:3px}.hud .wallet{padding:5px 4px;gap:3px}.wallet strong{font-size:12px}.wallet .icon-img{width:18px;height:18px}}

@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "input": "mouse",
+      "publicProductBadges": true,
+      "dropCommitsOnce": true,
+      "manualPlacementSingleAction": true,
+      "hudFixedWhilePanning": true,
+      "noViewportOverflow": true,
+      "confirmedMoveFree": true,
+      "invalidOverlapBlocked": true,
+      "reloadRetainsMove": true,
+      "thumbnails": 13,
+      "contained": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "native CDP touch events",
+      "publicProductBadges": true,
+      "dropCommitsOnce": true,
+      "manualPlacementSingleAction": true,
+      "hudFixedWhilePanning": true,
+      "noViewportOverflow": true,
+      "confirmedMoveFree": true,
+      "invalidOverlapBlocked": true,
+      "reloadRetainsMove": true,
+      "thumbnails": 13,
+      "contained": true
+    }
+  ],
+  "errors": [],
+  "http": [],
+  "environment": "Chrome headless; emulated viewport; mouse/native touch input; not physical-device evidence"
+}

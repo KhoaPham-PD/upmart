@@ -1,0 +1,33 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "reducedMotion": false,
+      "purchaseCancel": true,
+      "rapidPurchaseOnce": true,
+      "stockFullBlocked": true,
+      "insufficientCashBlocked": true,
+      "rapidCollectOnce": true,
+      "pendingInfoReadOnly": true,
+      "priceValidation": true,
+      "reportAndReload": true,
+      "rotation": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "reducedMotion": true,
+      "purchaseCancel": true,
+      "rapidPurchaseOnce": true,
+      "stockFullBlocked": true,
+      "insufficientCashBlocked": true,
+      "rapidCollectOnce": true,
+      "pendingInfoReadOnly": true,
+      "priceValidation": true,
+      "reportAndReload": true,
+      "rotation": true
+    }
+  ],
+  "errors": []
+}

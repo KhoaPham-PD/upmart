@@ -1,0 +1,94 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": [
+        {
+          "label": "restock",
+          "minimumGradientStopContrast": 5.271291440689948,
+          "previousWhiteMinimum": 1.2588660088688184
+        },
+        {
+          "label": "wallet plus",
+          "minimumGradientStopContrast": 4.799328421613871,
+          "previousWhiteMinimum": 1.229324858072423
+        },
+        {
+          "label": "selected tool",
+          "minimumGradientStopContrast": 10.695419322123955,
+          "previousWhiteMinimum": 1.0983263737551827
+        },
+        {
+          "label": "inventory primary",
+          "minimumGradientStopContrast": 5.271291440689948,
+          "previousWhiteMinimum": 1.2588660088688184
+        },
+        {
+          "label": "primary hover",
+          "minimumGradientStopContrast": 5.271291440689948,
+          "previousWhiteMinimum": 1.2588660088688184
+        },
+        {
+          "label": "shop primary",
+          "minimumGradientStopContrast": 5.271291440689948,
+          "previousWhiteMinimum": 1.2588660088688184
+        },
+        {
+          "label": "confirm primary",
+          "minimumGradientStopContrast": 5.271291440689948,
+          "previousWhiteMinimum": 1.2588660088688184
+        }
+      ],
+      "disabledStatePreserved": true,
+      "targets44": true,
+      "actionsUnchanged": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": [
+        {
+          "label": "restock",
+          "minimumGradientStopContrast": 5.271291440689948,
+          "previousWhiteMinimum": 1.2588660088688184
+        },
+        {
+          "label": "wallet plus",
+          "minimumGradientStopContrast": 4.799328421613871,
+          "previousWhiteMinimum": 1.229324858072423
+        },
+        {
+          "label": "selected tool",
+          "minimumGradientStopContrast": 10.695419322123955,
+          "previousWhiteMinimum": 1.0983263737551827
+        },
+        {
+          "label": "inventory primary",
+          "minimumGradientStopContrast": 5.271291440689948,
+          "previousWhiteMinimum": 1.2588660088688184
+        },
+        {
+          "label": "primary hover",
+          "minimumGradientStopContrast": 5.271291440689948,
+          "previousWhiteMinimum": 1.2588660088688184
+        },
+        {
+          "label": "shop primary",
+          "minimumGradientStopContrast": 5.271291440689948,
+          "previousWhiteMinimum": 1.2588660088688184
+        },
+        {
+          "label": "confirm primary",
+          "minimumGradientStopContrast": 5.271291440689948,
+          "previousWhiteMinimum": 1.2588660088688184
+        }
+      ],
+      "disabledStatePreserved": true,
+      "targets44": true,
+      "actionsUnchanged": true
+    }
+  ],
+  "errors": [],
+  "method": "Computed foreground vs every CSS gradient stop; ratios exclude hover filter compositing, image pixels and shadows. Chrome headless emulated desktop/mobile, not physical-device acceptance."
+}

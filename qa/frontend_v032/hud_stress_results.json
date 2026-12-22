@@ -1,0 +1,148 @@
+{
+  "rows": [
+    {
+      "width": 1440,
+      "height": 900,
+      "value": 0,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "value": 0,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "value": 0,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "value": 0,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "value": 0,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "value": 0,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "value": 100,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "value": 100,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "value": 100,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "value": 100,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "value": 100,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "value": 100,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "value": 12500,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "value": 12500,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "value": 12500,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "value": 12500,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "value": 12500,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "value": 12500,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "value": 9999999,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "value": 9999999,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "value": 9999999,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "value": 9999999,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "value": 9999999,
+      "noIdentityOverlap": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "value": 9999999,
+      "noIdentityOverlap": true
+    }
+  ]
+}

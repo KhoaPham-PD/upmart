@@ -105,6 +105,7 @@ export class PlayerTraffic{
      if(d<.62&&d<old-1e-6){advance=false;break}
     }
    }
+   a.moved=advance;
    if(advance){a.t+=dt;a.blockedFor=0}else a.blockedFor=(a.blockedFor??0)+dt;
    // A narrow crossing must not strand a customer. Yield briefly, then plan
    // a different free grid route out; this changes no economic state.
@@ -141,7 +142,8 @@ export class PlayerTraffic{
    return wrap(a,raw,phase,a.phase==='receive');
   });
   const leave=this.outbound.map(a=>{
-   const raw=a.plan?m.sample(a.plan,a.t):m.pose('seated',[a.seat.item.x,a.seat.item.y],'dr',{seatItem:a.seat.item});
+   let raw=a.plan?m.sample(a.plan,a.t):m.pose('seated',[a.seat.item.x,a.seat.item.y],'dr',{seatItem:a.seat.item});
+   if(a.plan&&a.moved===false&&['walk','carry'].includes(raw.kind))raw=m.pose(a.paid?'hold':'idle',raw.at,raw.direction);
    return wrap(a,raw,a.stage==='exit'?'depart':a.stage,a.paid);
   });
   return [...arrive,...leave];

@@ -1,3 +1,31 @@
+# UpMart — frontend v0.32.1 white-label shadow review
+
+Current [playable v0.32.1](demo/react_v0321/CA_PHE_NHO_FRONTEND_v0.32.1_PLAYABLE.html) and [QA](qa/frontend_v0321/QA_SUMMARY.md): white labels/icons retained on green buttons with dark edge/depth shadows. Existing background, sizes, image pixels and actions preserved. Owner visual/device review pending; v0.32.0 remains rollback. Install/dev/build commands below remain valid.
+
+---
+
+# UpMart — frontend v0.32.0 / UI Kit V3.2 review
+
+Latest local [playable v0.32.0](demo/react_v032/CA_PHE_NHO_FRONTEND_v0.32.0_PLAYABLE.html), [QA](qa/frontend_v032/QA_SUMMARY.md), [UI mapping/dependencies](qa/frontend_v032/INTEGRATION_AUDIT.md). Light V3.2 buttons/panels/cards/tabs, Cash/Gold HUD with accessible informational plus buttons; Gold is inactive UI only. Current gameplay and v0.31.2 NPC/placement fixes retained. No invented progression/upgrade rules; Owner visual/device review pending. Previous v0.31.2 remains rollback.
+
+From `frontend/`: `npm ci`, `npm run dev` (open the printed `/upmart/` URL); `npm test`; `npm run build`. Standalone can be opened offline. No backend or real payment. This candidate has not been pushed or deployed. Reference kit lives at [design/UPMART_UI_KIT_V3.2_REVIEW.html](design/UPMART_UI_KIT_V3.2_REVIEW.html); its sample game data is not the live game.
+
+---
+
+# UpMart — frontend v0.31.2 customer motion review
+
+Current [playable v0.31.2](demo/react_v0312/CA_PHE_NHO_FRONTEND_v0.31.2_PLAYABLE.html), [QA](qa/frontend_v0312/QA_SUMMARY.md), [task](tasks/TASK-007K2-CUSTOMER-WALK-DIRECTION.md). Corrects the original customer's front-only carry selection using existing four-direction sprites and walk rig; confirmed cup follows the hand, yielding customers stand still. Owner motion/physical-device review pending. v0.31.1 remains rollback. Run/install/build instructions below remain valid.
+
+---
+
+# UpMart — frontend v0.31.1 Owner review revision
+
+Latest local candidate: [playable v0.31.1](demo/react_v0311/CA_PHE_NHO_FRONTEND_v0.31.1_PLAYABLE.html), [QA](qa/frontend_v0311/QA_SUMMARY.md), [task](tasks/TASK-007K1-OWNER-REVIEW-FIXES.md). Drag owned furniture to a valid cell to save immediately; numeric placement uses one button. Seated scale and mobile pan/HUD revised after Owner feedback on 22/12/2026. Pending Owner visual/physical-device review. v0.31 remains rollback; this candidate has not been pushed or deployed by this task.
+
+Run from `frontend/`: `npm ci`, `npm run dev`; open the URL printed by Vite (current base `/upmart/`). Tests: `npm test`. Production: `npm run build`. No backend or real payment.
+
+---
+
 # UpMart — frontend v0.31
 
 ```sh

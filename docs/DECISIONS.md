@@ -1,3 +1,28 @@
+# Owner white foreground/shadow clarification — 22/12/2026 / TASK-007M.1A
+Owner explicitly clarified “Vẫn giữ màu trắng cho label, icon ... nền xanh ... áp dụng các shadow”. This supersedes the dark-fill draft. Retain white text/glyphs; add dark green text edge/depth shadows, wallet-plus drop-shadow/backing and small raster icon shadow. Preserve background, source pixels, layout/actions/ART_LOCK and economy/save. Original V3.2 source references stay unchanged. v0.32.1 remains a visual/device review candidate, not inferred Owner acceptance or release.
+
+---
+
+# Owner UI kit integration request — 22/12/2026 / TASK-007M.1
+Owner yêu cầu “trên github ... bổ sung file ... UI kit ... lên xem và làm bộ UI kit”, sau đó yêu cầu tiếp tục hoàn tất. Cho phép đọc/nhập 2 reference UI Kit V3.2 ở commit 734ae74f18f699aac85f673ba882497006751f96 và triển khai lớp giao diện sáng theo brief; không suy diễn phê duyệt bản tích hợp hay release. Giữ current v0.31.2, không ghi đè bởi remote v0.31.0 hoặc demo v0.29.
+
+Gold trong task này chỉ hiển thị 0/inactive và giải thích chưa hỗ trợ nhận/nạp, không thêm ledger/save field/currency source/payment. Không tạo giả Player Level/EXP, Store Level/profile hoặc logic nâng cấp 007L; ghi dependency riêng. CSS gold bars lấy từ reference, Cash giữ ảnh approved hiện hành. ART_LOCK, NPC/motion, Economy/save/API và MVP không thay. 007M.2/007M.3 chưa được mở bởi task này. Không push/deploy; chờ Owner review UI/thiết bị thật. Nguồn/hash: qa/frontend_v032/source_provenance.json; mapping/diff: INTEGRATION_AUDIT.md.
+
+---
+
+# Owner animation correction — 22/12/2026 / TASK-007K.2
+Owner báo khách có cảm giác đi ngang, yêu cầu sửa chuyển động tự nhiên. Phạm vi cho phép: sửa selection/orientation và pause khi nhường đường, dùng lại art 4 hướng và gait đã duyệt; không tạo/sửa identity, ảnh hoặc module walk nguồn. Adapter carry/hold thay front-only carry bằng directional idle+existing rig và ly approved neo bàn tay. Receive/seated giữ nguyên. Đây là bản sửa review v0.31.2, không suy diễn Owner đã duyệt cảm quan hoặc mở gameplay/BE mới. Owner yêu cầu bỏ qua GitHub; không thực hiện publication/deployment.
+
+---
+
+# Owner review — 22/12/2026 / TASK-007K.1
+- Owner ghi “1. Duyệt”, “4. Duyệt”; giữ nguyên hai phần đã duyệt. Không có tên checklist trong tin nhắn nên không tự gán phê duyệt rộng hơn hay xác nhận release/device.
+- Owner cho phép bỏ xác nhận hai bước khi đặt đồ: chọn phương án kéo thả vật dụng sở hữu tự lưu khi hợp lệ; đặt bằng tọa độ có một nút. Giữ xác nhận giao dịch mua/nhập hàng/bỏ/reset như cũ.
+- Owner yêu cầu kiểm tra tỷ lệ khách ngồi: điều chỉnh hiển thị pose ngồi gốc ×1.30, không sửa source art/ART_LOCK/animation. Candidate cần review cảm quan/contact trên thiết bị.
+- Owner báo mobile kéo map làm element dịch chuyển, thiếu mượt, tràn khung: giới hạn sửa input/render/cache/responsive. Không đổi Economy, save schema, gateway hoặc mở gameplay mới.
+
+---
+
 # Owner phê duyệt hình ảnh — 18/12/2026 / TASK-007K
 
 **Approved:** Owner xác nhận trực tiếp “Owner đã phê duyệt bộ hình ảnh TASK-007K của dự án UpMart.” Phê duyệt 14 sprite vật dụng: cart, stool, machine, storage, kiosk, shop, table, plant, lamp, sign, floor, fence, bench, canopy; 5 sprite sản phẩm/nguyên liệu/Cash: coffee, milk, coffee_black, coffee_milk, cash. Nguồn UPMART_TASK007K_ASSET_HANDOFF.zip; source SHA-256: 254e943a9cddf080ebcdd0758e735ae9aa875a6e3a51eda2a80675f1ffe74a5c. Bản ghi ID/hash: assets/task007k/OWNER_APPROVAL_2026-12-18.json và manifest.json.

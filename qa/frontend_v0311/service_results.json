@@ -1,0 +1,102 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "products": [
+        "black",
+        "milk"
+      ],
+      "approvedCupDraws": {
+        "black": 570,
+        "milk": 35
+      },
+      "maxSeated": 2,
+      "seller": [
+        "accept",
+        "handoff",
+        "thanks",
+        "idle",
+        "greet",
+        "preparing"
+      ],
+      "visualsNeverMutateSale": true,
+      "harvestOnce": true,
+      "reloadNoReplay": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "products": [
+        "black",
+        "milk"
+      ],
+      "approvedCupDraws": {
+        "black": 1123,
+        "milk": 22
+      },
+      "maxSeated": 2,
+      "seller": [
+        "accept",
+        "thanks",
+        "idle",
+        "greet",
+        "preparing",
+        "handoff"
+      ],
+      "visualsNeverMutateSale": true,
+      "harvestOnce": true,
+      "reloadNoReplay": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "products": [
+        "black",
+        "milk"
+      ],
+      "approvedCupDraws": {
+        "black": 1763,
+        "milk": 16
+      },
+      "maxSeated": 2,
+      "seller": [
+        "accept",
+        "preparing",
+        "handoff",
+        "thanks",
+        "idle",
+        "greet"
+      ],
+      "visualsNeverMutateSale": true,
+      "harvestOnce": true,
+      "reloadNoReplay": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "products": [
+        "black",
+        "milk"
+      ],
+      "approvedCupDraws": {
+        "black": 1770,
+        "milk": 24
+      },
+      "maxSeated": 2,
+      "seller": [
+        "accept",
+        "preparing",
+        "handoff",
+        "thanks",
+        "idle",
+        "greet"
+      ],
+      "visualsNeverMutateSale": true,
+      "harvestOnce": true,
+      "reloadNoReplay": true
+    }
+  ],
+  "errors": [],
+  "environment": "Current v0.31.1 app, fresh isolated save, real UI stock + manual simulated hour; Chrome headless emulated viewports"
+}
