@@ -1,17 +1,22 @@
 {
-  "checkpoint": "UPMART_FRONTEND_v0.32.1_WHITE_GREEN_SHADOW_REVIEW_2026-12-22",
+  "checkpoint": "UPMART_GITHUB_SOURCE_v0.32.1_2026-12-22",
   "game_version": "0.18.3",
   "review_candidate": "0.20",
   "date": "2026-12-22",
   "entrypoint": "README.md",
   "context": "GAME_PROJECT_CONTEXT.md",
   "handoff": "SESSION_HANDOFF.md",
-  "active_task": "TASK-007M.1A white button labels/icons with shadow; Owner visual/device review pending",
+  "active_task": "Owner-authorized GitHub main sync v0.32.1; frontend review pending",
   "active_playable": "design/CA_PHE_NHO_PLAYABLE_WALK_REVIEW_v0.18.3.html",
   "candidate_playable": "design/CA_PHE_NHO_PLAYABLE_v0.20_REVIEW.html",
   "source": "prototype/v0183/",
   "candidate_source": "prototype/v020/",
   "files": [
+    {
+      "path": ".github/workflows/static.yml",
+      "size_bytes": 989,
+      "sha256": "374792339d8a7a99f898f87052fb84aa2acafd3f98a2aa04c3951a2edc1972a3"
+    },
     {
       "path": ".gitignore",
       "size_bytes": 297,
@@ -19,8 +24,8 @@
     },
     {
       "path": "AGENTS.md",
-      "size_bytes": 23179,
-      "sha256": "4ba0bca6e000b0616c64826e5f85c3b2bac5e5bae3d06d5df004b76630e7d9ee"
+      "size_bytes": 24159,
+      "sha256": "775da84cf4bc18705975b8f030ab7252051bd5b0df11b24a7fed3b57d8182f6e"
     },
     {
       "path": "ART_LOCK.json",
@@ -39,18 +44,18 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 21851,
-      "sha256": "4db2f88e70e0e7867cbed2cb4fb9f8a3a806f33860f79322be8f2fd47dd8b0fe"
+      "size_bytes": 22831,
+      "sha256": "5c2d58629216a77fe04d972e6afcaac7242f8b77ab124ad317b05c29798ff6b3"
     },
     {
       "path": "GAME_PROJECT_CONTEXT.md",
-      "size_bytes": 38079,
-      "sha256": "e70b4f1364a5ca3b3490cac3e9e31d4896899b220c5ad94ca6dd1afc61ebcc81"
+      "size_bytes": 39059,
+      "sha256": "29c9a1e6463b51a0735aa837994f8366064466e2a0c60484b93bbdb4e4570ed9"
     },
     {
       "path": "GITHUB_PUBLISHING.md",
-      "size_bytes": 1991,
-      "sha256": "7941ff4a500169beda76b387f69fa49de562ee3f472f6566b9573afab2cee474"
+      "size_bytes": 3393,
+      "sha256": "9526803b262af3fa42b10cb7d3fd69018646770d66ddbb9b60b7721c719c16cd"
     },
     {
       "path": "IMAGE_VIEWING_FIX.md",
@@ -59,8 +64,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 28375,
-      "sha256": "cd0b51be7dc98ef7ce2e26292fec6c9ba3102a5f0bef7c8fe2709a43c5a6a103"
+      "size_bytes": 28787,
+      "sha256": "d403b28de73e293f2f6f2e7a5c5e87d1fb39c5788bed09806b14d05f4a7b54e0"
     },
     {
       "path": "RESUME_PROMPT.md",
@@ -69,13 +74,13 @@
     },
     {
       "path": "SESSION_HANDOFF.md",
-      "size_bytes": 33436,
-      "sha256": "36815d2ec8124860c33f82541568c43109ee096c4f16736f8dbf6e052e287220"
+      "size_bytes": 34416,
+      "sha256": "c652505fbc647c0c65657d10dfa90523ccbbd279cf70eb3dc935c92a0e683ceb"
     },
     {
       "path": "TASK_BOARD.md",
-      "size_bytes": 7901,
-      "sha256": "3e3650179ec61773829a9e57ba3825df94c31ad32484d9ea74a54a626bf9b71c"
+      "size_bytes": 8881,
+      "sha256": "b30c82c46e1cf914b37adb7a61c0ed08a57f294ce57be588937ad9454e67326c"
     },
     {
       "path": "assets/audio_v029/collect.mp3",
@@ -1644,8 +1649,8 @@
     },
     {
       "path": "docs/DECISIONS.md",
-      "size_bytes": 16491,
-      "sha256": "fb85024238a99c4777df5faf810a81918f35441b675ab634d55493ed4eeb7f7e"
+      "size_bytes": 17062,
+      "sha256": "07ec94b85d43d055dbcbc3715b599c4621b078ca42e3ca35d53bfb51db66efd1"
     },
     {
       "path": "docs/ECONOMY_BALANCE_V02.md",
@@ -1694,13 +1699,13 @@
     },
     {
       "path": "docs/PROJECT_STATUS.md",
-      "size_bytes": 32530,
-      "sha256": "2c5b34feaf7164e30bafcdedf47c34f6ccc479c7a07966c92ecff642ee46f987"
+      "size_bytes": 33510,
+      "sha256": "259f449396f637dde32aa282daa19318c855cacf74d59588ff2563baedd36483"
     },
     {
       "path": "docs/ROADMAP.md",
-      "size_bytes": 31886,
-      "sha256": "0209955f15099a41ba04687e9c2ebe22ac182acb95f7d6899745b2e3426e196c"
+      "size_bytes": 32866,
+      "sha256": "e77d0bf19d4353e069e9135fe666da8a6ad487de8f4ed2761c5eb933e0a39986"
     },
     {
       "path": "docs/SIMULATION_NOTES.md",
@@ -5273,6 +5278,36 @@
       "sha256": "22a90c7f7a22c76ecb6a406d4328519aa26e23315fe2150265740dbce2ddad24"
     },
     {
+      "path": "qa/github_v0321/QA_SUMMARY.md",
+      "size_bytes": 1464,
+      "sha256": "137c264b88d0e63aad71e6ee2458c5514a0081473211db62442fb3e00ecfa783"
+    },
+    {
+      "path": "qa/github_v0321/build.log",
+      "size_bytes": 741,
+      "sha256": "4ad4c08bce568b5d5bef762d3ae1048d2b49f17525e20472389f147b846a5832"
+    },
+    {
+      "path": "qa/github_v0321/module_checks.log",
+      "size_bytes": 6472,
+      "sha256": "f45f778fd17ad3edc4dcb8f62cedc7d80aecd517be21f55fb2210ea84f6e5cd0"
+    },
+    {
+      "path": "qa/github_v0321/rollback/CHECKPOINT_MANIFEST.json",
+      "size_bytes": 226493,
+      "sha256": "06e140abbd26696f69ffef7b3c03ba75df7fe24c53adc9534c3ca3b12a91f219"
+    },
+    {
+      "path": "qa/github_v0321/rollback/GITHUB_PUBLISH_MANIFEST.json",
+      "size_bytes": 183518,
+      "sha256": "f8339aebc8738f6f6074418683999b84bbbcd57e21585197dc1b9a0b131be2f2"
+    },
+    {
+      "path": "qa/github_v0321/source_preservation.json",
+      "size_bytes": 336,
+      "sha256": "4f82d540f6b2e0650776bc949a7580fa874c5282a946bb3ab9c1570e3bb67e28"
+    },
+    {
       "path": "qa/integrate_approved_lamp_v0141.py",
       "size_bytes": 3217,
       "sha256": "2199375114ce542338164123843781f7e972e54de5e10c9afd18cd12c92f1dfa"
@@ -6319,12 +6354,13 @@
     "checkpoints/GAME_STUDIO_CHECKPOINT_v0.32_UIKIT_V3.2_DELTA.zip"
   ],
   "approved_art_record": "assets/task007k/OWNER_APPROVAL_2026-12-18.json",
-  "snapshot_type": "source-review-candidate",
-  "original_checkpoint": "GAME_STUDIO_CHECKPOINT_v0.31_TASK007K_REVIEW",
-  "publication_source_commit": "13aede233a8bc09faf00108d812fdc8c5c026dea",
+  "snapshot_type": "git-tracked-source",
+  "original_checkpoint": "UPMART_FRONTEND_v0.32.1_WHITE_GREEN_SHADOW_REVIEW_2026-12-22",
+  "publication_source_commit": "810dbfe394a4419bf9bb7664c0936490936e8294",
   "repository": "https://github.com/KhoaPham-PD/upmart",
-  "inventory_note": "Current tracked source plus new candidate source/docs/QA/demo. Excludes generated dist, dependencies, local archives/cache, this manifest and historical GitHub publication inventory. This candidate is not published.",
+  "inventory_note": "Current source/QA/docs/workflow; excludes ignored archives/build/dependencies and the two inventory manifests to avoid recursion. Original frontend checkpoint ZIP remains unchanged.",
   "base_source_commit": "1f38dd36b90c509c83bcd38f0e087565f5019a80",
   "ui_reference_source_commit": "734ae74f18f699aac85f673ba882497006751f96",
-  "ui_reference_provenance": "qa/frontend_v032/source_provenance.json"
+  "ui_reference_provenance": "qa/frontend_v032/source_provenance.json",
+  "publication_metadata_archive": "checkpoints/GITHUB_SYNC_v0.32.1_2026-12-22_DELTA.zip"
 }

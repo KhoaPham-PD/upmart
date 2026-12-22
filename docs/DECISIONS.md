@@ -1,3 +1,8 @@
+# Owner GitHub push authorization — 22/12/2026
+Owner explicitly asks “push lên github cho tôi”, followed by “tiếp tục cho tôi đi”. Authorizes publishing current v0.32.1 source/docs/QA to existing main while preserving Owner remote additions/history. Existing Pages workflow automatically triggers on main push and is retained unchanged. This does not grant UI/device/release acceptance or new gameplay/backend scope. Source commits cc02335 and 810dbfe capture implementation and safe upstream merge; original local checkpoint ZIPs remain ignored.
+
+---
+
 # Owner white foreground/shadow clarification — 22/12/2026 / TASK-007M.1A
 Owner explicitly clarified “Vẫn giữ màu trắng cho label, icon ... nền xanh ... áp dụng các shadow”. This supersedes the dark-fill draft. Retain white text/glyphs; add dark green text edge/depth shadows, wallet-plus drop-shadow/backing and small raster icon shadow. Preserve background, source pixels, layout/actions/ART_LOCK and economy/save. Original V3.2 source references stay unchanged. v0.32.1 remains a visual/device review candidate, not inferred Owner acceptance or release.
 

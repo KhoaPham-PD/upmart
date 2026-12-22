@@ -1,3 +1,9 @@
+# GitHub sync — frontend v0.32.1
+
+Current source includes the UI Kit V3.2, white button labels/icons with shadows, NPC direction and mobile/placement fixes. Owner's uploaded kit and existing Pages workflow are preserved. See [publication notes](GITHUB_PUBLISHING.md) and [sync validation](qa/github_v0321/QA_SUMMARY.md). The existing workflow runs on main pushes; frontend/device review remains pending.
+
+---
+
 # UpMart — frontend v0.32.1 white-label shadow review
 
 Current [playable v0.32.1](demo/react_v0321/CA_PHE_NHO_FRONTEND_v0.32.1_PLAYABLE.html) and [QA](qa/frontend_v0321/QA_SUMMARY.md): white labels/icons retained on green buttons with dark edge/depth shadows. Existing background, sizes, image pixels and actions preserved. Owner visual/device review pending; v0.32.0 remains rollback. Install/dev/build commands below remain valid.
